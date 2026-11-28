@@ -1,20 +1,5 @@
 [
  {
-  "id": "20097082290-1795698353",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Cesto de Roupa Suja Bambu Com Tampa e Alças 50 Litros Grande Organizador Multiuso",
-  "preco": 69.9,
-  "desconto": 63,
-  "nota": 4.9,
-  "vendas": 2699,
-  "link": "https://s.shopee.com.br/5AuMDriz9W",
-  "link_site": "https://s.shopee.com.br/3B9HqBqwYq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76wmmm35ufg19",
-  "destaque": true,
-  "criado": 1795698354
- },
- {
   "id": "25892795589-1795698416",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mshl1uhfvoclbd",
   "destaque": true,
   "criado": 1795871193
+ },
+ {
+  "id": "9086106550-1795872824",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "NIVEA Sabonete Líquido Íntimo Suave 250ml",
+  "preco": 16.99,
+  "desconto": 39,
+  "nota": 4.9,
+  "vendas": 5584,
+  "link": "https://s.shopee.com.br/1qdxTQsTuk",
+  "link_site": "https://s.shopee.com.br/AKcVb3QvzV",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mt59i1yu5cef16",
+  "destaque": true,
+  "criado": 1795872825
  }
 ]
