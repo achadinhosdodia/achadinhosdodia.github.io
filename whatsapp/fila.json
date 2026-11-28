@@ -1,20 +1,5 @@
 [
  {
-  "id": "50752609828-1795712746",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
-  "preco": 27.67,
-  "desconto": 26,
-  "nota": 4.8,
-  "vendas": 1073,
-  "link": "https://s.shopee.com.br/5AuMUL6XWW",
-  "link_site": "https://s.shopee.com.br/60TTTs3IbA",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
-  "destaque": true,
-  "criado": 1795712747
- },
- {
   "id": "58215835679-1795712788",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf35mg4gqj9g51",
   "destaque": true,
   "criado": 1795885594
+ },
+ {
+  "id": "24555022603-1795887123",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Mini Pendrive 128GB 64GB 4GB 8GB 16GB 32GB USB Flash Drive USB 2.0 Memory Stick",
+  "preco": 19.0,
+  "desconto": 73,
+  "nota": 4.8,
+  "vendas": 469,
+  "link": "https://s.shopee.com.br/9Kjyfa7uTf",
+  "link_site": "https://s.shopee.com.br/9fMp4CAcz2",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-7qukw-ljv1ca65pud0c2",
+  "destaque": true,
+  "criado": 1795887124
  }
 ]
