@@ -1,20 +1,5 @@
 [
  {
-  "id": "49018546471-1795694605",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Fita de Cetim 38mm N9 Rolo 50 Metros Dupla Face Para Laços Artesanato Decoração Lembrancinhas DIY",
-  "preco": 27.99,
-  "desconto": 44,
-  "nota": 5.0,
-  "vendas": 1784,
-  "link": "https://s.shopee.com.br/4B1oxjkatz",
-  "link_site": "https://s.shopee.com.br/1qduBRxsLV",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mto21gpm42ki69",
-  "destaque": true,
-  "criado": 1795694606
- },
- {
   "id": "53206856617-1795694657",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh97fy3hzuv419",
   "destaque": true,
   "criado": 1795822366
+ },
+ {
+  "id": "23994819154-1795867366",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Isqueiro Elétrico Acendedor Fogão Manual Ignição Rápida Bic Gas Rechaud Botão de Aperta Lume",
+  "preco": 11.8,
+  "desconto": 66,
+  "nota": 4.7,
+  "vendas": 313,
+  "link": "https://s.shopee.com.br/9zzf6BzKYT",
+  "link_site": "https://s.shopee.com.br/9zzf6BzKYT",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk8tw5abzncy41",
+  "destaque": true,
+  "criado": 1795867366
  }
 ]
