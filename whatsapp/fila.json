@@ -1,20 +1,5 @@
 [
  {
-  "id": "25892795589-1795698416",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Portátil Mini Luzes Da Noite USB Plug Lâmpada De Carregamento Energia Móvel LED Livro Luz Redonda Leitura Lâmpadas Prote",
-  "preco": 11.69,
-  "desconto": 72,
-  "nota": 4.8,
-  "vendas": 415,
-  "link": "https://s.shopee.com.br/6L6Jc53fgF",
-  "link_site": "https://s.shopee.com.br/2BGkeQNvrQ",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4v-m7abqt56avkoa2",
-  "destaque": true,
-  "criado": 1795698417
- },
- {
   "id": "20998322759-1795705378",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mt59i1yu5cef16",
   "destaque": true,
   "criado": 1795872825
+ },
+ {
+  "id": "8703880670-1795878367",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 10pçs Toalhas de Salão de Beleza 45x62cm 100%Algodão Coleção Trip Clean",
+  "preco": 55.99,
+  "desconto": 48,
+  "nota": 4.6,
+  "vendas": 1385,
+  "link": "https://s.shopee.com.br/4B1sM49dPY",
+  "link_site": "https://s.shopee.com.br/BVjaiPLN2",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf18tz3g28lh4b",
+  "destaque": true,
+  "criado": 1795878368
  }
 ]
