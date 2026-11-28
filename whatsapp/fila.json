@@ -1,35 +1,5 @@
 [
  {
-  "id": "23299789619-1795698112",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Óleo Capilar Oil Reflections Wella Professionals 30ml/100ml/Wella Oil Reflections",
-  "preco": 30.8,
-  "desconto": 76,
-  "nota": 4.9,
-  "vendas": 2134,
-  "link": "https://s.shopee.com.br/9pgBmAGyBT",
-  "link_site": "https://s.shopee.com.br/7fbhCBTY4v",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mto527yk6mm992",
-  "destaque": true,
-  "criado": 1795698113
- },
- {
-  "id": "22297498082-1795698215",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Sapatilha Feminina Menina Daminha para Batismo, Festa e Casamento Verniz Confortável do 15 ao 34",
-  "preco": 35.9,
-  "desconto": 47,
-  "nota": 4.9,
-  "vendas": 1451,
-  "link": "https://s.shopee.com.br/9V3LNfbPUH",
-  "link_site": "https://s.shopee.com.br/1LhdefAtnF",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgdm6kea2tj874",
-  "destaque": true,
-  "criado": 1795698216
- },
- {
   "id": "20097082290-1795698353",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfa025at7t39af",
   "destaque": true,
   "criado": 1795869357
+ },
+ {
+  "id": "47553184331-1795871042",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit 3 Cropped tube  Top Tomara que Caia feminino 015",
+  "preco": 22.47,
+  "desconto": 55,
+  "nota": 4.9,
+  "vendas": 2480,
+  "link": "https://s.shopee.com.br/gS03FUcnT",
+  "link_site": "https://s.shopee.com.br/8fUHZx53BT",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-miccgxl6owea6a",
+  "destaque": true,
+  "criado": 1795871043
+ },
+ {
+  "id": "41534027680-1795871192",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Saco Zip Freezer e Microondas Fecho Duplo Talge",
+  "preco": 13.88,
+  "desconto": 63,
+  "nota": 4.9,
+  "vendas": 915,
+  "link": "https://s.shopee.com.br/3B9L213oBQ",
+  "link_site": "https://s.shopee.com.br/2LaE2U738n",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mshl1uhfvoclbd",
+  "destaque": true,
+  "criado": 1795871193
  }
 ]
