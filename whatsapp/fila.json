@@ -1,20 +1,5 @@
 [
  {
-  "id": "25743424811-1795820668",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Paleta De Sombras De 15 Cores UCANBE-Matte , Shimmer , Glitter-Rosa , Roxo , Vermelho , Azul , Amarelo , Verde , Smokey ",
-  "preco": 40.99,
-  "desconto": 49,
-  "nota": 5.0,
-  "vendas": 325,
-  "link": "https://s.shopee.com.br/8KrQFgK2gu",
-  "link_site": "https://s.shopee.com.br/1CIKMueBQ",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mqlkaxklu32nd7",
-  "destaque": true,
-  "criado": 1795820669
- },
- {
   "id": "23098851500-1795820781",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82592-muzuj1j167ey56",
   "destaque": true,
   "criado": 1795993533
+ },
+ {
+  "id": "58251669233-1795995128",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "10/30/50cm Smart Luminária Inteligente Ultra LED com sensor de movimento sem fio Recarregável USB para Baixo do Armário",
+  "preco": 13.99,
+  "desconto": 60,
+  "nota": 4.7,
+  "vendas": 3264,
+  "link": "https://s.shopee.com.br/6L6P5gkrcs",
+  "link_site": "https://s.shopee.com.br/4LLKi0sxYK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi5jf3dh2w3lb4",
+  "destaque": true,
+  "criado": 1795995129
  }
 ]
