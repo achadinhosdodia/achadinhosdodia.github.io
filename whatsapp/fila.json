@@ -1,20 +1,5 @@
 [
  {
-  "id": "19597616878-1795806355",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 12 Pares de Brincos Pequeno Feminino lolibiju",
-  "preco": 10.0,
-  "desconto": 33,
-  "nota": 4.6,
-  "vendas": 1860,
-  "link": "https://s.shopee.com.br/7KysnSlZ7c",
-  "link_site": "https://s.shopee.com.br/9pgDm3bZEk",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lr0qjehmneod42",
-  "destaque": true,
-  "criado": 1795806356
- },
- {
   "id": "47516598879-1795807920",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-muxeg9ekrxtu0c",
   "destaque": true,
   "criado": 1795979248
+ },
+ {
+  "id": "58250947403-1795980724",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Mouse Pad RGB Grande Gamer Personalizado Apoio Ergonômico Confortável Antiderrapante Premium",
+  "preco": 11.58,
+  "desconto": 71,
+  "nota": 4.8,
+  "vendas": 1623,
+  "link": "https://s.shopee.com.br/30pwr4jcEB",
+  "link_site": "https://s.shopee.com.br/4fyAq8i0vJ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz5o43odp1ha5",
+  "destaque": true,
+  "criado": 1795980725
  }
 ]
