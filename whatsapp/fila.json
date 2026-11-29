@@ -1,35 +1,5 @@
 [
  {
-  "id": "58261263365-1795813610",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Capa De Silicone Para Volante De Carro Automóveis Multicolorida Elástica 36-38-40cm",
-  "preco": 16.86,
-  "desconto": 57,
-  "nota": 4.8,
-  "vendas": 1803,
-  "link": "https://s.shopee.com.br/7VIJ84W0N3",
-  "link_site": "https://s.shopee.com.br/9KjxJRTuFG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-moo3d18b553955",
-  "destaque": true,
-  "criado": 1795813611
- },
- {
-  "id": "23097586437-1795813652",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 2 Chapéu/Boné Feminino De Aba Longa Respirável Com Viseira Para Uso Externo  Em Cor Lisa lindo",
-  "preco": 20.98,
-  "desconto": 74,
-  "nota": 4.9,
-  "vendas": 1261,
-  "link": "https://s.shopee.com.br/5LDoY8hmhB",
-  "link_site": "https://s.shopee.com.br/30ptlqqK9R",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwg73dd5xoxi7e",
-  "destaque": true,
-  "criado": 1795813653
- },
- {
   "id": "58218672096-1795816993",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gv-me9czhjwgqv8f9",
   "destaque": true,
   "criado": 1795987917
+ },
+ {
+  "id": "23497982620-1795989791",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Jogo De Talheres 24/48/72 Peças Aço Inox  Facas - Garfos De Mesa - Colheres Mesa Colheres Sobremesa",
+  "preco": 28.9,
+  "desconto": 42,
+  "nota": 4.8,
+  "vendas": 1143,
+  "link": "https://s.shopee.com.br/1gKZR0FPsd",
+  "link_site": "https://s.shopee.com.br/5LDrnk5ifY",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mm8dmmbuh69yd6",
+  "destaque": true,
+  "criado": 1795989792
+ },
+ {
+  "id": "58251560697-1795990001",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit 2 Shorts Alfaiataria Feminino Cintura Alta com Pregas Elegantes",
+  "preco": 40.0,
+  "desconto": 17,
+  "nota": 4.7,
+  "vendas": 5193,
+  "link": "https://s.shopee.com.br/4VekoRyQuJ",
+  "link_site": "https://s.shopee.com.br/9pgHAFe85r",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820m6-mqyqfucnv7r9eb",
+  "destaque": true,
+  "criado": 1795990002
  }
 ]
