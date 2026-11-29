@@ -1,20 +1,5 @@
 [
  {
-  "id": "58211027537-1795793606",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Mochila para notebook de alta qualidade, couro, 14 a 16 polegadas, com suporte",
-  "preco": 39.9,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 429,
-  "link": "https://s.shopee.com.br/1gKVoSOeTb",
-  "link_site": "https://s.shopee.com.br/5qA4m79CbC",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pj-mogt7aoa5lvz07",
-  "destaque": true,
-  "criado": 1795793607
- },
- {
   "id": "23394200396-1795793631",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821ec-mh3hn7gwvk7fe8",
   "destaque": true,
   "criado": 1795964855
+ },
+ {
+  "id": "58208444702-1795966519",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Principia Kit Protetor Solar PS-01 FPS 60 + PS-05 FPS 70- escolha seu tom",
+  "preco": 70.19,
+  "desconto": 35,
+  "nota": 4.9,
+  "vendas": 4258,
+  "link": "https://s.shopee.com.br/9AQZw9K942",
+  "link_site": "https://s.shopee.com.br/9Kk08SOOKA",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mmt07g0rint06e",
+  "destaque": true,
+  "criado": 1795966520
  }
 ]
