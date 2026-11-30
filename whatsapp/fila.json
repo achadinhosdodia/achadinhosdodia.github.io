@@ -1,35 +1,5 @@
 [
  {
-  "id": "58257127169-1795899852",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Correção Térmica De Papel Faca Abridora De Caixa Parcelas Líquidas Expressa Identidade Apagador Protetor De Privacidade",
-  "preco": 18.99,
-  "desconto": 35,
-  "nota": 4.8,
-  "vendas": 330,
-  "link": "https://s.shopee.com.br/6Amx8Kbyb6",
-  "link_site": "https://s.shopee.com.br/1qdxyMsTOs",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zw-mlyu25w4tqmd92",
-  "destaque": true,
-  "criado": 1795899852
- },
- {
-  "id": "22797759994-1795899929",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Esfoliante Corporal de Açafrão com Argila Branca (anti foliculite, clareador) 300g",
-  "preco": 32.99,
-  "desconto": 27,
-  "nota": 4.9,
-  "vendas": 1007,
-  "link": "https://s.shopee.com.br/9KjyuEsd8I",
-  "link_site": "https://s.shopee.com.br/8KrRiP0yRt",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8mef4ggt3m9ce",
-  "destaque": true,
-  "criado": 1795899930
- },
- {
   "id": "22498849804-1795899981",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reot-m8v5xad41sxs32",
   "destaque": true,
   "criado": 1796072719
+ },
+ {
+  "id": "22799532869-1796074372",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Essências para Difusor e Umidificador 20ml | Aromatizante à Base de Água | Kit 2, 4, 5 ou 6 Aromas",
+  "preco": 15.0,
+  "desconto": 42,
+  "nota": 4.8,
+  "vendas": 1095,
+  "link": "https://s.shopee.com.br/3B9OmZMelQ",
+  "link_site": "https://s.shopee.com.br/60Ta9mBno4",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mqjx13lhrapu7a",
+  "destaque": true,
+  "criado": 1796074373
+ },
+ {
+  "id": "22098559100-1796074466",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "kit 3 Cinto Tático Com Fivela Automática Masculina – De Nylon De Lona Casual Funcional Para Estudantes E Uso Diário",
+  "preco": 25.99,
+  "desconto": 61,
+  "nota": 4.8,
+  "vendas": 1273,
+  "link": "https://s.shopee.com.br/6VPqknp3iU",
+  "link_site": "https://s.shopee.com.br/AKcZJqawmd",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-mvrwe80tccn5ed",
+  "destaque": true,
+  "criado": 1796074467
  }
 ]
