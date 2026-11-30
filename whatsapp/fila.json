@@ -1,20 +1,5 @@
 [
  {
-  "id": "23898721735-1795892842",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Violeta Pó Compacto Fixador Durabilidade Extrema Corrige e Define Todos os tipos de pele Dermoabrasão,11g",
-  "preco": 29.99,
-  "desconto": 40,
-  "nota": 4.8,
-  "vendas": 2106,
-  "link": "https://s.shopee.com.br/2LaERGK96m",
-  "link_site": "https://s.shopee.com.br/2LaERGK96m",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-7r98o-mcbvmwwk696314",
-  "destaque": true,
-  "criado": 1795892842
- },
- {
   "id": "58257127169-1795899852",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mmq02801adjbf0",
   "destaque": true,
   "criado": 1796067264
+ },
+ {
+  "id": "22793920194-1796072719",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "130000RPM Mini Turbo Jet Fan Poderosa Velocidade Do Vento 35 M/s Ventilador De Jato De Alta Potência",
+  "preco": 48.98,
+  "desconto": 86,
+  "nota": 4.8,
+  "vendas": 617,
+  "link": "https://s.shopee.com.br/6L6QWUj4Jw",
+  "link_site": "https://s.shopee.com.br/6L6QWUj4Jw",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reot-m8v5xad41sxs32",
+  "destaque": true,
+  "criado": 1796072719
  }
 ]
