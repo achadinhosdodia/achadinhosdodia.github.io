@@ -1,20 +1,5 @@
 [
  {
-  "id": "58266273610-1795892766",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Prensa de Alho Manual em Aço Inoxidável Formato Anel, Espremedor Triturador de Alho Utensílio de Cozinha Doméstico",
-  "preco": 13.9,
-  "desconto": 26,
-  "nota": 4.7,
-  "vendas": 379,
-  "link": "https://s.shopee.com.br/4LLIoqscba",
-  "link_site": "https://s.shopee.com.br/4LLIoqscba",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b2-ms9zw480hs024a",
-  "destaque": true,
-  "criado": 1795892766
- },
- {
   "id": "23898721735-1795892842",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259x-msfyj9e0avwn43",
   "destaque": true,
   "criado": 1796065646
+ },
+ {
+  "id": "13074305624-1796067263",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Kit 5 Esmalte de Unha em Gel para Unhas Postiças e Naturais Manicure Profissional",
+  "preco": 19.9,
+  "desconto": 78,
+  "nota": 4.7,
+  "vendas": 2221,
+  "link": "https://s.shopee.com.br/5VXJQikB7B",
+  "link_site": "https://s.shopee.com.br/8AY4bcZXsK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mmq02801adjbf0",
+  "destaque": true,
+  "criado": 1796067264
  }
 ]
