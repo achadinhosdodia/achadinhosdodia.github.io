@@ -1,20 +1,5 @@
 [
  {
-  "id": "22498204691-1795908904",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Conjunto Mala De Viagem Bordo 10KG Rodas Dupla Removíveis Cadeado TSA 3 Dígitos ATP91",
-  "preco": 299.0,
-  "desconto": 13,
-  "nota": 4.9,
-  "vendas": 766,
-  "link": "https://s.shopee.com.br/1CJxMQ6CG",
-  "link_site": "https://s.shopee.com.br/3LSlvUCzs4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfljmm5pv7d1bf",
-  "destaque": true,
-  "criado": 1795908905
- },
- {
   "id": "22998641090-1795953698",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-muak17zmgyddf4",
   "destaque": true,
   "criado": 1796080021
+ },
+ {
+  "id": "58211578706-1796081614",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Kit 10 Pcs Pentes e Ferramentas para Penteados, Escovas + Clipe Bico de Pato + Ferramenta de Trança",
+  "preco": 10.99,
+  "desconto": 45,
+  "nota": 4.9,
+  "vendas": 3966,
+  "link": "https://s.shopee.com.br/W8djxRQeX",
+  "link_site": "https://s.shopee.com.br/7KyxsW1U4e",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mosjfvni36yt07",
+  "destaque": true,
+  "criado": 1796081615
  }
 ]
