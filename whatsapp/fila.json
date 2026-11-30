@@ -1,20 +1,5 @@
 [
  {
-  "id": "23994819154-1795867366",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Isqueiro Elétrico Acendedor Fogão Manual Ignição Rápida Bic Gas Rechaud Botão de Aperta Lume",
-  "preco": 11.8,
-  "desconto": 66,
-  "nota": 4.7,
-  "vendas": 313,
-  "link": "https://s.shopee.com.br/9zzf6BzKYT",
-  "link_site": "https://s.shopee.com.br/9zzf6BzKYT",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk8tw5abzncy41",
-  "destaque": true,
-  "criado": 1795867366
- },
- {
   "id": "58254653270-1795869132",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-ms093yrs34zrd3",
   "destaque": true,
   "criado": 1796040296
+ },
+ {
+  "id": "44559052950-1796042148",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Kit 2 Fronhas de Cetim Luxo 50x70 Antifrizz Cabelo Cacheado Liso Dormir Travesseiro Macia Seda Toque Sedoso",
+  "preco": 15.99,
+  "desconto": 20,
+  "nota": 4.9,
+  "vendas": 537,
+  "link": "https://s.shopee.com.br/2BGqzqhwvW",
+  "link_site": "https://s.shopee.com.br/5AuSZMWWqr",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mvizfrs8vrb713",
+  "destaque": true,
+  "criado": 1796042149
  }
 ]
