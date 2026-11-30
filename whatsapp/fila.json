@@ -1,35 +1,5 @@
 [
  {
-  "id": "58260051231-1795885520",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Relógio de Parede Decorativo  Deus é Bom o Tempo Todo em Mdf Casa e Decoração Preto",
-  "preco": 24.26,
-  "desconto": 59,
-  "nota": 4.7,
-  "vendas": 377,
-  "link": "https://s.shopee.com.br/5qA6TJa4c6",
-  "link_site": "https://s.shopee.com.br/9KjydkRUav",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mntz1z7re7eq39",
-  "destaque": true,
-  "criado": 1795885521
- },
- {
-  "id": "22398949150-1795885593",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Kit 3 Peça Piranha de Metal Dourada Luxo Prendedor de Cabelo",
-  "preco": 20.79,
-  "desconto": 40,
-  "nota": 4.9,
-  "vendas": 504,
-  "link": "https://s.shopee.com.br/3B9LIUvsyc",
-  "link_site": "https://s.shopee.com.br/9V3Oq8bh48",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf35mg4gqj9g51",
-  "destaque": true,
-  "criado": 1795885594
- },
- {
   "id": "24555022603-1795887123",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgqjnsai5blx90",
   "destaque": true,
   "criado": 1796058429
+ },
+ {
+  "id": "58268540919-1796059897",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "LAPIS DE SOBRANCELHA MIA MAKE COM ESCOVINHA 3 TONS  Ponta Chanfrada 3 Cores Definição Natural",
+  "preco": 13.98,
+  "desconto": 30,
+  "nota": 4.8,
+  "vendas": 432,
+  "link": "https://s.shopee.com.br/6q2gsjwmNH",
+  "link_site": "https://s.shopee.com.br/2BGrKAE41y",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-mtcluhpkta0yc1",
+  "destaque": true,
+  "criado": 1796059898
+ },
+ {
+  "id": "22693818690-1796060187",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "KIT 2 PRATELEIRAS RETO ADESIVO PREMIUM SUPORTE ORGANIZADOR PRATEADO CROMADO ALUMINIO RACK GRANDE",
+  "preco": 49.8,
+  "desconto": 45,
+  "nota": 4.7,
+  "vendas": 2093,
+  "link": "https://s.shopee.com.br/80EeHDNr96",
+  "link_site": "https://s.shopee.com.br/80EeHDNr96",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m78p4g022gy4f6",
+  "destaque": true,
+  "criado": 1796060187
  }
 ]
