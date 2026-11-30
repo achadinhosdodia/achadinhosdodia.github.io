@@ -1,35 +1,5 @@
 [
  {
-  "id": "23098851500-1795820781",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit Body Splash Dolce + Florata Red 200ml Feminino.",
-  "preco": 45.85,
-  "desconto": 54,
-  "nota": 4.6,
-  "vendas": 1272,
-  "link": "https://s.shopee.com.br/40iR5qc3Ce",
-  "link_site": "https://s.shopee.com.br/3qP0tXh5J8",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mtdyn13q445cbb",
-  "destaque": true,
-  "criado": 1795820782
- },
- {
-  "id": "22694704494-1795822365",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Controle Remoto Universal Para Tv Box 4K BOA-3025",
-  "preco": 11.99,
-  "desconto": 43,
-  "nota": 4.9,
-  "vendas": 991,
-  "link": "https://s.shopee.com.br/1LhfwlBM8T",
-  "link_site": "https://s.shopee.com.br/7Kyt5moAh6",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh97fy3hzuv419",
-  "destaque": true,
-  "criado": 1795822366
- },
- {
   "id": "23994819154-1795867366",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi5jf3dh2w3lb4",
   "destaque": true,
   "criado": 1795995129
+ },
+ {
+  "id": "52160341161-1796040088",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit Banheiro Lavabo 3 Peças Dispenser Sabonete Liquido Porta Escova Porta Algodao E Cotonete Luxo Completo Resistente",
+  "preco": 22.9,
+  "desconto": 45,
+  "nota": 4.8,
+  "vendas": 1609,
+  "link": "https://s.shopee.com.br/70M6iN9f7O",
+  "link_site": "https://s.shopee.com.br/qlTN2bXPK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mo5kllr7dp8hec",
+  "destaque": true,
+  "criado": 1796040089
+ },
+ {
+  "id": "58266380197-1796040295",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit Até 24 Pares De Meias Soquete Poliamida unissex Não dá Chulé",
+  "preco": 25.99,
+  "desconto": 46,
+  "nota": 4.9,
+  "vendas": 916,
+  "link": "https://s.shopee.com.br/6L6PvNt0hi",
+  "link_site": "https://s.shopee.com.br/AAJ8UQig9g",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-ms093yrs34zrd3",
+  "destaque": true,
+  "criado": 1796040296
  }
 ]
