@@ -1,35 +1,5 @@
 [
  {
-  "id": "58267505505-1795993532",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit Relógio Feminino Marrom + Colar Gota Brincos Pulseira Anel Dourado 5 Peças",
-  "preco": 37.99,
-  "desconto": 62,
-  "nota": 4.7,
-  "vendas": 941,
-  "link": "https://s.shopee.com.br/4qHbH6aclf",
-  "link_site": "https://s.shopee.com.br/40iUHZeD30",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82592-muzuj1j167ey56",
-  "destaque": true,
-  "criado": 1795993533
- },
- {
-  "id": "58251669233-1795995128",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "10/30/50cm Smart Luminária Inteligente Ultra LED com sensor de movimento sem fio Recarregável USB para Baixo do Armário",
-  "preco": 13.99,
-  "desconto": 60,
-  "nota": 4.7,
-  "vendas": 3264,
-  "link": "https://s.shopee.com.br/6L6P5gkrcs",
-  "link_site": "https://s.shopee.com.br/4LLKi0sxYK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi5jf3dh2w3lb4",
-  "destaque": true,
-  "criado": 1795995129
- },
- {
   "id": "52160341161-1796040088",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rep6-m2qu1ob6ramh63",
   "destaque": true,
   "criado": 1796159165
+ },
+ {
+  "id": "58205784298-1796160764",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Chaveiro Masculino Fashion – Camada Dupla Anti-Perda, Premium e Durável!",
+  "preco": 12.9,
+  "desconto": 40,
+  "nota": 4.9,
+  "vendas": 1800,
+  "link": "https://s.shopee.com.br/3LSqZl0OTD",
+  "link_site": "https://s.shopee.com.br/2qWZyq2EF1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztf-ml4pkpj3u1vn1b",
+  "destaque": true,
+  "criado": 1796160765
+ },
+ {
+  "id": "42709431233-1796160822",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "1PC Ajustável Vermelho Cinco Pontos Estrela Chapéus Unisex Bonés De Beisebol Golfe Condução Vermelha Boné",
+  "preco": 17.35,
+  "desconto": 40,
+  "nota": 4.8,
+  "vendas": 2065,
+  "link": "https://s.shopee.com.br/8fUMvcisGg",
+  "link_site": "https://s.shopee.com.br/5fqlM6tsmD",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw1-mchjlcqqfhwqad",
+  "destaque": true,
+  "criado": 1796160822
  }
 ]
