@@ -1,20 +1,5 @@
 [
  {
-  "id": "47809468488-1796043887",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Macacão Feminino Linho Pantalona Elegante Com Faixa Cintura Alta Sem Manga Decote Fechado Longo Premium",
-  "preco": 69.99,
-  "desconto": 36,
-  "nota": 4.8,
-  "vendas": 1905,
-  "link": "https://s.shopee.com.br/AAJ8YXXiuD",
-  "link_site": "https://s.shopee.com.br/7KyxBKizT0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mng4cdkwef411b",
-  "destaque": true,
-  "criado": 1796043887
- },
- {
   "id": "58260404789-1796044116",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mppl4m0bggshd8",
   "destaque": true,
   "criado": 1796162779
+ },
+ {
+  "id": "22099685820-1796164313",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Kit Alicate Aplicador de Botões + 100 Botões de Pressão Metal Inoxidável para Roupas e Artesanato",
+  "preco": 22.72,
+  "desconto": 53,
+  "nota": 4.9,
+  "vendas": 3732,
+  "link": "https://s.shopee.com.br/7AfZCrcKaY",
+  "link_site": "https://s.shopee.com.br/5qABcPhTZf",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-mrk0pjgpnax45d",
+  "destaque": true,
+  "criado": 1796164314
  }
 ]
