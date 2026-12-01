@@ -1,35 +1,5 @@
 [
  {
-  "id": "23398635580-1795972039",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Kit com/ 24 ou 12 ou 6 Pente Escova Oval para Desembaraçar e Massagear, Salão, Barbearia Uso em Casa",
-  "preco": 17.85,
-  "desconto": 25,
-  "nota": 4.9,
-  "vendas": 300,
-  "link": "https://s.shopee.com.br/1W18uNWFxu",
-  "link_site": "https://s.shopee.com.br/2Vtg6DWMrj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqesim4maviaac",
-  "destaque": true,
-  "criado": 1795972040
- },
- {
-  "id": "58203952041-1795978938",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Sandália feminina papete FLAT RAFIA",
-  "preco": 43.12,
-  "desconto": 28,
-  "nota": 4.8,
-  "vendas": 1925,
-  "link": "https://s.shopee.com.br/5AuRP0roZl",
-  "link_site": "https://s.shopee.com.br/8KrTApkIQr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-ml6ld2t10lxje5",
-  "destaque": true,
-  "criado": 1795978939
- },
- {
   "id": "22594194702-1795979093",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke11t8llxxd97",
   "destaque": true,
   "criado": 1796137496
+ },
+ {
+  "id": "58270603503-1796139154",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "BrancoSmile limpador de lingua – Kit de Limpeza da Língua – Higiene Bucal – Gel Probiótico 60g + Escova para Língua",
+  "preco": 35.8,
+  "desconto": 50,
+  "nota": 4.9,
+  "vendas": 3509,
+  "link": "https://s.shopee.com.br/4fyDlTKbGS",
+  "link_site": "https://s.shopee.com.br/6fjI99HnW1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mucvwjk1hdkzfb",
+  "destaque": true,
+  "criado": 1796139155
+ },
+ {
+  "id": "23198321676-1796139218",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Suporte Mesa Celular Articulável 360 Tripé Mini Pedestal Ajustável Casa Escritório Universal",
+  "preco": 16.99,
+  "desconto": 35,
+  "nota": 4.6,
+  "vendas": 821,
+  "link": "https://s.shopee.com.br/3LSqB5xjoi",
+  "link_site": "https://s.shopee.com.br/9AQd7obSl7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mm90sn0rc2ro6a",
+  "destaque": true,
+  "criado": 1796139219
  }
 ]
