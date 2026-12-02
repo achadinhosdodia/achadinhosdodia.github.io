@@ -1,20 +1,5 @@
 [
  {
-  "id": "23099162111-1796058428",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "KIT Clips Fixador Organizador de Fios e Cabos Autoadesivo Top",
-  "preco": 10.49,
-  "desconto": 58,
-  "nota": 4.9,
-  "vendas": 1205,
-  "link": "https://s.shopee.com.br/3B9OUJr9Wd",
-  "link_site": "https://s.shopee.com.br/3B9OUJvPlm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgqjnsai5blx90",
-  "destaque": true,
-  "criado": 1796058429
- },
- {
   "id": "58268540919-1796059897",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134201-820md-muy33a0p19mr6d",
   "destaque": true,
   "criado": 1796213091
+ },
+ {
+  "id": "22197592159-1796214737",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Marmita Elétrica Veicular Tomada Bivolt 110V/220V E 12V/24V - Marmita Térmica Para Comida",
+  "preco": 51.99,
+  "desconto": 64,
+  "nota": 4.9,
+  "vendas": 3094,
+  "link": "https://s.shopee.com.br/3qP8AS04YD",
+  "link_site": "https://s.shopee.com.br/LpG01HnPd",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2wtad7syl1h95",
+  "destaque": true,
+  "criado": 1796214738
  }
 ]
