@@ -1,20 +1,5 @@
 [
  {
-  "id": "58267169595-1796065646",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Multímetro Digital DT-830 com bateria e ponta de teste (SEM BIPE)",
-  "preco": 19.89,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 673,
-  "link": "https://s.shopee.com.br/9pgIYpewDG",
-  "link_site": "https://s.shopee.com.br/3VmF1C334K",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259x-msfyj9e0avwn43",
-  "destaque": true,
-  "criado": 1796065646
- },
- {
   "id": "13074305624-1796067263",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134201-820mh-mqxv00tfl2pw82",
   "destaque": true,
   "criado": 1796216877
+ },
+ {
+  "id": "58266329333-1796218478",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Suporte Para Celular E Tablet De Mesa Com Regulagem Ergonômica Para Postura Correta",
+  "preco": 6.99,
+  "desconto": 79,
+  "nota": 4.9,
+  "vendas": 1678,
+  "link": "https://s.shopee.com.br/5VXMDnN8p7",
+  "link_site": "https://s.shopee.com.br/5LDw1US2Q0",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259z-mrzm3htf0ah187",
+  "destaque": true,
+  "criado": 1796218479
  }
 ]
