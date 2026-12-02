@@ -1,35 +1,5 @@
 [
  {
-  "id": "27993222335-1796144575",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Para Trocar Jóias-Piercing Taper Bola Grabber Ferramenta-Aplicadora De Brincos Traseiros Planos , Kit De Corporal",
-  "preco": 14.23,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 743,
-  "link": "https://s.shopee.com.br/8pnmpKq0Zn",
-  "link_site": "https://s.shopee.com.br/30pzscChFY",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b4-mg2nsylz20we70",
-  "destaque": true,
-  "criado": 1796144576
- },
- {
-  "id": "20099202888-1796144831",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Luminária De Mesa Recarregáveis Led Com Proteção Os Olhos Usb Iluminaria Abajur Lâmpada De Mesa Para Quarto Dormitório",
-  "preco": 21.9,
-  "desconto": 63,
-  "nota": 4.9,
-  "vendas": 3969,
-  "link": "https://s.shopee.com.br/7AfYqYxskK",
-  "link_site": "https://s.shopee.com.br/7AfYqYxskK",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcd1-lrs4fclyezce23",
-  "destaque": true,
-  "criado": 1796144831
- },
- {
   "id": "45357601146-1796144890",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg6k1iw63bpceb",
   "destaque": true,
   "criado": 1796252773
+ },
+ {
+  "id": "21199212964-1796254421",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit Cozinha Completa: Escorredor de Louça + Lixeira 5L + Porta Detergente + Rodinho de Pia",
+  "preco": 36.9,
+  "desconto": 18,
+  "nota": 4.9,
+  "vendas": 1406,
+  "link": "https://s.shopee.com.br/1W1E7aB2EF",
+  "link_site": "https://s.shopee.com.br/1W1E7aB2EF",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcex-lslue7zt1z3pfc",
+  "destaque": true,
+  "criado": 1796254421
+ },
+ {
+  "id": "22692884855-1796254484",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Mouse Pad Redondo 20x20cm Estampado Gatinhos Meninas Diversos Modelos",
+  "preco": 9.99,
+  "desconto": 61,
+  "nota": 4.9,
+  "vendas": 460,
+  "link": "https://s.shopee.com.br/gS787hOBw",
+  "link_site": "https://s.shopee.com.br/gS787hOBw",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsk74gp94ox0cf",
+  "destaque": true,
+  "criado": 1796254484
  }
 ]
