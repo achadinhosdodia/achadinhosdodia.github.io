@@ -1,20 +1,5 @@
 [
  {
-  "id": "19999844971-1796126516",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Suporte De Parede Banheiro Caixa Organizadora De Papel Higiênico Sem Furar Parede",
-  "preco": 23.49,
-  "desconto": 53,
-  "nota": 4.7,
-  "vendas": 7458,
-  "link": "https://s.shopee.com.br/6VPriNNz0r",
-  "link_site": "https://s.shopee.com.br/AAJA57EuBP",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdapuoptm52q5b",
-  "destaque": true,
-  "criado": 1796126517
- },
- {
   "id": "58265470589-1796126570",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mn3hhgxektfob9",
   "destaque": true,
   "criado": 1796238422
+ },
+ {
+  "id": "58259428458-1796239982",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Fone Bluetooth A6S Sem Fio Wireless Airdots 2 pro TWS Bluetooth Com Led",
+  "preco": 23.99,
+  "desconto": 20,
+  "nota": 4.7,
+  "vendas": 1825,
+  "link": "https://s.shopee.com.br/5AuWDnNSxY",
+  "link_site": "https://s.shopee.com.br/4VepQZUP3u",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mno99bsa2lmo96",
+  "destaque": true,
+  "criado": 1796239983
  }
 ]
