@@ -1,35 +1,5 @@
 [
  {
-  "id": "22234632582-1796051281",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Suporte Notebook Base Regulável Premium Home Office Plástico",
-  "preco": 19.99,
-  "desconto": 33,
-  "nota": 4.8,
-  "vendas": 550,
-  "link": "https://s.shopee.com.br/8fUKuFH1wE",
-  "link_site": "https://s.shopee.com.br/8fUKuFH1wE",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-7qukw-les42r9fykv33e",
-  "destaque": true,
-  "criado": 1796051281
- },
- {
-  "id": "58201617917-1796058192",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 50/100 Peças Grampos De Cabelo Estrela Dopamina Cor Doce Para Mulheres，ModaPresilhas Laterais",
-  "preco": 15.99,
-  "desconto": 57,
-  "nota": 4.9,
-  "vendas": 1222,
-  "link": "https://s.shopee.com.br/6fjGeTxl0E",
-  "link_site": "https://s.shopee.com.br/AUvzDWjEXk",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhzi90bjhxqe93",
-  "destaque": true,
-  "criado": 1796058193
- },
- {
   "id": "23099162111-1796058428",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-msx2i94ao0sn19",
   "destaque": true,
   "criado": 1796166398
+ },
+ {
+  "id": "19698719773-1796212999",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Necessaire Bolsa De Maquiagem Em Couro Armazenamento De Cosméticos Saco De Viagem Organizador De Bagagem De Beleza yobel",
+  "preco": 15.33,
+  "desconto": 62,
+  "nota": 4.8,
+  "vendas": 8715,
+  "link": "https://s.shopee.com.br/4qHfKIbYWR",
+  "link_site": "https://s.shopee.com.br/9fMv5BNYSQ",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx7-lzqwk9yllpreef",
+  "destaque": true,
+  "criado": 1796213000
+ },
+ {
+  "id": "22394464147-1796213090",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Rasteirinha Feminina Confortável Palmilha Fofinha Sandália Verão Blogueira",
+  "preco": 16.9,
+  "desconto": 52,
+  "nota": 4.9,
+  "vendas": 1972,
+  "link": "https://s.shopee.com.br/7fbqhbx8AX",
+  "link_site": "https://s.shopee.com.br/8VAxh8uRL5",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820md-muy33a0p19mr6d",
+  "destaque": true,
+  "criado": 1796213091
  }
 ]
