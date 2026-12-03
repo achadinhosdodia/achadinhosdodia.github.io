@@ -1,35 +1,5 @@
 [
  {
-  "id": "58263587985-1796159085",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 4 Acendedores Elétricos USB com Haste Flexível 360° Recarregável para Fogão, Velas e Churrasco",
-  "preco": 39.88,
-  "desconto": 49,
-  "nota": 4.9,
-  "vendas": 668,
-  "link": "https://s.shopee.com.br/2LaJLzlrXI",
-  "link_site": "https://s.shopee.com.br/2LaJLzlrXI",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82581-mq6ldmftonwv7b",
-  "destaque": true,
-  "criado": 1796159085
- },
- {
-  "id": "19198186340-1796159145",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Kit 1/2/3 Adaptador de Carregamento Rápido 60W Tipo-C para Micro USB",
-  "preco": 11.25,
-  "desconto": 66,
-  "nota": 4.9,
-  "vendas": 1164,
-  "link": "https://s.shopee.com.br/7VIPVYiWIA",
-  "link_site": "https://s.shopee.com.br/7VIPVYiWIA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma0atc3yt3y1b3",
-  "destaque": true,
-  "criado": 1796159145
- },
- {
   "id": "23698030995-1796159165",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcc2-lt6ue60if6u7d4",
   "destaque": true,
   "criado": 1796304959
+ },
+ {
+  "id": "51956981674-1796310082",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "[Entrega 24 horas]Adesivo poderoso para reparo de unhas, reparo de infecção fúngica causada pela onicomicose",
+  "preco": 17.99,
+  "desconto": 89,
+  "nota": 4.7,
+  "vendas": 864,
+  "link": "https://s.shopee.com.br/2VtmL88fE7",
+  "link_site": "https://s.shopee.com.br/2BGvwWA0DK",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261a-mlkv833jclqdd7",
+  "destaque": true,
+  "criado": 1796310083
+ },
+ {
+  "id": "23994866149-1796310288",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Cropped Feminino Estilosa Top Blusinha de Alcinha Batinha  Decote Amarração Regatinha Estilosa",
+  "preco": 19.88,
+  "desconto": 72,
+  "nota": 4.8,
+  "vendas": 1633,
+  "link": "https://s.shopee.com.br/6An4i4GBj7",
+  "link_site": "https://s.shopee.com.br/6An4i4GBj7",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zt-mli4vj56xtz9d4",
+  "destaque": true,
+  "criado": 1796310288
  }
 ]
