@@ -1,20 +1,5 @@
 [
  {
-  "id": "19698719773-1796212999",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Necessaire Bolsa De Maquiagem Em Couro Armazenamento De Cosméticos Saco De Viagem Organizador De Bagagem De Beleza yobel",
-  "preco": 15.33,
-  "desconto": 62,
-  "nota": 4.8,
-  "vendas": 8715,
-  "link": "https://s.shopee.com.br/4qHfKIbYWR",
-  "link_site": "https://s.shopee.com.br/9fMv5BNYSQ",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx7-lzqwk9yllpreef",
-  "destaque": true,
-  "criado": 1796213000
- },
- {
   "id": "22394464147-1796213090",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mofwnibhd7gl70",
   "destaque": true,
   "criado": 1796335691
+ },
+ {
+  "id": "22898657959-1796337162",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Kit 8 Unidades De Luxo De Separadores Para Dedos Pedicure E Manicure",
+  "preco": 15.9,
+  "desconto": 11,
+  "nota": 4.9,
+  "vendas": 1464,
+  "link": "https://s.shopee.com.br/9Kk6ygKCcY",
+  "link_site": "https://s.shopee.com.br/8fUQBSRU2y",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb8xwkdhxczda1",
+  "destaque": true,
+  "criado": 1796337163
  }
 ]
