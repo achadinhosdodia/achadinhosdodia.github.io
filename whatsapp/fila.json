@@ -1,35 +1,5 @@
 [
  {
-  "id": "22099685820-1796164313",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kit Alicate Aplicador de Botões + 100 Botões de Pressão Metal Inoxidável para Roupas e Artesanato",
-  "preco": 22.72,
-  "desconto": 53,
-  "nota": 4.9,
-  "vendas": 3732,
-  "link": "https://s.shopee.com.br/7AfZCrcKaY",
-  "link_site": "https://s.shopee.com.br/5qABcPhTZf",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-mrk0pjgpnax45d",
-  "destaque": true,
-  "criado": 1796164314
- },
- {
-  "id": "58266289397-1796166178",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Organizador Escorredor de Pratos Multifuncional Suporte Para Pratos Armário e Pia Vertical até 12 Pratos",
-  "preco": 18.85,
-  "desconto": 49,
-  "nota": 4.9,
-  "vendas": 376,
-  "link": "https://s.shopee.com.br/40iXTB9vfc",
-  "link_site": "https://s.shopee.com.br/gS5V3MYC1",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mutdenk1szk154",
-  "destaque": true,
-  "criado": 1796166179
- },
- {
   "id": "58212820889-1796166288",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzcavsoa9n6d13",
   "destaque": true,
   "criado": 1796326294
+ },
+ {
+  "id": "22294984948-1796331840",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Caixa Térmica Isopor Laminada 8L Para Churrasco Salgados Peixes Delivery Reforçada",
+  "preco": 29.99,
+  "desconto": 70,
+  "nota": 4.8,
+  "vendas": 326,
+  "link": "https://s.shopee.com.br/8AY9URjLPW",
+  "link_site": "https://s.shopee.com.br/AAJDs7c4fq",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820nr-mo3d0coetlhi09",
+  "destaque": true,
+  "criado": 1796331840
+ },
+ {
+  "id": "20899443518-1796331947",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Paleta de Mistura para Maquiagem, Base Líquida, Corretivo, Bandeja de Mistura Profissional de Aço Inoxidável com Espátul",
+  "preco": 12.88,
+  "desconto": 32,
+  "nota": 4.9,
+  "vendas": 990,
+  "link": "https://s.shopee.com.br/2BGwLXlleS",
+  "link_site": "https://s.shopee.com.br/8VAztBNFGG",
+  "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-m0mc3y238eblc2",
+  "destaque": true,
+  "criado": 1796331948
  }
 ]
