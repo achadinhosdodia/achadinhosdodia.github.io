@@ -1,20 +1,5 @@
 [
  {
-  "id": "58262902950-1796162778",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Slide Feminino Risa Trançado Sandália Chinelo Macio Leve Antiderrapante",
-  "preco": 23.94,
-  "desconto": 40,
-  "nota": 4.8,
-  "vendas": 1625,
-  "link": "https://s.shopee.com.br/4B1xbanvGt",
-  "link_site": "https://s.shopee.com.br/1LhmEO36md",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mppl4m0bggshd8",
-  "destaque": true,
-  "criado": 1796162779
- },
- {
   "id": "22099685820-1796164313",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
   "destaque": true,
   "criado": 1796324878
+ },
+ {
+  "id": "21099369425-1796326293",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Kit 2 Tampa Pilha Bateria Compatível Controle de Xbox 360",
+  "preco": 15.9,
+  "desconto": 47,
+  "nota": 4.9,
+  "vendas": 307,
+  "link": "https://s.shopee.com.br/2VtmdgWUcR",
+  "link_site": "https://s.shopee.com.br/20xW2lYSuX",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzcavsoa9n6d13",
+  "destaque": true,
+  "criado": 1796326294
  }
 ]
