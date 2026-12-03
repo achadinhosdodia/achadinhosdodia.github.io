@@ -1,20 +1,5 @@
 [
  {
-  "id": "58206629773-1796216694",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Conjunto de Joias Femininas 3 Peças Colar Brincos e Pulseira Flor Dourada",
-  "preco": 21.99,
-  "desconto": 76,
-  "nota": 4.8,
-  "vendas": 447,
-  "link": "https://s.shopee.com.br/1LhnE61uGF",
-  "link_site": "https://s.shopee.com.br/1LhnE61uGF",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g1-mpmbvrm0eqyq1e",
-  "destaque": true,
-  "criado": 1796216694
- },
- {
   "id": "22594253216-1796216744",
   "nicho": "games",
   "titulo": "🎮 Achado Gamer",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-msm3ddls89vof9",
   "destaque": true,
   "criado": 1796339158
+ },
+ {
+  "id": "22699369633-1796340904",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Protetor Anti-Choque para Quina de Parede Tiras Cantoneira Adesivas",
+  "preco": 25.91,
+  "desconto": 40,
+  "nota": 4.8,
+  "vendas": 305,
+  "link": "https://s.shopee.com.br/6q2m4N1oBu",
+  "link_site": "https://s.shopee.com.br/9Kk72xwl8y",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-ml62eo0czrwl06",
+  "destaque": true,
+  "criado": 1796340905
  }
 ]
