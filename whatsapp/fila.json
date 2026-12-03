@@ -1,35 +1,5 @@
 [
  {
-  "id": "58270014687-1796152070",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Mangueira Led Solar Redonda 8 Funções À Prova D'água Externa Decoração Jardim 10M/20M",
-  "preco": 59.88,
-  "desconto": 63,
-  "nota": 4.8,
-  "vendas": 853,
-  "link": "https://s.shopee.com.br/3qP70is86h",
-  "link_site": "https://s.shopee.com.br/3qP70is86h",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258c-mv2uo3ip7t3a54",
-  "destaque": true,
-  "criado": 1796152070
- },
- {
-  "id": "40084160591-1796159018",
-  "nicho": "premium",
-  "titulo": "💎 Oferta Premium",
-  "nome": "Monitor Gamer LG UltraGear 27\" FHD 144Hz IPS - 27G411B-B",
-  "preco": 811.85,
-  "desconto": 31,
-  "nota": 4.9,
-  "vendas": 305,
-  "link": "https://s.shopee.com.br/8AY6IdjgbW",
-  "link_site": "https://s.shopee.com.br/8AY6IdjgbW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msmwwza1qebpc7",
-  "destaque": true,
-  "criado": 1796159018
- },
- {
   "id": "58263587985-1796159085",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk176byidnup1f",
   "destaque": true,
   "criado": 1796303142
+ },
+ {
+  "id": "49766317145-1796304843",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Quadro Decorativo Trio Flores Minamislista Clean Douradas Deus é Bom o Tempo Todo Para Sala Quarto 4K",
+  "preco": 34.9,
+  "desconto": 56,
+  "nota": 4.7,
+  "vendas": 1962,
+  "link": "https://s.shopee.com.br/8fUPaSub5j",
+  "link_site": "https://s.shopee.com.br/2VtmF8Mbs2",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-ms32z8f1n7rb12",
+  "destaque": true,
+  "criado": 1796304844
+ },
+ {
+  "id": "22592920850-1796304958",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Fita Dupla Face Extra Forte Transparente NanoGel Silicone Mágica Adesiva Cola na Parede Móvel Porta",
+  "preco": 10.98,
+  "desconto": 77,
+  "nota": 4.8,
+  "vendas": 4567,
+  "link": "https://s.shopee.com.br/1qe5S2UiSp",
+  "link_site": "https://s.shopee.com.br/5LDxcTLec3",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcc2-lt6ue60if6u7d4",
+  "destaque": true,
+  "criado": 1796304959
  }
 ]
