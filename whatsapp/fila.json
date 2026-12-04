@@ -1,35 +1,5 @@
 [
  {
-  "id": "22594253216-1796216744",
-  "nicho": "games",
-  "titulo": "🎮 Achado Gamer",
-  "nome": "Base Dock Suporte Duplo de carregamento para 2 Controles Dualsense PS5 Slim Fat PRO",
-  "preco": 67.5,
-  "desconto": 25,
-  "nota": 4.9,
-  "vendas": 305,
-  "link": "https://s.shopee.com.br/4fyFCHIfL6",
-  "link_site": "https://s.shopee.com.br/4fyFCHIfL6",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mckx5wpnmvjme9",
-  "destaque": true,
-  "criado": 1796216744
- },
- {
-  "id": "22994333796-1796216877",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Trio de Tubos Vasos Decorativos em Vidro Grosso Centro de Mesa Flor Natural Casa Escritório",
-  "preco": 52.14,
-  "desconto": 42,
-  "nota": 4.9,
-  "vendas": 1562,
-  "link": "https://s.shopee.com.br/9zzlYEPf5S",
-  "link_site": "https://s.shopee.com.br/9zzlYEPf5S",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820mh-mqxv00tfl2pw82",
-  "destaque": true,
-  "criado": 1796216877
- },
- {
   "id": "58266329333-1796218478",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-ml62eo0czrwl06",
   "destaque": true,
   "criado": 1796340905
+ },
+ {
+  "id": "23993058946-1796385726",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 2 Toalhas de Banho Gigante 1.40 x 70 Cm 100% Algodão",
+  "preco": 31.9,
+  "desconto": 51,
+  "nota": 4.8,
+  "vendas": 5100,
+  "link": "https://s.shopee.com.br/9fMyGsZFk0",
+  "link_site": "https://s.shopee.com.br/LpJ9jClrC",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwpze1ju3ekyaa",
+  "destaque": true,
+  "criado": 1796385727
+ },
+ {
+  "id": "58204249379-1796385966",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Sandália Papete  Feminina com Fecho em Velcro Super Confortável",
+  "preco": 88.7,
+  "desconto": 26,
+  "nota": 4.9,
+  "vendas": 1520,
+  "link": "https://s.shopee.com.br/AAJEs4ZLlQ",
+  "link_site": "https://s.shopee.com.br/60TfuPp4ix",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-msn9zcwnu9s4b6",
+  "destaque": true,
+  "criado": 1796385967
  }
 ]
