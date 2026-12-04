@@ -1,20 +1,5 @@
 [
  {
-  "id": "58266329333-1796218478",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Suporte Para Celular E Tablet De Mesa Com Regulagem Ergonômica Para Postura Correta",
-  "preco": 6.99,
-  "desconto": 79,
-  "nota": 4.9,
-  "vendas": 1678,
-  "link": "https://s.shopee.com.br/5VXMDnN8p7",
-  "link_site": "https://s.shopee.com.br/5LDw1US2Q0",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259z-mrzm3htf0ah187",
-  "destaque": true,
-  "criado": 1796218479
- },
- {
   "id": "22298709555-1796223712",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-msn9zcwnu9s4b6",
   "destaque": true,
   "criado": 1796385967
+ },
+ {
+  "id": "8462194312-1796387635",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Nagaraku Yy Forma Mão Tecido Premium Mink Luz Suave Cílios Naturais Extensão De Maquiagem Malha Net Cruz Cílios Postiços",
+  "preco": 14.25,
+  "desconto": 62,
+  "nota": 4.9,
+  "vendas": 3393,
+  "link": "https://s.shopee.com.br/9zzohg5NNw",
+  "link_site": "https://s.shopee.com.br/7Kz3WmFb6E",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lumwogzi36la1b",
+  "destaque": true,
+  "criado": 1796387636
  }
 ]
