@@ -1,35 +1,5 @@
 [
  {
-  "id": "23094683581-1796232772",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "TAPETE DE CARRO AUTOMOTIVO 3 PEÇAS TRASEIRA INTEIRIÇO PVC REFORÇADO ANTIDERRAPANTE UNIVERSAL",
-  "preco": 30.4,
-  "desconto": 62,
-  "nota": 4.6,
-  "vendas": 659,
-  "link": "https://s.shopee.com.br/20xUJj0R0m",
-  "link_site": "https://s.shopee.com.br/1BONKC3XTF",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgodg1jg9fr808",
-  "destaque": true,
-  "criado": 1796232773
- },
- {
-  "id": "22893573008-1796238125",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Calça Jeans Feminina Wide Leg LEVES DEFEITOS Alto Padrão Lançamento",
-  "preco": 49.0,
-  "desconto": 51,
-  "nota": 4.7,
-  "vendas": 2409,
-  "link": "https://s.shopee.com.br/8KrXxUPcEF",
-  "link_site": "https://s.shopee.com.br/3B9RnznCd6",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meehg61kyayq24",
-  "destaque": true,
-  "criado": 1796238126
- },
- {
   "id": "19199382343-1796238343",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/5bc4a09f009173486a4e2e359314aadc",
   "destaque": true,
   "criado": 1796398576
+ },
+ {
+  "id": "27739798497-1796403833",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Sandália Feminina Salto Taça Tamanco Cass Elegante Confortável",
+  "preco": 68.9,
+  "desconto": 14,
+  "nota": 4.9,
+  "vendas": 4039,
+  "link": "https://s.shopee.com.br/60TgEreRB6",
+  "link_site": "https://s.shopee.com.br/60TgEreRB6",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mddis83wdauq2f",
+  "destaque": true,
+  "criado": 1796403833
+ },
+ {
+  "id": "22894071997-1796403881",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Suporte de Parede Porta Objetos 2 em 1 Sem Furar Multifuncional Para Celular, Controle de TV",
+  "preco": 15.0,
+  "desconto": 40,
+  "nota": 4.9,
+  "vendas": 318,
+  "link": "https://s.shopee.com.br/2qWeT6K4v3",
+  "link_site": "https://s.shopee.com.br/2qWeT6K4v3",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-msmp4i49c6brfd",
+  "destaque": true,
+  "criado": 1796403881
  }
 ]
