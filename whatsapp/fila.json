@@ -1,35 +1,5 @@
 [
  {
-  "id": "58267862362-1796225720",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "HUB 3.0 De Porta USB Tipo C 8 Em 1 RJ45 Adaptador HDMI Para Laptop Adequado Laptops E Computadores",
-  "preco": 39.9,
-  "desconto": 71,
-  "nota": 4.8,
-  "vendas": 568,
-  "link": "https://s.shopee.com.br/30q1NURLhA",
-  "link_site": "https://s.shopee.com.br/4fyFMYOzRe",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-msy2mo1xoruvb2",
-  "destaque": true,
-  "criado": 1796225721
- },
- {
-  "id": "55664471888-1796230985",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Camiseta Masculina Canelada Slim Fit Estilo Americana Ribana Justa ao Corpo Streetwear Rapper",
-  "preco": 16.99,
-  "desconto": 51,
-  "nota": 4.7,
-  "vendas": 3258,
-  "link": "https://s.shopee.com.br/8KrXpJjd2H",
-  "link_site": "https://s.shopee.com.br/LpGIcDwkb",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-ms5jkzcv0wlgda",
-  "destaque": true,
-  "criado": 1796230985
- },
- {
   "id": "11716515289-1796231040",
   "nicho": "games",
   "titulo": "🎮 Achado Gamer",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mr1o3y7yd0xz20",
   "destaque": true,
   "criado": 1796389729
+ },
+ {
+  "id": "23998870669-1796396581",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Primer facial faz com que a pele Ruby Rose fique PERFEITA 25ml",
+  "preco": 16.98,
+  "desconto": 70,
+  "nota": 4.9,
+  "vendas": 604,
+  "link": "https://s.shopee.com.br/40ibit9IP1",
+  "link_site": "https://s.shopee.com.br/40ibit9IP1",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hl-meefrqj67z7o3e",
+  "destaque": true,
+  "criado": 1796396581
+ },
+ {
+  "id": "23193711326-1796396686",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "KIT COM 03 PIJAMAS SÃO TRÊS CONJUNTOS DE SHORT DOLL PIJAMA FEMININO CORES VARIADAS",
+  "preco": 30.98,
+  "desconto": 47,
+  "nota": 4.6,
+  "vendas": 2112,
+  "link": "https://s.shopee.com.br/W8jYZWzXf",
+  "link_site": "https://s.shopee.com.br/W8jYZWzXf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mut5hcfht3i81b",
+  "destaque": true,
+  "criado": 1796396686
  }
 ]
