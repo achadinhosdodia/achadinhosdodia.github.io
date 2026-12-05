@@ -1,20 +1,5 @@
 [
  {
-  "id": "43402363896-1796389332",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Mesa apoio e suporte lateral notebook cama sofa em aço tampo madeira Preta e Mel",
-  "preco": 66.95,
-  "desconto": 33,
-  "nota": 4.7,
-  "vendas": 461,
-  "link": "https://s.shopee.com.br/3B9Ub3rRxQ",
-  "link_site": "https://s.shopee.com.br/60TfyGkzhU",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md507ojpch6p69",
-  "destaque": true,
-  "criado": 1796389333
- },
- {
   "id": "22397985542-1796389393",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mttfvjlliuirac",
   "destaque": true,
   "criado": 1796512009
+ },
+ {
+  "id": "20098316406-1796513514",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Suporte de Babá Eletrônica Para Berço Universal Ajustável Flexível Monitor Bebê",
+  "preco": 12.37,
+  "desconto": 69,
+  "nota": 4.7,
+  "vendas": 1793,
+  "link": "https://s.shopee.com.br/8AYCqNyWxp",
+  "link_site": "https://s.shopee.com.br/8VB3EzxC4W",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf8ltapeboqu5e",
+  "destaque": true,
+  "criado": 1796513515
  }
 ]
