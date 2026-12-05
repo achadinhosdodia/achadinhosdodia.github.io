@@ -1,35 +1,5 @@
 [
  {
-  "id": "49766317145-1796304843",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Quadro Decorativo Trio Flores Minamislista Clean Douradas Deus é Bom o Tempo Todo Para Sala Quarto 4K",
-  "preco": 34.9,
-  "desconto": 56,
-  "nota": 4.7,
-  "vendas": 1962,
-  "link": "https://s.shopee.com.br/8fUPaSub5j",
-  "link_site": "https://s.shopee.com.br/2VtmF8Mbs2",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-ms32z8f1n7rb12",
-  "destaque": true,
-  "criado": 1796304844
- },
- {
-  "id": "22592920850-1796304958",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Fita Dupla Face Extra Forte Transparente NanoGel Silicone Mágica Adesiva Cola na Parede Móvel Porta",
-  "preco": 10.98,
-  "desconto": 77,
-  "nota": 4.8,
-  "vendas": 4567,
-  "link": "https://s.shopee.com.br/1qe5S2UiSp",
-  "link_site": "https://s.shopee.com.br/5LDxcTLec3",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcc2-lt6ue60if6u7d4",
-  "destaque": true,
-  "criado": 1796304959
- },
- {
   "id": "51956981674-1796310082",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mujb331c9og0e9",
   "destaque": true,
   "criado": 1796476030
+ },
+ {
+  "id": "23794531204-1796477491",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Porta Maquiagem Organizador de Cosméticos com Espelho e 2 Gavetas Estilo Clean e Funcional",
+  "preco": 45.9,
+  "desconto": 31,
+  "nota": 4.9,
+  "vendas": 1204,
+  "link": "https://s.shopee.com.br/2BGz27xrRl",
+  "link_site": "https://s.shopee.com.br/907JAgcFM2",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82595-mfzibrhxz026dd",
+  "destaque": true,
+  "criado": 1796477492
+ },
+ {
+  "id": "22694931075-1796477736",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Balança Digital Precisão Eletrônica 10kg Branca Multifuncional Culinária Fitness Viagem Cozinha Mesa",
+  "preco": 15.85,
+  "desconto": 24,
+  "nota": 4.9,
+  "vendas": 1742,
+  "link": "https://s.shopee.com.br/gSBFeRZT3",
+  "link_site": "https://s.shopee.com.br/6VPyCN9pgU",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mrvolepyn56ub3",
+  "destaque": true,
+  "criado": 1796477737
  }
 ]
