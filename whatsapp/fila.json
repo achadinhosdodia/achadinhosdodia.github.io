@@ -1,20 +1,5 @@
 [
  {
-  "id": "58206152960-1796317433",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Blusa De Frio Moletom Feminino Liso Look Básico Versátil Casual Chic Casaco Com Capuz Algodão",
-  "preco": 39.96,
-  "desconto": 60,
-  "nota": 4.8,
-  "vendas": 806,
-  "link": "https://s.shopee.com.br/8AY9DxN5V1",
-  "link_site": "https://s.shopee.com.br/8AY9DxN5V1",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262n-mldly3w11pfmcf",
-  "destaque": true,
-  "criado": 1796317433
- },
- {
   "id": "22599671028-1796319235",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mt02oe0xwumd6b",
   "destaque": true,
   "criado": 1796483287
+ },
+ {
+  "id": "58255223431-1796490230",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Regata Canelada Masculina Com 3, 2 ou 1un Americana Dia a Dia",
+  "preco": 24.9,
+  "desconto": 60,
+  "nota": 4.8,
+  "vendas": 1575,
+  "link": "https://s.shopee.com.br/5fqrR8gDKp",
+  "link_site": "https://s.shopee.com.br/5fqrR8gDKp",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mqz9absmuz9jdc",
+  "destaque": true,
+  "criado": 1796490230
  }
 ]
