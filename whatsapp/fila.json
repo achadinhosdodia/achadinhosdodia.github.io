@@ -1,35 +1,5 @@
 [
  {
-  "id": "58206638744-1796324523",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Tiara de Cabelo com Presilhas hair twister cabelo moda /head para mulher, cabelo, nova moda",
-  "preco": 10.95,
-  "desconto": 70,
-  "nota": 4.9,
-  "vendas": 2651,
-  "link": "https://s.shopee.com.br/3LStbBnUOh",
-  "link_site": "https://s.shopee.com.br/6VPvN0flRq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mlndhixpjcp064",
-  "destaque": true,
-  "criado": 1796324524
- },
- {
-  "id": "58206652459-1796324767",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Fatiador KITOP descasca Legumes Prático para Couve e Repolho Fininho legumes fatiados",
-  "preco": 21.9,
-  "desconto": 73,
-  "nota": 4.8,
-  "vendas": 2081,
-  "link": "https://s.shopee.com.br/3B9TPA3Fsa",
-  "link_site": "https://s.shopee.com.br/3B9TPA3Fsa",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261y-mlnn8q39unls7a",
-  "destaque": true,
-  "criado": 1796324767
- },
- {
   "id": "22792524071-1796324878",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mlnjovwekr2dd2",
   "destaque": true,
   "criado": 1796491928
+ },
+ {
+  "id": "23597905515-1796499136",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Fita Led Cob 320led/m 110v/220v Direta Energia 10m 6000k, 3000k, 4000k ou Colorida",
+  "preco": 52.99,
+  "desconto": 65,
+  "nota": 4.9,
+  "vendas": 1390,
+  "link": "https://s.shopee.com.br/3g5nDesBYu",
+  "link_site": "https://s.shopee.com.br/9V3aANaNU9",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0xuqffeeam8a2",
+  "destaque": true,
+  "criado": 1796499137
+ },
+ {
+  "id": "28527851206-1796499218",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "QICIY Peel Off Lip Stain Tatuagem Batom De Longa Duração E À Prova D'água Pink Tint Make Up",
+  "preco": 12.9,
+  "desconto": 46,
+  "nota": 4.7,
+  "vendas": 350,
+  "link": "https://s.shopee.com.br/4fyKPad18v",
+  "link_site": "https://s.shopee.com.br/gSBeEwiIf",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4u-m6rwmwjhgcqx87",
+  "destaque": true,
+  "criado": 1796499219
  }
 ]
