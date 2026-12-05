@@ -1,35 +1,5 @@
 [
  {
-  "id": "20899443518-1796331947",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Paleta de Mistura para Maquiagem, Base Líquida, Corretivo, Bandeja de Mistura Profissional de Aço Inoxidável com Espátul",
-  "preco": 12.88,
-  "desconto": 32,
-  "nota": 4.9,
-  "vendas": 990,
-  "link": "https://s.shopee.com.br/2BGwLXlleS",
-  "link_site": "https://s.shopee.com.br/8VAztBNFGG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-m0mc3y238eblc2",
-  "destaque": true,
-  "criado": 1796331948
- },
- {
-  "id": "21529366431-1796335387",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Mini Processador De Alimentos 250ml Moedor Alho E Alimentos Elétrico Sem Fio Recarregável USB Branco",
-  "preco": 22.98,
-  "desconto": 52,
-  "nota": 4.7,
-  "vendas": 590,
-  "link": "https://s.shopee.com.br/5VXONbgB1i",
-  "link_site": "https://s.shopee.com.br/3LStncoHv7",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2unk9wj1fit0b",
-  "destaque": true,
-  "criado": 1796335388
- },
- {
   "id": "57411444788-1796335637",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5oowbemomkw17",
   "destaque": true,
   "criado": 1796504788
+ },
+ {
+  "id": "22094186562-1796506352",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Caderno A5 de couro macio 360 folhas retro notebook para agenda 2026 Bloco de notas com cadeado Extra grosso",
+  "preco": 35.99,
+  "desconto": 57,
+  "nota": 4.9,
+  "vendas": 820,
+  "link": "https://s.shopee.com.br/5Aub8fqlt8",
+  "link_site": "https://s.shopee.com.br/9fN0UwZi1n",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgyu3ctt6lmv30",
+  "destaque": true,
+  "criado": 1796506352
+ },
+ {
+  "id": "3292012631-1796506409",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "tenis feminino estilo mocatenis confort",
+  "preco": 59.99,
+  "desconto": 33,
+  "nota": 4.7,
+  "vendas": 1676,
+  "link": "https://s.shopee.com.br/4qHkk7uPbB",
+  "link_site": "https://s.shopee.com.br/907JhmjMTr",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltpqm0qa514v1c",
+  "destaque": true,
+  "criado": 1796506410
  }
 ]
