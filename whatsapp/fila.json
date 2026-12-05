@@ -1,35 +1,5 @@
 [
  {
-  "id": "57411444788-1796335637",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Body Tule Feminino Liso Tule Preto - Manga Longa Gola Alta - Festa Balada Tendência",
-  "preco": 22.9,
-  "desconto": 60,
-  "nota": 4.8,
-  "vendas": 1411,
-  "link": "https://s.shopee.com.br/4VerC3GZpq",
-  "link_site": "https://s.shopee.com.br/4VerC3GZpq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mvt6vqe5962o05",
-  "destaque": true,
-  "criado": 1796335637
- },
- {
-  "id": "3580493544-1796335691",
-  "nicho": "games",
-  "titulo": "🎮 Achado Gamer",
-  "nome": "Mousepad Gamer Preto Sem Desenho Extra Grande 90 X 40 Cm",
-  "preco": 40.75,
-  "desconto": 49,
-  "nota": 5.0,
-  "vendas": 667,
-  "link": "https://s.shopee.com.br/6VPvZn2wro",
-  "link_site": "https://s.shopee.com.br/6VPvZn2wro",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mofwnibhd7gl70",
-  "destaque": true,
-  "criado": 1796335691
- },
- {
   "id": "22898657959-1796337162",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltpqm0qa514v1c",
   "destaque": true,
   "criado": 1796506410
+ },
+ {
+  "id": "23499672045-1796508183",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Pisca Pisca Meteoro Cascata 8 Tubos 50cm Chuva De Gelo Led Bivolt Resistente À Água Para Natal Bivolt",
+  "preco": 38.99,
+  "desconto": 48,
+  "nota": 4.9,
+  "vendas": 7735,
+  "link": "https://s.shopee.com.br/1Lhsbj1Jiv",
+  "link_site": "https://s.shopee.com.br/7Kz5kkisJQ",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-mtovzurp0jk2c5",
+  "destaque": true,
+  "criado": 1796508184
+ },
+ {
+  "id": "12223765393-1796508283",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Tripé Para Iluminação Led 2.1 Metros Universal Tik Tok Celular",
+  "preco": 19.99,
+  "desconto": 43,
+  "nota": 4.8,
+  "vendas": 1825,
+  "link": "https://s.shopee.com.br/9AQjwEYvlw",
+  "link_site": "https://s.shopee.com.br/9AQjwEYvlw",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk4-lm99gep3ttl14d",
+  "destaque": true,
+  "criado": 1796508283
  }
 ]
