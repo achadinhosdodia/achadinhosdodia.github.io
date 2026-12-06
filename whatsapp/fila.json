@@ -1,20 +1,5 @@
 [
  {
-  "id": "22894071997-1796403881",
-  "nicho": "games",
-  "titulo": "🎮 Achado Gamer",
-  "nome": "Suporte de Parede Porta Objetos 2 em 1 Sem Furar Multifuncional Para Celular, Controle de TV",
-  "preco": 15.0,
-  "desconto": 40,
-  "nota": 4.9,
-  "vendas": 318,
-  "link": "https://s.shopee.com.br/2qWeT6K4v3",
-  "link_site": "https://s.shopee.com.br/2qWeT6K4v3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-msmp4i49c6brfd",
-  "destaque": true,
-  "criado": 1796403881
- },
- {
   "id": "23699007677-1796405670",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd49-lvnfruqmb3dzd7",
   "destaque": true,
   "criado": 1796564099
+ },
+ {
+  "id": "58207624441-1796569715",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Calculadora Clássica de Mesa para Escritório e Escolar Solar--k17",
+  "preco": 16.8,
+  "desconto": 45,
+  "nota": 4.9,
+  "vendas": 438,
+  "link": "https://s.shopee.com.br/1gKk8lR1tP",
+  "link_site": "https://s.shopee.com.br/1gKk8lR1tP",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82634-mm99mb0vwsnj2f",
+  "destaque": true,
+  "criado": 1796569715
  }
 ]
