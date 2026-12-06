@@ -1,35 +1,5 @@
 [
  {
-  "id": "43233456248-1796425634",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Chinelo Masculino Kit Combo 2 Pares Borracha Slide Confortável Promoção Oferta",
-  "preco": 31.9,
-  "desconto": 36,
-  "nota": 4.7,
-  "vendas": 2950,
-  "link": "https://s.shopee.com.br/5fqqFCk63Q",
-  "link_site": "https://s.shopee.com.br/5fqqFCk63Q",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mu8bvciq9beo5b",
-  "destaque": true,
-  "criado": 1796425634
- },
- {
-  "id": "58263885872-1796473940",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "OralGos Escova de Dentes com Cerdas Ultrafinas,Limpa Língua, Limpeza Completa,6 Cores",
-  "preco": 29.9,
-  "desconto": 40,
-  "nota": 4.9,
-  "vendas": 3305,
-  "link": "https://s.shopee.com.br/6VPy81hcdA",
-  "link_site": "https://s.shopee.com.br/W8kz04SoS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-muivdbab11c239",
-  "destaque": true,
-  "criado": 1796473941
- },
- {
   "id": "18597752657-1796473996",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/8d429375a824db5c44170b40828fe3f9",
   "destaque": true,
   "criado": 1796594826
+ },
+ {
+  "id": "49660787891-1796596375",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Capa protetora para chave de scooter elétrico, adequada para veículos elétricos, capa para controle remoto, capa Ai",
+  "preco": 26.48,
+  "desconto": 55,
+  "nota": 4.9,
+  "vendas": 561,
+  "link": "https://s.shopee.com.br/2qWi1QJXW1",
+  "link_site": "https://s.shopee.com.br/4qHmP6FqPw",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-mu25o4w8im0zce",
+  "destaque": true,
+  "criado": 1796596376
+ },
+ {
+  "id": "58251807217-1796596494",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Body Splash Cheiro de Perigo 200ml Spoiler Fragrância Feminina Perfumada Marcante para Dia e Noite",
+  "preco": 69.9,
+  "desconto": 30,
+  "nota": 4.9,
+  "vendas": 2241,
+  "link": "https://s.shopee.com.br/4B25c0bYtF",
+  "link_site": "https://s.shopee.com.br/4B25c0bYtF",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mts5mch6xtz64f",
+  "destaque": true,
+  "criado": 1796596494
  }
 ]
