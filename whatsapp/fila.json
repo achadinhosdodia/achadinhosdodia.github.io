@@ -1,20 +1,5 @@
 [
  {
-  "id": "23998870669-1796396581",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Primer facial faz com que a pele Ruby Rose fique PERFEITA 25ml",
-  "preco": 16.98,
-  "desconto": 70,
-  "nota": 4.9,
-  "vendas": 604,
-  "link": "https://s.shopee.com.br/40ibit9IP1",
-  "link_site": "https://s.shopee.com.br/40ibit9IP1",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hl-meefrqj67z7o3e",
-  "destaque": true,
-  "criado": 1796396581
- },
- {
   "id": "23193711326-1796396686",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renm-m1rcug7xr2a02f",
   "destaque": true,
   "criado": 1796558837
+ },
+ {
+  "id": "29180447005-1796560316",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Lençol Protetor Ajustável Macio e Impermeável Avulso Para Colchão Berço Solteiro Casal Queen e King",
+  "preco": 19.95,
+  "desconto": 50,
+  "nota": 4.6,
+  "vendas": 2465,
+  "link": "https://s.shopee.com.br/1qeAAJVQtW",
+  "link_site": "https://s.shopee.com.br/W8mZrfFgR",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbfb2i620f39be",
+  "destaque": true,
+  "criado": 1796560317
  }
 ]
