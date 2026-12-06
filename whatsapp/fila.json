@@ -1,20 +1,5 @@
 [
  {
-  "id": "23094680434-1796474196",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "TENIS FEMININO CASUAL PLATAFORMA  ESTILOSO NA PROMOÇÃO",
-  "preco": 48.8,
-  "desconto": 39,
-  "nota": 4.8,
-  "vendas": 1432,
-  "link": "https://s.shopee.com.br/1gKiNR6Qoj",
-  "link_site": "https://s.shopee.com.br/1gKiNR6Qoj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820m9-mw6c5cuzqdxe4b",
-  "destaque": true,
-  "criado": 1796474196
- },
- {
   "id": "22298960990-1796475852",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5wvn8k8cjm8fe",
   "destaque": true,
   "criado": 1796598359
+ },
+ {
+  "id": "43512349021-1796599932",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Pulseira Vermelha 7 Nós Kabbalah Contra Mal Olhado Inveja Adulto Regulável Kit",
+  "preco": 6.88,
+  "desconto": 65,
+  "nota": 4.8,
+  "vendas": 1752,
+  "link": "https://s.shopee.com.br/9pgSQMIcTV",
+  "link_site": "https://s.shopee.com.br/6q2qqqU6tb",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxt-mdb8kx6ewrwcef",
+  "destaque": true,
+  "criado": 1796599933
  }
 ]
