@@ -1,35 +1,5 @@
 [
  {
-  "id": "4883059790-1796421961",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Primer Skin Perfect Silicon  Ruby Rose HB 8086",
-  "preco": 16.99,
-  "desconto": 58,
-  "nota": 4.8,
-  "vendas": 722,
-  "link": "https://s.shopee.com.br/4VesmrJ6W6",
-  "link_site": "https://s.shopee.com.br/80EkxI5mRQ",
-  "imagem": "https://cf.shopee.com.br/file/44a314faf44e6f14ff47d5a7bced9454",
-  "destaque": true,
-  "criado": 1796421962
- },
- {
-  "id": "23599260319-1796422072",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "🔥KIT até 15 pares de Meia feminina soquete menor preço direto da fabrica Algodão",
-  "preco": 19.11,
-  "desconto": 51,
-  "nota": 4.8,
-  "vendas": 4180,
-  "link": "https://s.shopee.com.br/80EkxPy50V",
-  "link_site": "https://s.shopee.com.br/30q50EGlsd",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mlpfp7utkw04a8",
-  "destaque": true,
-  "criado": 1796422073
- },
- {
   "id": "22093622180-1796425386",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mt3llueqvojq36",
   "destaque": true,
   "criado": 1796591210
+ },
+ {
+  "id": "23698065627-1796592715",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Base Carregador Para 2 Controles PS5,Carregamento dupla,rápido e eficiente,ideal para jogadores",
+  "preco": 41.55,
+  "desconto": 40,
+  "nota": 4.9,
+  "vendas": 619,
+  "link": "https://s.shopee.com.br/60Tjj3Suqb",
+  "link_site": "https://s.shopee.com.br/2qWhxEeu1U",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgh-m3dlgg1h55i323",
+  "destaque": true,
+  "criado": 1796592716
+ },
+ {
+  "id": "58217144345-1796592849",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Controle Joystick Bluetooth Universal + cabo usb + suporte para Celular Tablet Android Ipad",
+  "preco": 49.9,
+  "desconto": 50,
+  "nota": 4.8,
+  "vendas": 515,
+  "link": "https://s.shopee.com.br/9AQlV1mM1r",
+  "link_site": "https://s.shopee.com.br/5VXT8Hztsz",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259s-msfpgc25nmrs98",
+  "destaque": true,
+  "criado": 1796592850
  }
 ]
