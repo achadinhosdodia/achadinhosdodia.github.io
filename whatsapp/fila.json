@@ -1,35 +1,5 @@
 [
  {
-  "id": "18597752657-1796473996",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Adaptador Bluetooth 5.0 USB Transmissor Áudio Sem Fio para Notebook e Carros",
-  "preco": 13.83,
-  "desconto": 43,
-  "nota": 4.8,
-  "vendas": 1449,
-  "link": "https://s.shopee.com.br/1Lhryb05X3",
-  "link_site": "https://s.shopee.com.br/3LSwMGwnxr",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxc-mc5skldkgkhvc8",
-  "destaque": true,
-  "criado": 1796473997
- },
- {
-  "id": "44654378846-1796474090",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Bio Instinto Esfoliante Corpo e Rosto 150g Bisnaga",
-  "preco": 15.99,
-  "desconto": 19,
-  "nota": 4.9,
-  "vendas": 644,
-  "link": "https://s.shopee.com.br/4LLTYDPuRn",
-  "link_site": "https://s.shopee.com.br/4LLTYDPuRn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqlvq2d660w27c",
-  "destaque": true,
-  "criado": 1796474090
- },
- {
   "id": "23094680434-1796474196",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mts5mch6xtz64f",
   "destaque": true,
   "criado": 1796596494
+ },
+ {
+  "id": "23394368105-1796598254",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Escorredor de Louças 2 Andares Zelvi Aço Carbono Preto para Pratos Copos Talheres Organizador Pia Cozinha",
+  "preco": 99.98,
+  "desconto": 50,
+  "nota": 4.9,
+  "vendas": 786,
+  "link": "https://s.shopee.com.br/1LhuGofv7R",
+  "link_site": "https://s.shopee.com.br/1LhuGofv7R",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mlw83fy28u12e7",
+  "destaque": true,
+  "criado": 1796598254
+ },
+ {
+  "id": "23997995589-1796598359",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "kit 4 Escovas De Cabelo Raquete Almofadada, Escova Raquete Flex Desembaraça Todos Tipos Cabelos",
+  "preco": 22.99,
+  "desconto": 78,
+  "nota": 4.8,
+  "vendas": 517,
+  "link": "https://s.shopee.com.br/5AucpysofV",
+  "link_site": "https://s.shopee.com.br/5AucpysofV",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5wvn8k8cjm8fe",
+  "destaque": true,
+  "criado": 1796598359
  }
 ]
