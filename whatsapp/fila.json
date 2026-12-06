@@ -1,20 +1,5 @@
 [
  {
-  "id": "22694670107-1796418354",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Kit 3 Esmalte Drica Francesinha - Branco Transparente Perolado",
-  "preco": 14.29,
-  "desconto": 45,
-  "nota": 4.9,
-  "vendas": 940,
-  "link": "https://s.shopee.com.br/7VIUIF5ZNv",
-  "link_site": "https://s.shopee.com.br/gSA9gZVB1",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820ls-mqxrqo7ysa2u0d",
-  "destaque": true,
-  "criado": 1796418355
- },
- {
   "id": "58259426699-1796418455",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820ly-mnvsr3jyesxu8a",
   "destaque": true,
   "criado": 1796578613
+ },
+ {
+  "id": "23994136659-1796583972",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "kit quadros decorativo grande sala leão coroa frases nunca foi sorte 120x60",
+  "preco": 17.99,
+  "desconto": 40,
+  "nota": 4.7,
+  "vendas": 3552,
+  "link": "https://s.shopee.com.br/AUw8vJcFam",
+  "link_site": "https://s.shopee.com.br/AUw8vJcFam",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-may3bnhdnjspd4",
+  "destaque": true,
+  "criado": 1796583972
  }
 ]
