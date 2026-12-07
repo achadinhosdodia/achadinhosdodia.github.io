@@ -1,35 +1,5 @@
 [
  {
-  "id": "23499672045-1796508183",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Pisca Pisca Meteoro Cascata 8 Tubos 50cm Chuva De Gelo Led Bivolt Resistente À Água Para Natal Bivolt",
-  "preco": 38.99,
-  "desconto": 48,
-  "nota": 4.9,
-  "vendas": 7735,
-  "link": "https://s.shopee.com.br/1Lhsbj1Jiv",
-  "link_site": "https://s.shopee.com.br/7Kz5kkisJQ",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-mtovzurp0jk2c5",
-  "destaque": true,
-  "criado": 1796508184
- },
- {
-  "id": "12223765393-1796508283",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Tripé Para Iluminação Led 2.1 Metros Universal Tik Tok Celular",
-  "preco": 19.99,
-  "desconto": 43,
-  "nota": 4.8,
-  "vendas": 1825,
-  "link": "https://s.shopee.com.br/9AQjwEYvlw",
-  "link_site": "https://s.shopee.com.br/9AQjwEYvlw",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk4-lm99gep3ttl14d",
-  "destaque": true,
-  "criado": 1796508283
- },
- {
   "id": "58264705056-1796509984",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
   "destaque": true,
   "criado": 1796679437
+ },
+ {
+  "id": "40676663478-1796681048",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 10 Organizadores Multiuso Para Geladeira, Cozinha E Despensa Em Acrílico Transparente",
+  "preco": 74.9,
+  "desconto": 31,
+  "nota": 4.9,
+  "vendas": 1041,
+  "link": "https://s.shopee.com.br/1W1Lzt7rK4",
+  "link_site": "https://s.shopee.com.br/2VttBj4OcM",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhbwmr71j9j9bd",
+  "destaque": true,
+  "criado": 1796681049
+ },
+ {
+  "id": "58217492444-1796681247",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit Presilhas Flor 2 Grandes + 4 Pequenas | Acessório de Cabelo",
+  "preco": 13.8,
+  "desconto": 54,
+  "nota": 4.9,
+  "vendas": 1720,
+  "link": "https://s.shopee.com.br/AKckWLdifZ",
+  "link_site": "https://s.shopee.com.br/9zzu7jjO7B",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-msobluv4q0at84",
+  "destaque": true,
+  "criado": 1796681248
  }
 ]
