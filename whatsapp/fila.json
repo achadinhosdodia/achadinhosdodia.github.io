@@ -1,35 +1,5 @@
 [
  {
-  "id": "22094186562-1796506352",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Caderno A5 de couro macio 360 folhas retro notebook para agenda 2026 Bloco de notas com cadeado Extra grosso",
-  "preco": 35.99,
-  "desconto": 57,
-  "nota": 4.9,
-  "vendas": 820,
-  "link": "https://s.shopee.com.br/5Aub8fqlt8",
-  "link_site": "https://s.shopee.com.br/9fN0UwZi1n",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgyu3ctt6lmv30",
-  "destaque": true,
-  "criado": 1796506352
- },
- {
-  "id": "3292012631-1796506409",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "tenis feminino estilo mocatenis confort",
-  "preco": 59.99,
-  "desconto": 33,
-  "nota": 4.7,
-  "vendas": 1676,
-  "link": "https://s.shopee.com.br/4qHkk7uPbB",
-  "link_site": "https://s.shopee.com.br/907JhmjMTr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltpqm0qa514v1c",
-  "destaque": true,
-  "criado": 1796506410
- },
- {
   "id": "23499672045-1796508183",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mmlz0idrlvycdf",
   "destaque": true,
   "criado": 1796670330
+ },
+ {
+  "id": "13417792566-1796679124",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Óleo Essencial Via Aroma para Aromatizador de Ambientes - 10ml",
+  "preco": 16.3,
+  "desconto": 35,
+  "nota": 4.9,
+  "vendas": 1185,
+  "link": "https://s.shopee.com.br/7VIZ6iA2gw",
+  "link_site": "https://s.shopee.com.br/7VIZ6iEItd",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxn-lygu744mrjmw38",
+  "destaque": true,
+  "criado": 1796679125
+ },
+ {
+  "id": "52858085838-1796679436",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Garrafa Térmica Cabo Madeira Para Café 1l",
+  "preco": 44.99,
+  "desconto": 44,
+  "nota": 4.8,
+  "vendas": 6593,
+  "link": "https://s.shopee.com.br/2LaSxZgkmh",
+  "link_site": "https://s.shopee.com.br/2qWjYUeqnF",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+  "destaque": true,
+  "criado": 1796679437
  }
 ]
