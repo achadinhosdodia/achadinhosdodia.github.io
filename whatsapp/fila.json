@@ -1,20 +1,5 @@
 [
  {
-  "id": "23298172365-1796504788",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Kit Rosa Mosqueta Skin Care Limpeza Facial cuidados Completo com Sabonete esfoliante serum e bruma",
-  "preco": 39.99,
-  "desconto": 33,
-  "nota": 4.9,
-  "vendas": 627,
-  "link": "https://s.shopee.com.br/8fUTHJZTZM",
-  "link_site": "https://s.shopee.com.br/8fUTHJZTZM",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5oowbemomkw17",
-  "destaque": true,
-  "criado": 1796504788
- },
- {
   "id": "22094186562-1796506352",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/12eb0f46c0216e6c4689702fbbb3d827",
   "destaque": true,
   "criado": 1796664715
+ },
+ {
+  "id": "23294930981-1796670330",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Porta Sapatos Pendurável para Porta e Armário Organizador de Sapatos Bolsos Grande Capacidade",
+  "preco": 28.67,
+  "desconto": 55,
+  "nota": 4.9,
+  "vendas": 2169,
+  "link": "https://s.shopee.com.br/1gKlzvOajl",
+  "link_site": "https://s.shopee.com.br/1gKlzvOajl",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mmlz0idrlvycdf",
+  "destaque": true,
+  "criado": 1796670330
  }
 ]
