@@ -1,20 +1,5 @@
 [
  {
-  "id": "23797637727-1796511811",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "kit 8 Peças Talheres alimentação bebê silicone kit Talheres com Ventosa Canudo Colher Babador Garfo",
-  "preco": 35.99,
-  "desconto": 54,
-  "nota": 4.9,
-  "vendas": 2180,
-  "link": "https://s.shopee.com.br/9KkACZuV8q",
-  "link_site": "https://s.shopee.com.br/9KkACZuV8q",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lz1zbhma3z9d7d",
-  "destaque": true,
-  "criado": 1796511811
- },
- {
   "id": "23194311318-1796511876",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mrq5lg2s5f5wc2",
   "destaque": true,
   "criado": 1796684885
+ },
+ {
+  "id": "52554758132-1796686375",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Suporte De Parede Porta Controle Remoto Tv Universal Duplo Ar Ventilador",
+  "preco": 15.3,
+  "desconto": 49,
+  "nota": 4.8,
+  "vendas": 844,
+  "link": "https://s.shopee.com.br/8KrgEXj8wc",
+  "link_site": "https://s.shopee.com.br/2qWjgR4Ujt",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjvqfxie40zlc1",
+  "destaque": true,
+  "criado": 1796686376
  }
 ]
