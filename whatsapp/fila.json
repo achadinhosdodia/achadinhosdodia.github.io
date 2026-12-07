@@ -1,20 +1,5 @@
 [
  {
-  "id": "22794287855-1796483287",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 4 Organizadores de Geladeira 2,2L Cesto Interno Plástico Sem BPA Pote de Acrílico Organizador Frutas Legumes Frescos",
-  "preco": 99.9,
-  "desconto": 29,
-  "nota": 4.7,
-  "vendas": 359,
-  "link": "https://s.shopee.com.br/3qPD7p61IR",
-  "link_site": "https://s.shopee.com.br/3qPD7p61IR",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mt02oe0xwumd6b",
-  "destaque": true,
-  "criado": 1796483287
- },
- {
   "id": "58255223431-1796490230",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqwcghpv7n5y72",
   "destaque": true,
   "criado": 1796648925
+ },
+ {
+  "id": "12247118989-1796655710",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Kit 4 Elástico Tiara Para Cabelo Unissex Prendedor Exclusivo ciclista crosfit academia ginastica",
+  "preco": 9.89,
+  "desconto": 34,
+  "nota": 4.8,
+  "vendas": 1475,
+  "link": "https://s.shopee.com.br/40igVTqMsK",
+  "link_site": "https://s.shopee.com.br/5LE45vpYPt",
+  "imagem": "https://cf.shopee.com.br/file/406e0bacd075820ebea789a1637a29a2",
+  "destaque": true,
+  "criado": 1796655711
  }
 ]
