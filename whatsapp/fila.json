@@ -1,35 +1,5 @@
 [
  {
-  "id": "22698834888-1796571336",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "2 peças de tornozeleiras femininas da moda, tornozeleira de gipsófila + pingente redondo de zircônia",
-  "preco": 14.99,
-  "desconto": 70,
-  "nota": 4.9,
-  "vendas": 519,
-  "link": "https://s.shopee.com.br/5AucL3K7KS",
-  "link_site": "https://s.shopee.com.br/2BH0lXZSNG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mea11h03864jb4",
-  "destaque": true,
-  "criado": 1796571337
- },
- {
-  "id": "22897433377-1796578422",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Mini Projetor De Luz Noturna Estrela De Astronauta Decoração Para Galáxia Luz De Luminaria Girado Céu Estrelada",
-  "preco": 35.99,
-  "desconto": 55,
-  "nota": 4.9,
-  "vendas": 2395,
-  "link": "https://s.shopee.com.br/AKciceqiGK",
-  "link_site": "https://s.shopee.com.br/60TjShBbnF",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltpc3lyzjw2x59",
-  "destaque": true,
-  "criado": 1796578423
- },
- {
   "id": "45754796089-1796578484",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mrx1thcyvshwd3",
   "destaque": true,
   "criado": 1796758428
+ },
+ {
+  "id": "58267811082-1796763941",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Fita De Led Fio Led De Pilha Autocolante 2m 120 LEDs Cordão Mangueira Decoração Casa Tv Móvel",
+  "preco": 18.49,
+  "desconto": 31,
+  "nota": 4.9,
+  "vendas": 14919,
+  "link": "https://s.shopee.com.br/907OSXjwrY",
+  "link_site": "https://s.shopee.com.br/907OSXjwrY",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mswvadqb8lxjf2",
+  "destaque": true,
+  "criado": 1796763941
+ },
+ {
+  "id": "23192645656-1796764040",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Eico Pro Spray Fluído Leave-in Finalizador Protetor Térmico Filtro Solar Hidratante 0% Frizz 200ml",
+  "preco": 39.9,
+  "desconto": 43,
+  "nota": 4.9,
+  "vendas": 1334,
+  "link": "https://s.shopee.com.br/6L6dHl4P1d",
+  "link_site": "https://s.shopee.com.br/6L6dHl4P1d",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md586o2g9df685",
+  "destaque": true,
+  "criado": 1796764040
  }
 ]
