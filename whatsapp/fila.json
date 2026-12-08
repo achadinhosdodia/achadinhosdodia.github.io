@@ -1,35 +1,5 @@
 [
  {
-  "id": "45754796089-1796578484",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": " Tomada de Carregador para Carro com Dupla Entrada Tipo-C e Duplas USB, 4 Portas, Carregamento Rápido, à Prova d'Água",
-  "preco": 23.49,
-  "desconto": 38,
-  "nota": 4.9,
-  "vendas": 2198,
-  "link": "https://s.shopee.com.br/gSD6xqIMy",
-  "link_site": "https://s.shopee.com.br/5fqt49bnVL",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pg-mp4m6nw7jxmq22",
-  "destaque": true,
-  "criado": 1796578485
- },
- {
-  "id": "22794282269-1796578504",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Lip Gloss Volumoso Efeito Preenchimento Labial Aumenta a Boca Com Acido Hialurônico - Lady Beauty",
-  "preco": 15.3,
-  "desconto": 30,
-  "nota": 4.8,
-  "vendas": 1842,
-  "link": "https://s.shopee.com.br/1gKkIpCcUi",
-  "link_site": "https://s.shopee.com.br/1CWJlNMes",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxd-mctw91efa8um45",
-  "destaque": true,
-  "criado": 1796578505
- },
- {
   "id": "58210149800-1796578612",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md586o2g9df685",
   "destaque": true,
   "criado": 1796764040
+ },
+ {
+  "id": "50569018090-1796765518",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "(New Arrival) Lovito Macacão Feminino Casual Azul Escuro De Cor Lisa Com Manga Curta Botões E Drapeado Para Primavera Ve",
+  "preco": 60.9,
+  "desconto": 30,
+  "nota": 4.7,
+  "vendas": 564,
+  "link": "https://s.shopee.com.br/AAJLsUrScr",
+  "link_site": "https://s.shopee.com.br/5AufvJA5EH",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b3-mvlqp1k7ojka7d",
+  "destaque": true,
+  "criado": 1796765519
+ },
+ {
+  "id": "58212580166-1796765711",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "2026 Smartwatch 6 Em 1 Tela AMOLED 2.02\" HD GPS NFC Monitor Saúde 120 Modos Esportivos 45mm/49mm Para Android IOS",
+  "preco": 59.99,
+  "desconto": 64,
+  "nota": 4.7,
+  "vendas": 917,
+  "link": "https://s.shopee.com.br/3LT1k9uI1q",
+  "link_site": "https://s.shopee.com.br/20xe9i3HeL",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mq4lwphung8w0b",
+  "destaque": true,
+  "criado": 1796765712
  }
 ]
