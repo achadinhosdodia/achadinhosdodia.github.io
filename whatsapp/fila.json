@@ -1,20 +1,5 @@
 [
  {
-  "id": "58270706512-1796564001",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "kit de 10 metros de Pluma de Natal Luxo Grosso festão natalino Nevado Guirlanda",
-  "preco": 18.98,
-  "desconto": 59,
-  "nota": 4.9,
-  "vendas": 1669,
-  "link": "https://s.shopee.com.br/LpMRm6W7O",
-  "link_site": "https://s.shopee.com.br/8fUUN5fGDv",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfkh3wqyed5082",
-  "destaque": true,
-  "criado": 1796564002
- },
- {
   "id": "22697723411-1796564040",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mvna660bcydd03",
   "destaque": true,
   "criado": 1796742410
+ },
+ {
+  "id": "40360368378-1796744093",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Sandalia Slide Feminina Ortopedica Palmilha Anatômica e Estilo Casual",
+  "preco": 88.35,
+  "desconto": 44,
+  "nota": 4.9,
+  "vendas": 3959,
+  "link": "https://s.shopee.com.br/9V3egkNJDr",
+  "link_site": "https://s.shopee.com.br/9V3egkNJDr",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mptaumkcjc3nfc",
+  "destaque": true,
+  "criado": 1796744093
  }
 ]
