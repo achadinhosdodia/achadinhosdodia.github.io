@@ -1,35 +1,5 @@
 [
  {
-  "id": "18899869235-1796571215",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Primer Fixador de Maquiagem Diluidor Blindagem Poderosa Fixação em poucos Minuto",
-  "preco": 14.49,
-  "desconto": 24,
-  "nota": 4.9,
-  "vendas": 1972,
-  "link": "https://s.shopee.com.br/70MGWHggqo",
-  "link_site": "https://s.shopee.com.br/4LLVLNqqGZ",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyh-mdrf621rqelm30",
-  "destaque": true,
-  "criado": 1796571216
- },
- {
-  "id": "58219741406-1796571271",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kit Luva Motoqueiro Protetora Touchscreen + Touca Ninja Balaclava Fina Moto Motociclista Motoboy Frio",
-  "preco": 37.99,
-  "desconto": 53,
-  "nota": 4.9,
-  "vendas": 659,
-  "link": "https://s.shopee.com.br/70MGWLb1Co",
-  "link_site": "https://s.shopee.com.br/BVwNn1AeW",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b3-mtximc99k5xm10",
-  "destaque": true,
-  "criado": 1796571272
- },
- {
   "id": "22698834888-1796571336",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7repd-m2qrowg4tu61c7",
   "destaque": true,
   "criado": 1796749671
+ },
+ {
+  "id": "29524320590-1796758313",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Escova De Ventilador Flexível Microfibra Removedor De Poeira Doméstica Limpeza Dobrável Ar Condicionado Obturador",
+  "preco": 10.88,
+  "desconto": 74,
+  "nota": 4.8,
+  "vendas": 3665,
+  "link": "https://s.shopee.com.br/1qeDow0olP",
+  "link_site": "https://s.shopee.com.br/5LE5zMrtO3",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhpwic72xq14b4",
+  "destaque": true,
+  "criado": 1796758314
+ },
+ {
+  "id": "23199459026-1796758427",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Porta Pincéis Maquiagem Organizador Mesa Porta Canetas Laço Elegante",
+  "preco": 21.8,
+  "desconto": 45,
+  "nota": 4.7,
+  "vendas": 1554,
+  "link": "https://s.shopee.com.br/2BH4Dg9Rkz",
+  "link_site": "https://s.shopee.com.br/2BH4Dg9aKk",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mrx1thcyvshwd3",
+  "destaque": true,
+  "criado": 1796758428
  }
 ]
