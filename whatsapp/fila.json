@@ -1,20 +1,5 @@
 [
  {
-  "id": "58218068393-1796591209",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "KINETX Kit Bits PH2 6/12/18 Pcs Magnético Antiderrapante 62HRC Impacto Para Parafusadeira e Chave de Impacto",
-  "preco": 15.88,
-  "desconto": 73,
-  "nota": 4.9,
-  "vendas": 786,
-  "link": "https://s.shopee.com.br/1gKkXMmYYa",
-  "link_site": "https://s.shopee.com.br/AKcirIKRbh",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mt3llueqvojq36",
-  "destaque": true,
-  "criado": 1796591210
- },
- {
   "id": "23698065627-1796592715",
   "nicho": "games",
   "titulo": "🎮 Achado Gamer",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mt4apyvswiyu80",
   "destaque": true,
   "criado": 1796771135
+ },
+ {
+  "id": "23594541990-1796772715",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Selfie Stick Tripé 1.8M/2M/1.7M, 4 Eixos 360° Rotação Anti-tremor+ Controle Bluetooth Sem Fio para Vlog",
+  "preco": 54.99,
+  "desconto": 50,
+  "nota": 4.9,
+  "vendas": 2256,
+  "link": "https://s.shopee.com.br/W8qUyB21y",
+  "link_site": "https://s.shopee.com.br/3VmS4Tzbwq",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk1x0wpsptz69d",
+  "destaque": true,
+  "criado": 1796772716
  }
 ]
