@@ -1,20 +1,5 @@
 [
  {
-  "id": "58268412229-1796663044",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Calça Pantalona femenino oficial tecido sensorial túnel amarração de tira",
-  "preco": 61.0,
-  "desconto": 39,
-  "nota": 4.9,
-  "vendas": 2720,
-  "link": "https://s.shopee.com.br/1qeC3tLgCs",
-  "link_site": "https://s.shopee.com.br/1qeC3tLgCs",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mtk8gd336680f2",
-  "destaque": true,
-  "criado": 1796663044
- },
- {
   "id": "20997368385-1796663247",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhro7dplle6b02",
   "destaque": true,
   "criado": 1796857374
+ },
+ {
+  "id": "21298285739-1796859135",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Tornozeleira Elástica de Compressão Ajustável para Esportes Suporte Estabilizador Confortável Uso Diário",
+  "preco": 11.99,
+  "desconto": 69,
+  "nota": 4.9,
+  "vendas": 723,
+  "link": "https://s.shopee.com.br/9fN70jFpv5",
+  "link_site": "https://s.shopee.com.br/3qPK40buGv",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mu27ovf6kn42ec",
+  "destaque": true,
+  "criado": 1796859136
  }
 ]
