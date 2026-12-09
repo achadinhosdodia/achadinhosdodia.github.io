@@ -1,35 +1,5 @@
 [
  {
-  "id": "43512349021-1796599932",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Pulseira Vermelha 7 Nós Kabbalah Contra Mal Olhado Inveja Adulto Regulável Kit",
-  "preco": 6.88,
-  "desconto": 65,
-  "nota": 4.8,
-  "vendas": 1752,
-  "link": "https://s.shopee.com.br/9pgSQMIcTV",
-  "link_site": "https://s.shopee.com.br/6q2qqqU6tb",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxt-mdb8kx6ewrwcef",
-  "destaque": true,
-  "criado": 1796599933
- },
- {
-  "id": "22899524173-1796646794",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "kit 10 / 5 / 3  unidades organizador de cabos e fios organizador casa e cozinha para liquidificador e mixer",
-  "preco": 15.99,
-  "desconto": 27,
-  "nota": 4.7,
-  "vendas": 900,
-  "link": "https://s.shopee.com.br/qleZSKOuI",
-  "link_site": "https://s.shopee.com.br/W8oAqQ8Xx",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mqetrh5j5o1tae",
-  "destaque": true,
-  "criado": 1796646795
- },
- {
   "id": "22191665392-1796646829",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mqxdrjv7cemff6",
   "destaque": true,
   "criado": 1796830489
+ },
+ {
+  "id": "58202267609-1796835985",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Bolsa Térmica Impermeável de Mão - Para Lanches, Sucos e Marmitas Diárias",
+  "preco": 21.98,
+  "desconto": 40,
+  "nota": 4.9,
+  "vendas": 660,
+  "link": "https://s.shopee.com.br/907Pn0QVDz",
+  "link_site": "https://s.shopee.com.br/4fyQd2lGFO",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-migzim5kbqpvac",
+  "destaque": true,
+  "criado": 1796835986
+ },
+ {
+  "id": "50461263285-1796836111",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "4 Fronhas de Cetim 50x70 – Conforto Campeão!",
+  "preco": 19.99,
+  "desconto": 33,
+  "nota": 4.8,
+  "vendas": 544,
+  "link": "https://s.shopee.com.br/3qPJdegT1s",
+  "link_site": "https://s.shopee.com.br/9KkGBlPrNu",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-morkahhkcmbpfc",
+  "destaque": true,
+  "criado": 1796836112
  }
 ]
