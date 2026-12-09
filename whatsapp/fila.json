@@ -1,20 +1,5 @@
 [
  {
-  "id": "23394368105-1796598254",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Escorredor de Louças 2 Andares Zelvi Aço Carbono Preto para Pratos Copos Talheres Organizador Pia Cozinha",
-  "preco": 99.98,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 786,
-  "link": "https://s.shopee.com.br/1LhuGofv7R",
-  "link_site": "https://s.shopee.com.br/1LhuGofv7R",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mlw83fy28u12e7",
-  "destaque": true,
-  "criado": 1796598254
- },
- {
   "id": "23997995589-1796598359",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mlqx18l4mw3of9",
   "destaque": true,
   "criado": 1796823391
+ },
+ {
+  "id": "20199070673-1796828895",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Ventilador elétrico solar Lampião  de portátil emergências de energia ao prova de água ventiladores",
+  "preco": 39.99,
+  "desconto": 11,
+  "nota": 4.9,
+  "vendas": 1979,
+  "link": "https://s.shopee.com.br/BW18eq83d",
+  "link_site": "https://s.shopee.com.br/BW18eq83d",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-locsfzesiyto90",
+  "destaque": true,
+  "criado": 1796828895
  }
 ]
