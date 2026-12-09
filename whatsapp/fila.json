@@ -1,20 +1,5 @@
 [
  {
-  "id": "23997995589-1796598359",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "kit 4 Escovas De Cabelo Raquete Almofadada, Escova Raquete Flex Desembaraça Todos Tipos Cabelos",
-  "preco": 22.99,
-  "desconto": 78,
-  "nota": 4.8,
-  "vendas": 517,
-  "link": "https://s.shopee.com.br/5AucpysofV",
-  "link_site": "https://s.shopee.com.br/5AucpysofV",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5wvn8k8cjm8fe",
-  "destaque": true,
-  "criado": 1796598359
- },
- {
   "id": "43512349021-1796599932",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-locsfzesiyto90",
   "destaque": true,
   "criado": 1796828895
+ },
+ {
+  "id": "58264684746-1796830488",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Aparador Removedor de Pelos De Nariz Orelha Rosto Depilador Portátil Elétrico À Pilha Recarregável",
+  "preco": 14.99,
+  "desconto": 44,
+  "nota": 4.8,
+  "vendas": 527,
+  "link": "https://s.shopee.com.br/9AQpt1Owru",
+  "link_site": "https://s.shopee.com.br/70MLJ2X82X",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mqxdrjv7cemff6",
+  "destaque": true,
+  "criado": 1796830489
  }
 ]
