@@ -1,35 +1,5 @@
 [
  {
-  "id": "23492619475-1796657515",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kit Ferramenta Chave Magnética Precisão 24 Peças Pequenos Reparos Iphone Android Pc",
-  "preco": 10.99,
-  "desconto": 56,
-  "nota": 4.6,
-  "vendas": 6521,
-  "link": "https://s.shopee.com.br/5AudvgrHSG",
-  "link_site": "https://s.shopee.com.br/2Vtskn5pcI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnt2v53wp64n47",
-  "destaque": true,
-  "criado": 1796657516
- },
- {
-  "id": "23193576254-1796657815",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Luminária Kit 3 Lâmpada Led Spot Sem Fio Controle Remoto Lâmpada Led Sem Fio",
-  "preco": 28.89,
-  "desconto": 68,
-  "nota": 4.8,
-  "vendas": 1613,
-  "link": "https://s.shopee.com.br/60TkvZ1lFt",
-  "link_site": "https://s.shopee.com.br/60TkvZ1lFt",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3nn440ibvmjd6",
-  "destaque": true,
-  "criado": 1796657815
- },
- {
   "id": "58268412229-1796663044",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ba-mq6ei8dwzvuq42",
   "destaque": true,
   "criado": 1796854071
+ },
+ {
+  "id": "58204036149-1796857344",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Espátula Vazada de Silicone Antiaderente Resistente Cozinha Culinária Multiuso",
+  "preco": 12.47,
+  "desconto": 58,
+  "nota": 4.9,
+  "vendas": 650,
+  "link": "https://s.shopee.com.br/6L6f0YI5tT",
+  "link_site": "https://s.shopee.com.br/3qPK1xRkVt",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mqnbzj8vda8053",
+  "destaque": true,
+  "criado": 1796857345
+ },
+ {
+  "id": "28338734033-1796857373",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Arranhador Para Gatos Poste Brinquedo Bolinha Interativo",
+  "preco": 31.6,
+  "desconto": 21,
+  "nota": 4.9,
+  "vendas": 3163,
+  "link": "https://s.shopee.com.br/4Vf0pDSfJD",
+  "link_site": "https://s.shopee.com.br/8VB9aZDZj1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhro7dplle6b02",
+  "destaque": true,
+  "criado": 1796857374
  }
 ]
