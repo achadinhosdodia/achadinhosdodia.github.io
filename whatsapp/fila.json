@@ -1,35 +1,5 @@
 [
  {
-  "id": "14971213287-1796648925",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Café Ananias em pó  para coador aroma chocolate contem 250 gramas",
-  "preco": 22.9,
-  "desconto": 23,
-  "nota": 4.9,
-  "vendas": 913,
-  "link": "https://s.shopee.com.br/70MHxE1zYq",
-  "link_site": "https://s.shopee.com.br/70MHxE1zYq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqwcghpv7n5y72",
-  "destaque": true,
-  "criado": 1796648925
- },
- {
-  "id": "12247118989-1796655710",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Kit 4 Elástico Tiara Para Cabelo Unissex Prendedor Exclusivo ciclista crosfit academia ginastica",
-  "preco": 9.89,
-  "desconto": 34,
-  "nota": 4.8,
-  "vendas": 1475,
-  "link": "https://s.shopee.com.br/40igVTqMsK",
-  "link_site": "https://s.shopee.com.br/5LE45vpYPt",
-  "imagem": "https://cf.shopee.com.br/file/406e0bacd075820ebea789a1637a29a2",
-  "destaque": true,
-  "criado": 1796655711
- },
- {
   "id": "23492619475-1796657515",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mw6qrr2w4ge8af",
   "destaque": true,
   "criado": 1796850382
+ },
+ {
+  "id": "22194225941-1796853911",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "60*80cm Tapete Colchonete Cama Pet Almofada Para Cães e Gatos Colchonete Cama Pet  Confortável PET-06-MD",
+  "preco": 35.0,
+  "desconto": 49,
+  "nota": 4.8,
+  "vendas": 534,
+  "link": "https://s.shopee.com.br/5VXXx5igro",
+  "link_site": "https://s.shopee.com.br/5VXXx5igro",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdvs0xpr9rsz8e",
+  "destaque": true,
+  "criado": 1796853911
+ },
+ {
+  "id": "58205896087-1796854071",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Conjunto Camiseta + Short Moletom Synaworld Central Trap Hip Hop Conjunto Y2k Streetwear Syna Shirt de Verão",
+  "preco": 36.9,
+  "desconto": 47,
+  "nota": 4.8,
+  "vendas": 1390,
+  "link": "https://s.shopee.com.br/LpRnmKOcy",
+  "link_site": "https://s.shopee.com.br/LpRnmKOcy",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ba-mq6ei8dwzvuq42",
+  "destaque": true,
+  "criado": 1796854071
  }
 ]
