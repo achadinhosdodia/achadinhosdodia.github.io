@@ -1,35 +1,5 @@
 [
  {
-  "id": "50866306166-1796594826",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Disjuntor De Janela De Vidro Mini Martelo De Escape De Emergência Chaveiro Ferramentas",
-  "preco": 9.9,
-  "desconto": 49,
-  "nota": 4.8,
-  "vendas": 482,
-  "link": "https://s.shopee.com.br/4VevyiDdFZ",
-  "link_site": "https://s.shopee.com.br/4VevyiDdFZ",
-  "imagem": "https://cf.shopee.com.br/file/8d429375a824db5c44170b40828fe3f9",
-  "destaque": true,
-  "criado": 1796594826
- },
- {
-  "id": "49660787891-1796596375",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Capa protetora para chave de scooter elétrico, adequada para veículos elétricos, capa para controle remoto, capa Ai",
-  "preco": 26.48,
-  "desconto": 55,
-  "nota": 4.9,
-  "vendas": 561,
-  "link": "https://s.shopee.com.br/2qWi1QJXW1",
-  "link_site": "https://s.shopee.com.br/4qHmP6FqPw",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-mu25o4w8im0zce",
-  "destaque": true,
-  "criado": 1796596376
- },
- {
   "id": "58251807217-1796596494",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mlrh04xxdv5sb1",
   "destaque": true,
   "criado": 1796819721
+ },
+ {
+  "id": "19998138865-1796821387",
+  "nicho": "beleza",
+  "titulo": "💄 Achado de Beleza",
+  "nome": "Paleta de sombra cintilante Miss France",
+  "preco": 26.9,
+  "desconto": 11,
+  "nota": 4.9,
+  "vendas": 475,
+  "link": "https://s.shopee.com.br/W8rOg6B19",
+  "link_site": "https://s.shopee.com.br/1BOYBu3ZS4",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8rq3ngm3uv6d8",
+  "destaque": true,
+  "criado": 1796821388
+ },
+ {
+  "id": "48803552555-1796821749",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Lâmpada Bolinha Led 3w G45 E27 Bivolt Bulbo Pequena Para Abajur Lustre Espelho Penteadeira",
+  "preco": 12.94,
+  "desconto": 35,
+  "nota": 4.9,
+  "vendas": 803,
+  "link": "https://s.shopee.com.br/3g5tAuS1I1",
+  "link_site": "https://s.shopee.com.br/3g5tAuS1I1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mipxllrgs83qf8",
+  "destaque": true,
+  "criado": 1796821749
  }
 ]
