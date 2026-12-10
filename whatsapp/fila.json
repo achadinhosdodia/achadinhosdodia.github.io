@@ -1,20 +1,5 @@
 [
  {
-  "id": "41933116210-1796733125",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit com 10, 5 ou 3 Cuecas Boxer Premium Masculina Extremamente Confortável Cueca Box",
-  "preco": 26.89,
-  "desconto": 46,
-  "nota": 4.8,
-  "vendas": 5223,
-  "link": "https://s.shopee.com.br/4fyOjJPreH",
-  "link_site": "https://s.shopee.com.br/qlgAGivRt",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mr93qaevk9hi01",
-  "destaque": true,
-  "criado": 1796733126
- },
- {
   "id": "58200266623-1796736727",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw5-lxjkf13xkehy02",
   "destaque": true,
   "criado": 1796940319
+ },
+ {
+  "id": "22498781114-1796941979",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Teclado Gamer Semi-mecânico Rgb Anti-ghosting",
+  "preco": 38.88,
+  "desconto": 74,
+  "nota": 4.8,
+  "vendas": 715,
+  "link": "https://s.shopee.com.br/AUwFX501Ys",
+  "link_site": "https://s.shopee.com.br/8VBB9PCWDL",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcw6gui5vk1e01",
+  "destaque": true,
+  "criado": 1796941980
  }
 ]
