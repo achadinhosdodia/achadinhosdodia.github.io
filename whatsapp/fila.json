@@ -1,35 +1,5 @@
 [
  {
-  "id": "5196581677-1796731460",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "NIVEA Sabonete Líquido Waterlily & Oil 250ml",
-  "preco": 18.62,
-  "desconto": 15,
-  "nota": 4.9,
-  "vendas": 3481,
-  "link": "https://s.shopee.com.br/8Krh492RbW",
-  "link_site": "https://s.shopee.com.br/4LLYInM4Sr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvvvvipc0t8j2c",
-  "destaque": true,
-  "criado": 1796731461
- },
- {
-  "id": "20899845220-1796731511",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kit 3 Prateleiras de Parede em Vidro Incolor 30 × 10 cm de 6 mm com 6 Suportes Metálicos, Parafusos e Buchas",
-  "preco": 28.99,
-  "desconto": 38,
-  "nota": 4.8,
-  "vendas": 347,
-  "link": "https://s.shopee.com.br/3B9auhy5NX",
-  "link_site": "https://s.shopee.com.br/8pnxf7cvV4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mu9753pycw77a9",
-  "destaque": true,
-  "criado": 1796731511
- },
- {
   "id": "41933116210-1796733125",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jeillccxqp82",
   "destaque": true,
   "criado": 1796936711
+ },
+ {
+  "id": "22101448576-1796940292",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "kit 2/3/5  Luminária Solar 100 Led Solar Light With Sensor For Outdoor Garden Waterproof Solar Led Light Lamp",
+  "preco": 39.9,
+  "desconto": 45,
+  "nota": 4.8,
+  "vendas": 2310,
+  "link": "https://s.shopee.com.br/AKcpIqEPpp",
+  "link_site": "https://s.shopee.com.br/AKcpIqEPpp",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b4-msth79hd0vev8d",
+  "destaque": true,
+  "criado": 1796940292
+ },
+ {
+  "id": "19699234911-1796940319",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Newpet Kit 6/12/18 Filtro Refil Carvao Fonte Cachorro Agua Limpa Bebedouro Gato Original Filtros para bebedouros",
+  "preco": 30.98,
+  "desconto": 47,
+  "nota": 5.0,
+  "vendas": 1441,
+  "link": "https://s.shopee.com.br/7pvUKHIelU",
+  "link_site": "https://s.shopee.com.br/7pvUKHIelU",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw5-lxjkf13xkehy02",
+  "destaque": true,
+  "criado": 1796940319
  }
 ]
