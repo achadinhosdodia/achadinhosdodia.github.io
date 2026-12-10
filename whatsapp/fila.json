@@ -1,20 +1,5 @@
 [
  {
-  "id": "19402132191-1796664714",
-  "nicho": "games",
-  "titulo": "🎮 Achado Gamer",
-  "nome": "Capa Para PS5 Vertical Slim FAT Digital Antipoeira Case Protetora Flanelado",
-  "preco": 19.9,
-  "desconto": 20,
-  "nota": 4.7,
-  "vendas": 523,
-  "link": "https://s.shopee.com.br/80EpR8cbKR",
-  "link_site": "https://s.shopee.com.br/3VmQ4rtjT1",
-  "imagem": "https://cf.shopee.com.br/file/12eb0f46c0216e6c4689702fbbb3d827",
-  "destaque": true,
-  "criado": 1796664715
- },
- {
   "id": "23294930981-1796670330",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvqkbqpm84qrce",
   "destaque": true,
   "criado": 1796906193
+ },
+ {
+  "id": "21699664150-1796907785",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Par De Luva Mágica Multiuso Silicone Escova de Limpeza para Lavar Louças,Pratos,Pet e Carro",
+  "preco": 13.88,
+  "desconto": 61,
+  "nota": 4.8,
+  "vendas": 503,
+  "link": "https://s.shopee.com.br/60TpXfck1v",
+  "link_site": "https://s.shopee.com.br/60TpXfck1v",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9pz0sltub5u07",
+  "destaque": true,
+  "criado": 1796907785
  }
 ]
