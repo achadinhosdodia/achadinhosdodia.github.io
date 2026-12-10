@@ -1,20 +1,5 @@
 [
  {
-  "id": "40676663478-1796681048",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 10 Organizadores Multiuso Para Geladeira, Cozinha E Despensa Em Acrílico Transparente",
-  "preco": 74.9,
-  "desconto": 31,
-  "nota": 4.9,
-  "vendas": 1041,
-  "link": "https://s.shopee.com.br/1W1Lzt7rK4",
-  "link_site": "https://s.shopee.com.br/2VttBj4OcM",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhbwmr71j9j9bd",
-  "destaque": true,
-  "criado": 1796681049
- },
- {
   "id": "58217492444-1796681247",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mu39wypp4feo46",
   "destaque": true,
   "criado": 1796909778
+ },
+ {
+  "id": "58200512845-1796917015",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Comedouro Gato Cachorro Cães Pet Duplo Madeira 2 Tigelas Alumínio 400ml Resistente Água",
+  "preco": 40.0,
+  "desconto": 56,
+  "nota": 4.7,
+  "vendas": 1379,
+  "link": "https://s.shopee.com.br/7KzDIgfrUG",
+  "link_site": "https://s.shopee.com.br/7KzDIgfrUG",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvm29ay53403dd",
+  "destaque": true,
+  "criado": 1796917015
  }
 ]
