@@ -1,20 +1,5 @@
 [
  {
-  "id": "58251365306-1796663343",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "PRIMER 350ML TEKBOND",
-  "preco": 19.9,
-  "desconto": 43,
-  "nota": 4.9,
-  "vendas": 775,
-  "link": "https://s.shopee.com.br/5LE4EfHTHr",
-  "link_site": "https://s.shopee.com.br/5LE4EfHTHr",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82250-mhrzwt42wtmteb",
-  "destaque": true,
-  "criado": 1796663343
- },
- {
   "id": "19402132191-1796664714",
   "nicho": "games",
   "titulo": "🎮 Achado Gamer",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258h-mg6z52ruwydn36",
   "destaque": true,
   "criado": 1796904082
+ },
+ {
+  "id": "58205500149-1796906192",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Coleira Pet Personalizada para Cachorro Gato Macho Fêmea – Com Nome Gravado",
+  "preco": 24.99,
+  "desconto": 22,
+  "nota": 4.9,
+  "vendas": 868,
+  "link": "https://s.shopee.com.br/3qPKvrvVRp",
+  "link_site": "https://s.shopee.com.br/40il8Aus87",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvqkbqpm84qrce",
+  "destaque": true,
+  "criado": 1796906193
  }
 ]
