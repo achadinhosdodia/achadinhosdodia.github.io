@@ -1,35 +1,5 @@
 [
  {
-  "id": "22398356903-1796684790",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Cinto Liso Masculino Largo De Luxo Alta Qualidade Couro Genuíno Fivela",
-  "preco": 18.0,
-  "desconto": 65,
-  "nota": 4.8,
-  "vendas": 1187,
-  "link": "https://s.shopee.com.br/AAJKO64gzj",
-  "link_site": "https://s.shopee.com.br/8pnwneEASs",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7tgtnfz57pe1b",
-  "destaque": true,
-  "criado": 1796684791
- },
- {
-  "id": "58265892092-1796684884",
-  "nicho": "premium",
-  "titulo": "💎 Oferta Premium",
-  "nome": "PC Gamer Forge, Intel Core i5, 16GB DE RAM, SSD 240GB, Completo com Monitor + Periféricos",
-  "preco": 1518.9,
-  "desconto": 20,
-  "nota": 4.9,
-  "vendas": 411,
-  "link": "https://s.shopee.com.br/6L6bp9yNUF",
-  "link_site": "https://s.shopee.com.br/6fjSDlxS9m",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mrq5lg2s5f5wc2",
-  "destaque": true,
-  "criado": 1796684885
- },
- {
   "id": "52554758132-1796686375",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4s4oyypg0g116",
   "destaque": true,
   "criado": 1796923925
+ },
+ {
+  "id": "49209742986-1796929331",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Body Feminino Regata Alça Grossas Collant Decote Quadrado Básico Casual Dia Noite Bori Suplex",
+  "preco": 18.99,
+  "desconto": 62,
+  "nota": 4.8,
+  "vendas": 979,
+  "link": "https://s.shopee.com.br/5Auiwnmh5E",
+  "link_site": "https://s.shopee.com.br/5qAPk1otoT",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-821g8-mgqitljvaww90e",
+  "destaque": true,
+  "criado": 1796929332
+ },
+ {
+  "id": "23193742245-1796929552",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Brinquedo De Abacate Com Catnip Para Gatos - Nosso Lar",
+  "preco": 10.9,
+  "desconto": 73,
+  "nota": 4.8,
+  "vendas": 1097,
+  "link": "https://s.shopee.com.br/2gDNyShQhE",
+  "link_site": "https://s.shopee.com.br/9fN8JKGmV0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6shsvun1yy85e",
+  "destaque": true,
+  "criado": 1796929553
  }
 ]
