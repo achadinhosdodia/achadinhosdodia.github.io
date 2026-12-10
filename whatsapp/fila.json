@@ -1,35 +1,5 @@
 [
  {
-  "id": "52554758132-1796686375",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Suporte De Parede Porta Controle Remoto Tv Universal Duplo Ar Ventilador",
-  "preco": 15.3,
-  "desconto": 49,
-  "nota": 4.8,
-  "vendas": 844,
-  "link": "https://s.shopee.com.br/8KrgEXj8wc",
-  "link_site": "https://s.shopee.com.br/2qWjgR4Ujt",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjvqfxie40zlc1",
-  "destaque": true,
-  "criado": 1796686376
- },
- {
-  "id": "15608555311-1796731334",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit Colmeia Organizadora de Gaveta Transparente PP, P, M, G Para Closet e Armários",
-  "preco": 35.9,
-  "desconto": 64,
-  "nota": 4.8,
-  "vendas": 675,
-  "link": "https://s.shopee.com.br/5fqvt6Fooy",
-  "link_site": "https://s.shopee.com.br/4B286LM0kc",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mujvgr6yieio0c",
-  "destaque": true,
-  "criado": 1796731334
- },
- {
   "id": "5196581677-1796731460",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6shsvun1yy85e",
   "destaque": true,
   "criado": 1796929553
+ },
+ {
+  "id": "58268871520-1796936511",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Suporte Para PS5 Playtation Slim de Parede Gamer Suporte Console Controles Reforçado Premium Vertical",
+  "preco": 20.96,
+  "desconto": 65,
+  "nota": 4.8,
+  "vendas": 301,
+  "link": "https://s.shopee.com.br/6q2x45H8Xe",
+  "link_site": "https://s.shopee.com.br/6fjWrmHhgN",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mthce1xhc3y984",
+  "destaque": true,
+  "criado": 1796936513
+ },
+ {
+  "id": "23193474101-1796936710",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Coleira colar de cordas trançadas ajustável com plaquinha de identificação para cachorro e gato",
+  "preco": 15.29,
+  "desconto": 39,
+  "nota": 5.0,
+  "vendas": 2147,
+  "link": "https://s.shopee.com.br/AUwFR3Aipc",
+  "link_site": "https://s.shopee.com.br/907ReIGMb6",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jeillccxqp82",
+  "destaque": true,
+  "criado": 1796936711
  }
 ]
