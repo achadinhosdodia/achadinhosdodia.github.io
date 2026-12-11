@@ -1,35 +1,5 @@
 [
  {
-  "id": "46452438081-1796819578",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Organizador De Mesa 3 Gavetas Porta Tudo Micro - Monte Libano",
-  "preco": 19.99,
-  "desconto": 71,
-  "nota": 4.7,
-  "vendas": 1398,
-  "link": "https://s.shopee.com.br/AAJMsN3om0",
-  "link_site": "https://s.shopee.com.br/AAJMsN3om0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqjngfp9qmae8",
-  "destaque": true,
-  "criado": 1796819578
- },
- {
-  "id": "18799077517-1796819616",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Tripé Universal Com Nível Câmeras Celulares 1,02m Pronto Entrega",
-  "preco": 24.99,
-  "desconto": 50,
-  "nota": 4.6,
-  "vendas": 1232,
-  "link": "https://s.shopee.com.br/9fN6HUia1Q",
-  "link_site": "https://s.shopee.com.br/9fN6HUia1Q",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcdo-ls4ob8442d3j98",
-  "destaque": true,
-  "criado": 1796819616
- },
- {
   "id": "58214016515-1796819683",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82625-mlpgnmk191c515",
   "destaque": true,
   "criado": 1797024996
+ },
+ {
+  "id": "23698826214-1797026671",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "KIT Mordedor Com Apito, Brinquedo Cachorro Pet Pequeno Médio Porte Brinquedinho Pet Mordedor",
+  "preco": 13.9,
+  "desconto": 37,
+  "nota": 4.8,
+  "vendas": 885,
+  "link": "https://s.shopee.com.br/9pgaIn3xoD",
+  "link_site": "https://s.shopee.com.br/8VBCiLCxPT",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mqy5gwleawatf9",
+  "destaque": true,
+  "criado": 1797026672
+ },
+ {
+  "id": "22594157918-1797026835",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Camiseta/Blusa feminina moda fashion tecido duna com elástico Moda 2026",
+  "preco": 36.58,
+  "desconto": 41,
+  "nota": 4.9,
+  "vendas": 2944,
+  "link": "https://s.shopee.com.br/6L6i8XzAiK",
+  "link_site": "https://s.shopee.com.br/8po378pee7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmm114w01dt6a",
+  "destaque": true,
+  "criado": 1797026836
  }
 ]
