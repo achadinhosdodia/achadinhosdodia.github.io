@@ -1,35 +1,5 @@
 [
  {
-  "id": "40360368378-1796744093",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Sandalia Slide Feminina Ortopedica Palmilha Anatômica e Estilo Casual",
-  "preco": 88.35,
-  "desconto": 44,
-  "nota": 4.9,
-  "vendas": 3959,
-  "link": "https://s.shopee.com.br/9V3egkNJDr",
-  "link_site": "https://s.shopee.com.br/9V3egkNJDr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mptaumkcjc3nfc",
-  "destaque": true,
-  "criado": 1796744093
- },
- {
-  "id": "58263835834-1796749315",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Multímetro Digital XL830L com Luz de Fundo Bateria e sonda Tensão CA CC Corrente Resistência Testador Elétrico Portátil",
-  "preco": 28.49,
-  "desconto": 21,
-  "nota": 4.8,
-  "vendas": 452,
-  "link": "https://s.shopee.com.br/LpPrsZS7t",
-  "link_site": "https://s.shopee.com.br/3qPI2JQs5H",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825am-mti63752smpw99",
-  "destaque": true,
-  "criado": 1796749316
- },
- {
   "id": "58211842722-1796749379",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-msabe49fmkg56f",
   "destaque": true,
   "criado": 1796990680
+ },
+ {
+  "id": "23398830440-1796994125",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Brinquedo de Mastigar para Grandes Cachorro Limpeza Dental Moagem Resistente e Sabor Bacon",
+  "preco": 20.68,
+  "desconto": 52,
+  "nota": 4.9,
+  "vendas": 553,
+  "link": "https://s.shopee.com.br/2BH8ZRxmxe",
+  "link_site": "https://s.shopee.com.br/2BH8ZS2G0Q",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mv327yrq0ow095",
+  "destaque": true,
+  "criado": 1796994126
+ },
+ {
+  "id": "22593638411-1796994240",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "VL02 - Capa Para Volante De Carro Antiderrapante Fibra de Carbono Respirável Esponja Almofada Universal 38cm",
+  "preco": 43.99,
+  "desconto": 45,
+  "nota": 4.9,
+  "vendas": 312,
+  "link": "https://s.shopee.com.br/6AnHKvsWqt",
+  "link_site": "https://s.shopee.com.br/9zzztye0M5",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra2r-m4uu0ow1pumw79",
+  "destaque": true,
+  "criado": 1796994240
  }
 ]
