@@ -1,35 +1,5 @@
 [
  {
-  "id": "48803552555-1796821749",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Lâmpada Bolinha Led 3w G45 E27 Bivolt Bulbo Pequena Para Abajur Lustre Espelho Penteadeira",
-  "preco": 12.94,
-  "desconto": 35,
-  "nota": 4.9,
-  "vendas": 803,
-  "link": "https://s.shopee.com.br/3g5tAuS1I1",
-  "link_site": "https://s.shopee.com.br/3g5tAuS1I1",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mipxllrgs83qf8",
-  "destaque": true,
-  "criado": 1796821749
- },
- {
-  "id": "21898037256-1796823390",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Sandália Rasteirinha Casual Dia a Dia Confortável Brilho Strass Antiderrapante",
-  "preco": 29.93,
-  "desconto": 63,
-  "nota": 4.8,
-  "vendas": 2009,
-  "link": "https://s.shopee.com.br/1LhyQV7AgF",
-  "link_site": "https://s.shopee.com.br/4qHqavtR0o",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mlqx18l4mw3of9",
-  "destaque": true,
-  "criado": 1796823391
- },
- {
   "id": "20199070673-1796828895",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lp-mnrboqih32f821",
   "destaque": true,
   "criado": 1797030248
+ },
+ {
+  "id": "22094576670-1797032025",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Mochila Térmica Grande 20L Cooler Portátil Resistente Impermeável Piqueniques Viagens Esportes Ar Livre",
+  "preco": 39.99,
+  "desconto": 75,
+  "nota": 4.9,
+  "vendas": 2697,
+  "link": "https://s.shopee.com.br/2LaZT8ST3n",
+  "link_site": "https://s.shopee.com.br/9V3k0J5EzA",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-mw9vu1drjw23b9",
+  "destaque": true,
+  "criado": 1797032026
+ },
+ {
+  "id": "22498718852-1797032212",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Cesto De Roupas Dobrável Multiuso 40 Litros Impermeável Compacto E Versátil 40L Para Roupa Calça",
+  "preco": 14.87,
+  "desconto": 43,
+  "nota": 4.8,
+  "vendas": 3180,
+  "link": "https://s.shopee.com.br/2BH9H2nuCC",
+  "link_site": "https://s.shopee.com.br/1Ceh3wZB3",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratj-mak1ler87ujn77",
+  "destaque": true,
+  "criado": 1797032213
  }
 ]
