@@ -1,35 +1,5 @@
 [
  {
-  "id": "19797315956-1796771056",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Escorredor Louça Secador Porta Talheres Não Enferruja Preto",
-  "preco": 35.06,
-  "desconto": 49,
-  "nota": 4.7,
-  "vendas": 1640,
-  "link": "https://s.shopee.com.br/1LhxSbFvZL",
-  "link_site": "https://s.shopee.com.br/1LhxSbFvZL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mqq6iqycyha9f5",
-  "destaque": true,
-  "criado": 1796771056
- },
- {
-  "id": "58254063850-1796771075",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "TP-link UB500 - Adaptador Nano USB Bluetooth 5.3 para PC",
-  "preco": 54.9,
-  "desconto": 42,
-  "nota": 5.0,
-  "vendas": 322,
-  "link": "https://s.shopee.com.br/4fyPQkTESf",
-  "link_site": "https://s.shopee.com.br/4fyPQkTESf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjy965az5bep20",
-  "destaque": true,
-  "criado": 1796771075
- },
- {
   "id": "58218113027-1796771135",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824iy-mphcxy2gpoge14",
   "destaque": true,
   "criado": 1797015947
+ },
+ {
+  "id": "22094672956-1797023052",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Porta Retrato com Base Madeira e Vidro Duplo Personalizado Presente Romântico Decorativo",
+  "preco": 19.98,
+  "desconto": 13,
+  "nota": 4.7,
+  "vendas": 1866,
+  "link": "https://s.shopee.com.br/9pgaEeEu0H",
+  "link_site": "https://s.shopee.com.br/1Li271q8r5",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mibr3kiacwzn4c",
+  "destaque": true,
+  "criado": 1797023053
+ },
+ {
+  "id": "58251498745-1797023091",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Jornal tapete Higiênico Grande ate 300 folhas Biodegradável para Pet Descartável Ótimo Custo X Benefício",
+  "preco": 18.9,
+  "desconto": 58,
+  "nota": 4.8,
+  "vendas": 3990,
+  "link": "https://s.shopee.com.br/2qWptpVXUf",
+  "link_site": "https://s.shopee.com.br/8po32r96ua",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhut3bthr4ee26",
+  "destaque": true,
+  "criado": 1797023092
  }
 ]
