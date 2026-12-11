@@ -1,35 +1,5 @@
 [
  {
-  "id": "58211842722-1796749379",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Mochila Térmica Bag Freezer Cooler Gelo Bolsa Bebidas Anti Vazamento Praia Camping Premium - 18 litros",
-  "preco": 35.06,
-  "desconto": 24,
-  "nota": 4.9,
-  "vendas": 1705,
-  "link": "https://s.shopee.com.br/BVzfe855J",
-  "link_site": "https://s.shopee.com.br/4B28Qzsmkc",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pg-mozsqaz74bv0b8",
-  "destaque": true,
-  "criado": 1796749379
- },
- {
-  "id": "22893485360-1796749561",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Relógio de Decoração para Escritório, Relógio De Parede, Relógio de Pilha",
-  "preco": 25.98,
-  "desconto": 48,
-  "nota": 4.9,
-  "vendas": 625,
-  "link": "https://s.shopee.com.br/9zzvNvVj5G",
-  "link_site": "https://s.shopee.com.br/8pnxzmaEhK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msy93dnurvuv81",
-  "destaque": true,
-  "criado": 1796749562
- },
- {
   "id": "22593539250-1796749671",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra2r-m4uu0ow1pumw79",
   "destaque": true,
   "criado": 1796994240
+ },
+ {
+  "id": "22194167962-1796995977",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Suporte de Controle PlayStation, Xbox, Switch - Gengar Pokémon",
+  "preco": 40.0,
+  "desconto": 20,
+  "nota": 4.9,
+  "vendas": 314,
+  "link": "https://s.shopee.com.br/9zzzvxuJYm",
+  "link_site": "https://s.shopee.com.br/2LaYnsN5Xe",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mljn8rkhglxje4",
+  "destaque": true,
+  "criado": 1796995977
+ },
+ {
+  "id": "23698029372-1796996131",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "JOGO DE CAMA Queen 500 Fios Percal Toque Algodão + 2 Fronhas 50x70 | Cobre Leito Luxo Sem Elástico",
+  "preco": 39.28,
+  "desconto": 45,
+  "nota": 4.7,
+  "vendas": 4340,
+  "link": "https://s.shopee.com.br/6AnHN64SrD",
+  "link_site": "https://s.shopee.com.br/3qPMaoCw0G",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mnmy209iybcya0",
+  "destaque": true,
+  "criado": 1796996132
  }
 ]
