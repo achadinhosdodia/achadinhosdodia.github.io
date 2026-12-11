@@ -1,20 +1,5 @@
 [
  {
-  "id": "23199459026-1796758427",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Porta Pincéis Maquiagem Organizador Mesa Porta Canetas Laço Elegante",
-  "preco": 21.8,
-  "desconto": 45,
-  "nota": 4.7,
-  "vendas": 1554,
-  "link": "https://s.shopee.com.br/2BH4Dg9Rkz",
-  "link_site": "https://s.shopee.com.br/2BH4Dg9aKk",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mrx1thcyvshwd3",
-  "destaque": true,
-  "criado": 1796758428
- },
- {
   "id": "58267811082-1796763941",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262t-mkskbva44t1hf1",
   "destaque": true,
   "criado": 1797001705
+ },
+ {
+  "id": "57258122803-1797003360",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Lanterna LED mais poderosa 30000000LM LED  forte luz táctica tocha grande luz recarregável",
+  "preco": 59.0,
+  "desconto": 52,
+  "nota": 4.8,
+  "vendas": 2964,
+  "link": "https://s.shopee.com.br/4Vf3WJ9xUS",
+  "link_site": "https://s.shopee.com.br/2BH8k1JBWo",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81ztw-mmk2syzwr6yr44",
+  "destaque": true,
+  "criado": 1797003361
  }
 ]
