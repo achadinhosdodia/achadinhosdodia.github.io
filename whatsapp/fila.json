@@ -1,20 +1,5 @@
 [
  {
-  "id": "19998138865-1796821387",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Paleta de sombra cintilante Miss France",
-  "preco": 26.9,
-  "desconto": 11,
-  "nota": 4.9,
-  "vendas": 475,
-  "link": "https://s.shopee.com.br/W8rOg6B19",
-  "link_site": "https://s.shopee.com.br/1BOYBu3ZS4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8rq3ngm3uv6d8",
-  "destaque": true,
-  "criado": 1796821388
- },
- {
   "id": "48803552555-1796821749",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lycomxmsjbc571",
   "destaque": true,
   "criado": 1797028541
+ },
+ {
+  "id": "58210000530-1797030248",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Coleira Para Animais de Estimação Gato Cães Cão Cachorro Regulagem Ajustável e Sino Várias Estampas Cores",
+  "preco": 7.99,
+  "desconto": 80,
+  "nota": 4.9,
+  "vendas": 555,
+  "link": "https://s.shopee.com.br/4qHuPh8OER",
+  "link_site": "https://s.shopee.com.br/4qHuPh8OER",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lp-mnrboqih32f821",
+  "destaque": true,
+  "criado": 1797030248
  }
 ]
