@@ -1,35 +1,5 @@
 [
  {
-  "id": "58214016515-1796819683",
-  "nicho": "beleza",
-  "titulo": "💄 Achado de Beleza",
-  "nome": "Rímel com Aplicador Tubo de Aço À Prova D'Água, Alonga, Volumoso, Cílios Separados Sem Borra de Aranha, Longa Duração",
-  "preco": 39.9,
-  "desconto": 49,
-  "nota": 4.7,
-  "vendas": 527,
-  "link": "https://s.shopee.com.br/9pgWTsSaaB",
-  "link_site": "https://s.shopee.com.br/9pgWTsSaaB",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-msm6ffhsunt3f9",
-  "destaque": true,
-  "criado": 1796819683
- },
- {
-  "id": "22594231608-1796819721",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "1/2/3/4/5/6PCS Tela Mosquiteiro Janela 130x150cm Removível com Fecho Contato e Fita Dupla Face",
-  "preco": 10.99,
-  "desconto": 63,
-  "nota": 4.7,
-  "vendas": 1438,
-  "link": "https://s.shopee.com.br/2VtvkRbLtc",
-  "link_site": "https://s.shopee.com.br/2VtvkRbLtc",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mlrh04xxdv5sb1",
-  "destaque": true,
-  "criado": 1796819721
- },
- {
   "id": "19998138865-1796821387",
   "nicho": "beleza",
   "titulo": "💄 Achado de Beleza",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmm114w01dt6a",
   "destaque": true,
   "criado": 1797026836
+ },
+ {
+  "id": "22898038879-1797028485",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Escova Eletrica Limpeza Mop Giratorio Recarregavel Sem Fio Cabo Extensor 9 em 1 Banheiro Piso Rejunte Azulejo Cozinha",
+  "preco": 64.8,
+  "desconto": 57,
+  "nota": 4.8,
+  "vendas": 3036,
+  "link": "https://s.shopee.com.br/80Ew9UpYwa",
+  "link_site": "https://s.shopee.com.br/80Ew9UpYwa",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-murv0hqdv2m9ca",
+  "destaque": true,
+  "criado": 1797028485
+ },
+ {
+  "id": "20599334746-1797028541",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Termômetro De Testa Infravermelha Digital",
+  "preco": 24.89,
+  "desconto": 79,
+  "nota": 4.8,
+  "vendas": 915,
+  "link": "https://s.shopee.com.br/7KzFMKqPpq",
+  "link_site": "https://s.shopee.com.br/7KzFMKqPpq",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lycomxmsjbc571",
+  "destaque": true,
+  "criado": 1797028541
  }
 ]
