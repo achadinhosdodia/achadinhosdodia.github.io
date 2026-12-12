@@ -1,20 +1,5 @@
 [
  {
-  "id": "23193742245-1796929552",
-  "nicho": "pet",
-  "titulo": "🐾 Achado Pet",
-  "nome": "Brinquedo De Abacate Com Catnip Para Gatos - Nosso Lar",
-  "preco": 10.9,
-  "desconto": 73,
-  "nota": 4.8,
-  "vendas": 1097,
-  "link": "https://s.shopee.com.br/2gDNyShQhE",
-  "link_site": "https://s.shopee.com.br/9fN8JKGmV0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6shsvun1yy85e",
-  "destaque": true,
-  "criado": 1796929553
- },
- {
   "id": "58268871520-1796936511",
   "nicho": "games",
   "titulo": "🎮 Achado Gamer",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mrrj7ybaummf2d",
   "destaque": true,
   "criado": 1797116732
+ },
+ {
+  "id": "58202079236-1797118530",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Cômoda Paolo 5 Gavetas 1 Porta Sapateira  Shark Móveis",
+  "preco": 299.9,
+  "desconto": 14,
+  "nota": 4.7,
+  "vendas": 702,
+  "link": "https://s.shopee.com.br/2qWrf46F3O",
+  "link_site": "https://s.shopee.com.br/3qPOqu6QDc",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mid02v1o9m2r1a",
+  "destaque": true,
+  "criado": 1797118531
  }
 ]
