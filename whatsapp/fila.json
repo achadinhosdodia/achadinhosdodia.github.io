@@ -1,35 +1,5 @@
 [
  {
-  "id": "22693511862-1796923924",
-  "nicho": "pet",
-  "titulo": "🐾 Achado Pet",
-  "nome": "Arranhador Adesivo Premium:  Sofá, Cama e Móveis Para Gato - Protetor Pet",
-  "preco": 17.8,
-  "desconto": 22,
-  "nota": 4.8,
-  "vendas": 4356,
-  "link": "https://s.shopee.com.br/80EuDov75u",
-  "link_site": "https://s.shopee.com.br/8KrkcQyAwC",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4s4oyypg0g116",
-  "destaque": true,
-  "criado": 1796923925
- },
- {
-  "id": "49209742986-1796929331",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Body Feminino Regata Alça Grossas Collant Decote Quadrado Básico Casual Dia Noite Bori Suplex",
-  "preco": 18.99,
-  "desconto": 62,
-  "nota": 4.8,
-  "vendas": 979,
-  "link": "https://s.shopee.com.br/5Auiwnmh5E",
-  "link_site": "https://s.shopee.com.br/5qAPk1otoT",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-821g8-mgqitljvaww90e",
-  "destaque": true,
-  "criado": 1796929332
- },
- {
   "id": "23193742245-1796929552",
   "nicho": "pet",
   "titulo": "🐾 Achado Pet",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mmndmaawk64nb5",
   "destaque": true,
   "criado": 1797113217
+ },
+ {
+  "id": "22993543152-1797116624",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Bolinha Com Guizo Brinquedo Para Gato Colorido",
+  "preco": 9.89,
+  "desconto": 50,
+  "nota": 4.8,
+  "vendas": 1196,
+  "link": "https://s.shopee.com.br/7KzGz9deDM",
+  "link_site": "https://s.shopee.com.br/2Vu1EGvynp",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2v9c7nvwsnnba",
+  "destaque": true,
+  "criado": 1797116625
+ },
+ {
+  "id": "22394903623-1797116731",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Kit 05 Pano Microfibra 60x80 Chão Carro Estética Automotiva Secagem Alta Absorção",
+  "preco": 29.98,
+  "desconto": 40,
+  "nota": 4.7,
+  "vendas": 1851,
+  "link": "https://s.shopee.com.br/1Li3qFWvcB",
+  "link_site": "https://s.shopee.com.br/80ExmVBwsZ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mrrj7ybaummf2d",
+  "destaque": true,
+  "criado": 1797116732
  }
 ]
