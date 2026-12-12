@@ -1,20 +1,5 @@
 [
  {
-  "id": "58204036149-1796857344",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Espátula Vazada de Silicone Antiaderente Resistente Cozinha Culinária Multiuso",
-  "preco": 12.47,
-  "desconto": 58,
-  "nota": 4.9,
-  "vendas": 650,
-  "link": "https://s.shopee.com.br/6L6f0YI5tT",
-  "link_site": "https://s.shopee.com.br/3qPK1xRkVt",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mqnbzj8vda8053",
-  "destaque": true,
-  "criado": 1796857345
- },
- {
   "id": "28338734033-1796857373",
   "nicho": "pet",
   "titulo": "🐾 Achado Pet",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgto3rzqt7nv52",
   "destaque": true,
   "criado": 1797089604
+ },
+ {
+  "id": "23693523367-1797094988",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Envelope c/200un Esterilização Embalagem Autoclave 9x20cm Pacote Saquinho Manicure Alicate Cutícula",
+  "preco": 25.89,
+  "desconto": 20,
+  "nota": 5.0,
+  "vendas": 2186,
+  "link": "https://s.shopee.com.br/2qWrE7PbxY",
+  "link_site": "https://s.shopee.com.br/2qWrE7PbxY",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mo5sz468308x39",
+  "destaque": true,
+  "criado": 1797094988
  }
 ]
