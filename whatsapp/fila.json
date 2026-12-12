@@ -1,35 +1,5 @@
 [
  {
-  "id": "28338734033-1796857373",
-  "nicho": "pet",
-  "titulo": "🐾 Achado Pet",
-  "nome": "Arranhador Para Gatos Poste Brinquedo Bolinha Interativo",
-  "preco": 31.6,
-  "desconto": 21,
-  "nota": 4.9,
-  "vendas": 3163,
-  "link": "https://s.shopee.com.br/4Vf0pDSfJD",
-  "link_site": "https://s.shopee.com.br/8VB9aZDZj1",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhro7dplle6b02",
-  "destaque": true,
-  "criado": 1796857374
- },
- {
-  "id": "21298285739-1796859135",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Tornozeleira Elástica de Compressão Ajustável para Esportes Suporte Estabilizador Confortável Uso Diário",
-  "preco": 11.99,
-  "desconto": 69,
-  "nota": 4.9,
-  "vendas": 723,
-  "link": "https://s.shopee.com.br/9fN70jFpv5",
-  "link_site": "https://s.shopee.com.br/3qPK40buGv",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mu27ovf6kn42ec",
-  "destaque": true,
-  "criado": 1796859136
- },
- {
   "id": "23493597502-1796904081",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mo5sz468308x39",
   "destaque": true,
   "criado": 1797094988
+ },
+ {
+  "id": "48317836170-1797096954",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Puxa Saco Porta Sacola Plástica Organizador Transparente Saco De Cozinha Dispenser Sacola Plástica Lavanderia Parede",
+  "preco": 7.98,
+  "desconto": 65,
+  "nota": 4.9,
+  "vendas": 2205,
+  "link": "https://s.shopee.com.br/7VIgowmd0P",
+  "link_site": "https://s.shopee.com.br/W8wU5D8i2",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mua0dxikdh4x87",
+  "destaque": true,
+  "criado": 1797096955
+ },
+ {
+  "id": "44915338553-1797097026",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Tapete Higiênico Para Cachorro 50 Unidades 50x60cm Com Gel Absorvente Fralda Manta Pet Cão",
+  "preco": 48.9,
+  "desconto": 30,
+  "nota": 4.9,
+  "vendas": 2524,
+  "link": "https://s.shopee.com.br/3g5yFz3Spc",
+  "link_site": "https://s.shopee.com.br/115D55DgWd",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mrez1cew2oed35",
+  "destaque": true,
+  "criado": 1797097026
  }
 ]
