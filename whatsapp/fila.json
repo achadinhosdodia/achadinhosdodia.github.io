@@ -1,35 +1,5 @@
 [
  {
-  "id": "20199070673-1796828895",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Ventilador elétrico solar Lampião  de portátil emergências de energia ao prova de água ventiladores",
-  "preco": 39.99,
-  "desconto": 11,
-  "nota": 4.9,
-  "vendas": 1979,
-  "link": "https://s.shopee.com.br/BW18eq83d",
-  "link_site": "https://s.shopee.com.br/BW18eq83d",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-locsfzesiyto90",
-  "destaque": true,
-  "criado": 1796828895
- },
- {
-  "id": "58264684746-1796830488",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Aparador Removedor de Pelos De Nariz Orelha Rosto Depilador Portátil Elétrico À Pilha Recarregável",
-  "preco": 14.99,
-  "desconto": 44,
-  "nota": 4.8,
-  "vendas": 527,
-  "link": "https://s.shopee.com.br/9AQpt1Owru",
-  "link_site": "https://s.shopee.com.br/70MLJ2X82X",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mqxdrjv7cemff6",
-  "destaque": true,
-  "criado": 1796830489
- },
- {
   "id": "58202267609-1796835985",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratj-mak1ler87ujn77",
   "destaque": true,
   "criado": 1797032213
+ },
+ {
+  "id": "23399163578-1797078805",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "78 x 62cm Tapete Higiênico EVA Coletor de Areia Para Gato Lavável Dupla Camada Compatível com Caixa de Areia",
+  "preco": 32.99,
+  "desconto": 64,
+  "nota": 4.9,
+  "vendas": 1441,
+  "link": "https://s.shopee.com.br/4LLeiLzfFl",
+  "link_site": "https://s.shopee.com.br/1CfYOKYm0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgw1jgqq8sg092",
+  "destaque": true,
+  "criado": 1797078806
+ },
+ {
+  "id": "23596914206-1797078865",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Suporte Multifuncional para Celular no Carro Ajustável e Pronto para Uso em Diferentes Ângulos",
+  "preco": 17.25,
+  "desconto": 14,
+  "nota": 4.6,
+  "vendas": 1907,
+  "link": "https://s.shopee.com.br/AAJRf8tZqP",
+  "link_site": "https://s.shopee.com.br/1gKtXWPw6V",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98p-lltkvmm6l357d5",
+  "destaque": true,
+  "criado": 1797078865
  }
 ]
