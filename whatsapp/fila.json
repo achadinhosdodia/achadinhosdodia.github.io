@@ -1,35 +1,5 @@
 [
  {
-  "id": "22496949585-1796909525",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Camiseta Oversized Casual Básica Lisa Reta",
-  "preco": 49.9,
-  "desconto": 29,
-  "nota": 4.8,
-  "vendas": 2242,
-  "link": "https://s.shopee.com.br/2BH70cTmVb",
-  "link_site": "https://s.shopee.com.br/4LLbabPrYi",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfbappqvny8712",
-  "destaque": true,
-  "criado": 1796909526
- },
- {
-  "id": "2976715528-1796909619",
-  "nicho": "games",
-  "titulo": "🎮 Achado Gamer",
-  "nome": "Cooler Gamer Celular Turbofan X-13 Alta Rpm (9 lâminas)",
-  "preco": 20.99,
-  "desconto": 48,
-  "nota": 4.8,
-  "vendas": 303,
-  "link": "https://s.shopee.com.br/W8t1fBIbm",
-  "link_site": "https://s.shopee.com.br/W8t1fBIbm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-max9llslehh5c6",
-  "destaque": true,
-  "criado": 1796909619
- },
- {
   "id": "58270016093-1796909778",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260p-mlp6kaj9dekj36",
   "destaque": true,
   "criado": 1797104169
+ },
+ {
+  "id": "21099859263-1797111429",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Limpador de óculos/limpador de óculos portátil ultramacio multifuncional/pano de microfibra/escova macia de limpeza",
+  "preco": 7.68,
+  "desconto": 37,
+  "nota": 4.8,
+  "vendas": 1282,
+  "link": "https://s.shopee.com.br/qln9GNvUT",
+  "link_site": "https://s.shopee.com.br/9fNBfUqA2M",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdyq149xuwarff",
+  "destaque": true,
+  "criado": 1797111430
+ },
+ {
+  "id": "58212420041-1797111498",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Coleira para cachorro regulagem no pescoço pet material robusto e resistente a puxões",
+  "preco": 19.49,
+  "desconto": 35,
+  "nota": 4.9,
+  "vendas": 410,
+  "link": "https://s.shopee.com.br/1Li3kGBCiM",
+  "link_site": "https://s.shopee.com.br/30qHjK97aK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mpdynyhmk8w6ad",
+  "destaque": true,
+  "criado": 1797111499
  }
 ]
