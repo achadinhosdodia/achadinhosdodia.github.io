@@ -1,20 +1,5 @@
 [
  {
-  "id": "48558587436-1797010512",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Bolsa Lisa Transversal Shoulder Bag Pochete Unisex Mini Masculina e Feminina Promoção",
-  "preco": 17.89,
-  "desconto": 55,
-  "nota": 4.8,
-  "vendas": 1225,
-  "link": "https://s.shopee.com.br/BW4UWxa9y",
-  "link_site": "https://s.shopee.com.br/AAJQOuPytT",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824ik-mfckhg6ujpxl37",
-  "destaque": true,
-  "criado": 1797010513
- },
- {
   "id": "23198653170-1797015731",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mlgl640dfksm6f",
   "destaque": true,
   "criado": 1797199712
+ },
+ {
+  "id": "22599463064-1797201332",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Brinquedo de Pelúcia para Cachorro com Apito Interno",
+  "preco": 24.99,
+  "desconto": 60,
+  "nota": 4.9,
+  "vendas": 972,
+  "link": "https://s.shopee.com.br/7KzIY6n21c",
+  "link_site": "https://s.shopee.com.br/907WXAgY8l",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mp8t2mnusumb50",
+  "destaque": true,
+  "criado": 1797201333
  }
 ]
