@@ -1,35 +1,5 @@
 [
  {
-  "id": "25616946799-1796945634",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Suporte Para Celular Multifuncional Coelho/De Mesa Com Preguiçosa/Acessórios Telefone",
-  "preco": 7.99,
-  "desconto": 78,
-  "nota": 4.9,
-  "vendas": 649,
-  "link": "https://s.shopee.com.br/2qWoTAuZzW",
-  "link_site": "https://s.shopee.com.br/3VmVGOs2el",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rccj-lsj959wqir2c6d",
-  "destaque": true,
-  "criado": 1796945635
- },
- {
-  "id": "58216855959-1796945752",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 3/2/1 Calça Jeans Masculina para Trabalho Premium Reforçada Confortável com Elastano Modelagem Reta Azul 36 ao 52",
-  "preco": 41.99,
-  "desconto": 53,
-  "nota": 4.8,
-  "vendas": 1377,
-  "link": "https://s.shopee.com.br/1gKr5AICVL",
-  "link_site": "https://s.shopee.com.br/1qeHHTLYMc",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lz-mufpthkj1blu74",
-  "destaque": true,
-  "criado": 1796945753
- },
- {
   "id": "22897389357-1796990506",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi0eyd4tw64j14",
   "destaque": true,
   "criado": 1797168919
+ },
+ {
+  "id": "22397353238-1797176122",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 5 Suporte Organizador de Vassoura Rodo Mop Utensílios de Parede Gancho Multiuso Adesivo Cozinha",
+  "preco": 14.99,
+  "desconto": 62,
+  "nota": 4.7,
+  "vendas": 3453,
+  "link": "https://s.shopee.com.br/40iq780gyt",
+  "link_site": "https://s.shopee.com.br/AAJTSSdDTW",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ao-mtvyz2337if8c6",
+  "destaque": true,
+  "criado": 1797176123
+ },
+ {
+  "id": "17974136989-1797176204",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Tapete para Comedouro Pet Antiderrapante - Ossinho - 29cm x 43cm",
+  "preco": 13.52,
+  "desconto": 15,
+  "nota": 4.8,
+  "vendas": 2483,
+  "link": "https://s.shopee.com.br/AAJTSYNars",
+  "link_site": "https://s.shopee.com.br/1qeLXExNER",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpbyp2v5vtl23",
+  "destaque": true,
+  "criado": 1797176205
  }
 ]
