@@ -1,20 +1,5 @@
 [
  {
-  "id": "44915338553-1797097026",
-  "nicho": "pet",
-  "titulo": "🐾 Achado Pet",
-  "nome": "Tapete Higiênico Para Cachorro 50 Unidades 50x60cm Com Gel Absorvente Fralda Manta Pet Cão",
-  "preco": 48.9,
-  "desconto": 30,
-  "nota": 4.9,
-  "vendas": 2524,
-  "link": "https://s.shopee.com.br/3g5yFz3Spc",
-  "link_site": "https://s.shopee.com.br/115D55DgWd",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mrez1cew2oed35",
-  "destaque": true,
-  "criado": 1797097026
- },
- {
   "id": "21399332746-1797102310",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mwhip85xzjsx6a",
   "destaque": true,
   "criado": 1797361591
+ },
+ {
+  "id": "58207814261-1797370671",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 50/100/150 UNDs Filtro de Café Portátil Saco Filtrante Coador Pequeno Mini Coador Envelope",
+  "preco": 19.99,
+  "desconto": 44,
+  "nota": 5.0,
+  "vendas": 1539,
+  "link": "https://s.shopee.com.br/30qMVxbmZv",
+  "link_site": "https://s.shopee.com.br/30qMVxbmZv",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mwjdjscsjz0gbf",
+  "destaque": true,
+  "criado": 1797370671
  }
 ]
