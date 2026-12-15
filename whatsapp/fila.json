@@ -1,35 +1,5 @@
 [
  {
-  "id": "58212420041-1797111498",
-  "nicho": "pet",
-  "titulo": "🐾 Achado Pet",
-  "nome": "Coleira para cachorro regulagem no pescoço pet material robusto e resistente a puxões",
-  "preco": 19.49,
-  "desconto": 35,
-  "nota": 4.9,
-  "vendas": 410,
-  "link": "https://s.shopee.com.br/1Li3kGBCiM",
-  "link_site": "https://s.shopee.com.br/30qHjK97aK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mpdynyhmk8w6ad",
-  "destaque": true,
-  "criado": 1797111499
- },
- {
-  "id": "48317055923-1797113034",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Moedor de Pimenta e Sal Manual em Liga de Zinco 40/50mm, Cores Mistas",
-  "preco": 25.82,
-  "desconto": 44,
-  "nota": 4.9,
-  "vendas": 301,
-  "link": "https://s.shopee.com.br/3LT89h3Q48",
-  "link_site": "https://s.shopee.com.br/9KkLIikyeP",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134253-8259w-mshfi30q2sqsd2",
-  "destaque": true,
-  "criado": 1797113035
- },
- {
   "id": "22492874485-1797113100",
   "nicho": "pet",
   "titulo": "🐾 Achado Pet",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1e-mbikj8buw4kcc0",
   "destaque": true,
   "criado": 1797374017
+ },
+ {
+  "id": "23397753263-1797375819",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Festão Aramado Galhos Verde Cru Enfeite de Natal Rattan Decoração Natalina Ambientes Diversos - XL3227",
+  "preco": 29.99,
+  "desconto": 51,
+  "nota": 4.9,
+  "vendas": 3350,
+  "link": "https://s.shopee.com.br/2Vu60w5kh7",
+  "link_site": "https://s.shopee.com.br/2Vu60w5kh7",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvi-lzqk7nzoeh7u07",
+  "destaque": true,
+  "criado": 1797375819
+ },
+ {
+  "id": "58266565437-1797375940",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Extensão Elétrica Com Cabo 3 Tomadas Régua 3 USB 1 tipo-c",
+  "preco": 48.9,
+  "desconto": 33,
+  "nota": 4.9,
+  "vendas": 1456,
+  "link": "https://s.shopee.com.br/qls20mo54",
+  "link_site": "https://s.shopee.com.br/qls20mo54",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258d-ms3zkrzdkpoke5",
+  "destaque": true,
+  "criado": 1797375940
  }
 ]
