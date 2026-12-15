@@ -1,35 +1,5 @@
 [
  {
-  "id": "22493521664-1797080529",
-  "nicho": "pet",
-  "titulo": "🐾 Achado Pet",
-  "nome": "2 Arranhador Para Gato Papelão Ondulado 100% Resistente Brinquedo Anti-Stress Premium - Unishop",
-  "preco": 13.5,
-  "desconto": 71,
-  "nota": 4.8,
-  "vendas": 845,
-  "link": "https://s.shopee.com.br/30qH9sTuTa",
-  "link_site": "https://s.shopee.com.br/A001Uk3frp",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2719uu87xom66",
-  "destaque": true,
-  "criado": 1797080530
- },
- {
-  "id": "18999190856-1797080636",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Caderno/diário estilo bússola com cadeado de combinação ajustável",
-  "preco": 21.45,
-  "desconto": 17,
-  "nota": 4.9,
-  "vendas": 2640,
-  "link": "https://s.shopee.com.br/7Afq7epEHr",
-  "link_site": "https://s.shopee.com.br/7VIgWGnY3o",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gv-mpku5aiwdcel22",
-  "destaque": true,
-  "criado": 1797080637
- },
- {
   "id": "22298450798-1797080850",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu0-mkjkq4x8mltv8f",
   "destaque": true,
   "criado": 1797336123
+ },
+ {
+  "id": "29838973263-1797338081",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Caneta de Reparo Tinta Automotiva 12ml Kit Reparador de Pintura Carro Adesivo Fixação Uso Diário Oficina",
+  "preco": 14.99,
+  "desconto": 58,
+  "nota": 4.7,
+  "vendas": 2381,
+  "link": "https://s.shopee.com.br/5qAXHs1e7x",
+  "link_site": "https://s.shopee.com.br/60TxUB0fVX",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwl7dm8libk456",
+  "destaque": true,
+  "criado": 1797338082
+ },
+ {
+  "id": "23394693414-1797338190",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Cooler Para Celular Gamer Resfriador Gela 5500R/min",
+  "preco": 21.82,
+  "desconto": 49,
+  "nota": 4.8,
+  "vendas": 519,
+  "link": "https://s.shopee.com.br/2Laf7YyCDi",
+  "link_site": "https://s.shopee.com.br/Lpajt5oIZ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhd2gx03l5vo3f",
+  "destaque": true,
+  "criado": 1797338191
  }
 ]
