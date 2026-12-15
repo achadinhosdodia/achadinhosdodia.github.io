@@ -1,20 +1,5 @@
 [
  {
-  "id": "23596914206-1797078865",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Suporte Multifuncional para Celular no Carro Ajustável e Pronto para Uso em Diferentes Ângulos",
-  "preco": 17.25,
-  "desconto": 14,
-  "nota": 4.6,
-  "vendas": 1907,
-  "link": "https://s.shopee.com.br/AAJRf8tZqP",
-  "link_site": "https://s.shopee.com.br/1gKtXWPw6V",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98p-lltkvmm6l357d5",
-  "destaque": true,
-  "criado": 1797078865
- },
- {
   "id": "22493521664-1797080529",
   "nicho": "pet",
   "titulo": "🐾 Achado Pet",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-msfn8suge0w7da",
   "destaque": true,
   "criado": 1797291289
+ },
+ {
+  "id": "20199773414-1797336122",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Mini Processador Multifunções 120W - Kian",
+  "preco": 75.9,
+  "desconto": 34,
+  "nota": 4.9,
+  "vendas": 2309,
+  "link": "https://s.shopee.com.br/7VIlEguK3c",
+  "link_site": "https://s.shopee.com.br/7pvbdIszAj",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu0-mkjkq4x8mltv8f",
+  "destaque": true,
+  "criado": 1797336123
  }
 ]
