@@ -1,35 +1,5 @@
 [
  {
-  "id": "58215053619-1797167151",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 3 Pares de Brincos Argola em Aço Inoxidável Prateado 8mm 10mm 12mm Unissex",
-  "preco": 15.99,
-  "desconto": 47,
-  "nota": 4.9,
-  "vendas": 724,
-  "link": "https://s.shopee.com.br/4qHwwOCql7",
-  "link_site": "https://s.shopee.com.br/4qHwwOCql7",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mui4cteg5uyq68",
-  "destaque": true,
-  "criado": 1797167151
- },
- {
-  "id": "5397113404-1797167317",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Adesivo Sutiã Forma De Oval Silicone Invisível Com Amarração Levanta Seio Push Up 212BIJU",
-  "preco": 13.88,
-  "desconto": 50,
-  "nota": 4.8,
-  "vendas": 2063,
-  "link": "https://s.shopee.com.br/7AfrirqOCT",
-  "link_site": "https://s.shopee.com.br/7AfrirqOCT",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820m0-mqxg305ztkhxcd",
-  "destaque": true,
-  "criado": 1797167317
- },
- {
   "id": "22299264635-1797168918",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mt1ehf9074050d",
   "destaque": true,
   "criado": 1797435574
+ },
+ {
+  "id": "23899265980-1797440587",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "1/2/3 Bits Super Imã Anel Magnético P/Parafusadeira 1/4",
+  "preco": 10.0,
+  "desconto": 50,
+  "nota": 4.7,
+  "vendas": 377,
+  "link": "https://s.shopee.com.br/2qWxbgDpjn",
+  "link_site": "https://s.shopee.com.br/2qWxbgDpjn",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261q-mjf23x736t51fb",
+  "destaque": true,
+  "criado": 1797440587
+ },
+ {
+  "id": "18077247106-1797440627",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Mochila Unissex para Viagem Cabo de Aço Reforçado Resistente Elegantes Moderno RC9801",
+  "preco": 37.99,
+  "desconto": 62,
+  "nota": 4.8,
+  "vendas": 1645,
+  "link": "https://s.shopee.com.br/4fybn5wqKC",
+  "link_site": "https://s.shopee.com.br/4fybn5wqKC",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zte-mkmj72iwhjb5b4",
+  "destaque": true,
+  "criado": 1797440627
  }
 ]
