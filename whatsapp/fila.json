@@ -1,35 +1,5 @@
 [
  {
-  "id": "22997703830-1797181575",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Relógio de parede silencioso sala de estar moderno e simples relógio doméstico",
-  "preco": 28.99,
-  "desconto": 42,
-  "nota": 4.8,
-  "vendas": 389,
-  "link": "https://s.shopee.com.br/7fc8a6kSsT",
-  "link_site": "https://s.shopee.com.br/3LT9Q90Y89",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-msygtljjwrut66",
-  "destaque": true,
-  "criado": 1797181576
- },
- {
-  "id": "22397996290-1797181657",
-  "nicho": "pet",
-  "titulo": "🐾 Achado Pet",
-  "nome": "Brinquedo Mordedor Para Cachorro Saúde Dental Modelo de Osso",
-  "preco": 17.98,
-  "desconto": 64,
-  "nota": 4.8,
-  "vendas": 1373,
-  "link": "https://s.shopee.com.br/4qHxCzfd33",
-  "link_site": "https://s.shopee.com.br/4LLgc4m04q",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6tfqzgswz7462",
-  "destaque": true,
-  "criado": 1797181658
- },
- {
   "id": "50801661798-1797181722",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4rkrjvap77l38",
   "destaque": true,
   "criado": 1797449672
+ },
+ {
+  "id": "23793973526-1797455289",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Lixeira Lixo Para Carro Couro Sintético Ecológico Porta Lixo Automotivo Universal Organizador Câmbio Console Veicular",
+  "preco": 18.79,
+  "desconto": 64,
+  "nota": 4.9,
+  "vendas": 478,
+  "link": "https://s.shopee.com.br/3qPV4LSgIM",
+  "link_site": "https://s.shopee.com.br/3qPV4LSgIM",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhs1299y0hycf",
+  "destaque": true,
+  "criado": 1797455289
+ },
+ {
+  "id": "58208416159-1797455341",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit 15 Brinco de Orelha Sem Brinco Dourado | Tamanho 1.4cm, Estilo Moderno",
+  "preco": 24.98,
+  "desconto": 75,
+  "nota": 4.8,
+  "vendas": 1335,
+  "link": "https://s.shopee.com.br/qltUtKoqJ",
+  "link_site": "https://s.shopee.com.br/qltUtKoqJ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mmsleowe9fcwed",
+  "destaque": true,
+  "criado": 1797455341
  }
 ]
