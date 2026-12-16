@@ -1,35 +1,5 @@
 [
  {
-  "id": "22299264635-1797168918",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kits Bits Ponteira  Dupla Magnetica Imantada Com Limitador Parafusadeira",
-  "preco": 12.48,
-  "desconto": 69,
-  "nota": 4.8,
-  "vendas": 1167,
-  "link": "https://s.shopee.com.br/qloD3uR7s",
-  "link_site": "https://s.shopee.com.br/2BHBnVtlAk",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi0eyd4tw64j14",
-  "destaque": true,
-  "criado": 1797168919
- },
- {
-  "id": "22397353238-1797176122",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 5 Suporte Organizador de Vassoura Rodo Mop Utensílios de Parede Gancho Multiuso Adesivo Cozinha",
-  "preco": 14.99,
-  "desconto": 62,
-  "nota": 4.7,
-  "vendas": 3453,
-  "link": "https://s.shopee.com.br/40iq780gyt",
-  "link_site": "https://s.shopee.com.br/AAJTSSdDTW",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ao-mtvyz2337if8c6",
-  "destaque": true,
-  "criado": 1797176123
- },
- {
   "id": "17974136989-1797176204",
   "nicho": "pet",
   "titulo": "🐾 Achado Pet",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zte-mkmj72iwhjb5b4",
   "destaque": true,
   "criado": 1797440627
+ },
+ {
+  "id": "20299002341-1797442423",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Saco Saquinho Zip Fecho Hermético com Furo C/100 Fundo Branco Pendurar",
+  "preco": 20.38,
+  "desconto": 15,
+  "nota": 4.9,
+  "vendas": 306,
+  "link": "https://s.shopee.com.br/8poAmoHfpG",
+  "link_site": "https://s.shopee.com.br/7AfwnkO1EH",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mradbrepkwsk82",
+  "destaque": true,
+  "criado": 1797442424
+ },
+ {
+  "id": "22398932240-1797442553",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Câmera Tripla Inteligente 360° Wifi 4k Ultra Interna Externa Preto",
+  "preco": 319.9,
+  "desconto": 60,
+  "nota": 4.9,
+  "vendas": 1023,
+  "link": "https://s.shopee.com.br/6VQG0feWHM",
+  "link_site": "https://s.shopee.com.br/70MWbacCie",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mexwly4op9fl71",
+  "destaque": true,
+  "criado": 1797442554
  }
 ]
