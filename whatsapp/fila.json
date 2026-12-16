@@ -1,35 +1,5 @@
 [
  {
-  "id": "23598688461-1797188794",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 05 Escova Raquete Flex Escova Mágica e Polvo Massageador de Silicone Touca de Cetim Beauty Flash",
-  "preco": 24.9,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 1881,
-  "link": "https://s.shopee.com.br/2BHCAGDkuh",
-  "link_site": "https://s.shopee.com.br/2BHCAGDkuh",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-822xr-mo8c5nfwkh6q4c",
-  "destaque": true,
-  "criado": 1797188794
- },
- {
-  "id": "58215112196-1797190556",
-  "nicho": "pet",
-  "titulo": "🐾 Achado Pet",
-  "nome": "Brinquedo Interativo para Gatos com Ventosa e Pena – Haste Flexível 4 Cores",
-  "preco": 17.99,
-  "desconto": 55,
-  "nota": 4.9,
-  "vendas": 1124,
-  "link": "https://s.shopee.com.br/6AnKxd0pbL",
-  "link_site": "https://s.shopee.com.br/6AnKxd0pbL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mr71m15zy1onac",
-  "destaque": true,
-  "criado": 1797190556
- },
- {
   "id": "58214689363-1797195872",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mvknlj4dt91ee8",
   "destaque": true,
   "criado": 1797460757
+ },
+ {
+  "id": "23899151785-1797462221",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Cortador de Legumes e Verduras Multifuncional 16 em 1 - Ralador Fatiador Picador de Cebola Batata",
+  "preco": 38.99,
+  "desconto": 29,
+  "nota": 4.8,
+  "vendas": 1007,
+  "link": "https://s.shopee.com.br/80F49w7jX9",
+  "link_site": "https://s.shopee.com.br/80F49w7jX9",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259h-mr7aa986baj07a",
+  "destaque": true,
+  "criado": 1797462221
+ },
+ {
+  "id": "58266337621-1797462332",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Chave De Impacto Sem Escovas 500Nm 48V Sem Fio 1/2 Pol Com 2 Baterias E Carregador Para Mecânica Automotiva",
+  "preco": 159.99,
+  "desconto": 55,
+  "nota": 4.8,
+  "vendas": 320,
+  "link": "https://s.shopee.com.br/8VBKkz2SbV",
+  "link_site": "https://s.shopee.com.br/8VBKkz2SbV",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msz92kbyyv46bf",
+  "destaque": true,
+  "criado": 1797462332
  }
 ]
