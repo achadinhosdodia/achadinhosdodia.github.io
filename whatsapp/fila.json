@@ -1,35 +1,5 @@
 [
  {
-  "id": "23698781271-1797282524",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Calça Pantalona Alfaiataria Feminina Cintura Alta com Cinto Zíper Lateral Flare Social Bolsos",
-  "preco": 39.89,
-  "desconto": 64,
-  "nota": 4.7,
-  "vendas": 4031,
-  "link": "https://s.shopee.com.br/3LTBHgXIXY",
-  "link_site": "https://s.shopee.com.br/3LTBHgXIXY",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqyzghl27d3b41",
-  "destaque": true,
-  "criado": 1797282524
- },
- {
-  "id": "23699321481-1797285813",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 10/20/50 Espelhos Hexagonal Adesivo - Decoração De Parede(Sem Furos) ！",
-  "preco": 18.28,
-  "desconto": 78,
-  "nota": 4.7,
-  "vendas": 596,
-  "link": "https://s.shopee.com.br/5fr67jr4jc",
-  "link_site": "https://s.shopee.com.br/AUwLscdYWO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mplxqlj3bfuo63",
-  "destaque": true,
-  "criado": 1797285814
- },
- {
   "id": "58212210431-1797285990",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxu-mbr3hx9e9zz94b",
   "destaque": true,
   "criado": 1797521712
+ },
+ {
+  "id": "23597781171-1797526941",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Chinelo Papete Feminina De Dedo Asa Delta Flatform 34 Ao 40 Maitê Love Shoes",
+  "preco": 38.4,
+  "desconto": 36,
+  "nota": 4.7,
+  "vendas": 1012,
+  "link": "https://s.shopee.com.br/20xsCzIaXv",
+  "link_site": "https://s.shopee.com.br/8VBLwvyJNi",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0blejzwaxs1c1",
+  "destaque": true,
+  "criado": 1797526942
+ },
+ {
+  "id": "21599562901-1797527114",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Mini Bandeja de Cubos forma de Gelo Silicone Moldes de Cubos de Gelo 160cubos",
+  "preco": 12.99,
+  "desconto": 35,
+  "nota": 4.8,
+  "vendas": 454,
+  "link": "https://s.shopee.com.br/30qPP1W09c",
+  "link_site": "https://s.shopee.com.br/2gDZ0PbbKv",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3dr71yx2cl1d8",
+  "destaque": true,
+  "criado": 1797527115
  }
 ]
