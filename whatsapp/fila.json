@@ -1,20 +1,5 @@
 [
  {
-  "id": "58257814576-1797339985",
-  "nicho": "games",
-  "titulo": "🎮 Achado Gamer",
-  "nome": "Kit Passa Fio Click Autocolante Organizador De Cabos Esconder Fios Mesa Setup Gamer Home Office",
-  "preco": 14.39,
-  "desconto": 15,
-  "nota": 5.0,
-  "vendas": 426,
-  "link": "https://s.shopee.com.br/2gDVYEC2AN",
-  "link_site": "https://s.shopee.com.br/2gDVYEC2AN",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mmemao2xxonae8",
-  "destaque": true,
-  "criado": 1797339985
- },
- {
   "id": "23897760374-1797340114",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zto-mmvtlgs4lj4447",
   "destaque": true,
   "criado": 1797545261
+ },
+ {
+  "id": "20674437207-1797546915",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Bolsa Case Capa Estojo Com Bolso e Alça Para Notebook/Macbook 14\"/15,6\"/17\" MEGA PROMOÇÃO!",
+  "preco": 22.45,
+  "desconto": 22,
+  "nota": 4.8,
+  "vendas": 1170,
+  "link": "https://s.shopee.com.br/9V3tVdG4av",
+  "link_site": "https://s.shopee.com.br/6L6rjoWb39",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpaxfm8wos1x97",
+  "destaque": true,
+  "criado": 1797546916
  }
 ]
