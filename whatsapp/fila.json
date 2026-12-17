@@ -1,35 +1,5 @@
 [
  {
-  "id": "23098033941-1797291289",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kit Capa Couro Banco Carro Fiat Uno, Palio E Siena + tapete de carro + capa de volante fiat",
-  "preco": 127.49,
-  "desconto": 25,
-  "nota": 4.8,
-  "vendas": 487,
-  "link": "https://s.shopee.com.br/AAJVaH6siL",
-  "link_site": "https://s.shopee.com.br/AAJVaH6siL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-msfn8suge0w7da",
-  "destaque": true,
-  "criado": 1797291289
- },
- {
-  "id": "20199773414-1797336122",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Mini Processador Multifunções 120W - Kian",
-  "preco": 75.9,
-  "desconto": 34,
-  "nota": 4.9,
-  "vendas": 2309,
-  "link": "https://s.shopee.com.br/7VIlEguK3c",
-  "link_site": "https://s.shopee.com.br/7pvbdIszAj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu0-mkjkq4x8mltv8f",
-  "destaque": true,
-  "criado": 1797336123
- },
- {
   "id": "29838973263-1797338081",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt4td3e0dhz3b7",
   "destaque": true,
   "criado": 1797541479
+ },
+ {
+  "id": "22894954205-1797543172",
+  "nicho": "premium",
+  "titulo": "💎 Oferta Premium",
+  "nome": "Monitor LG Gamer 24\" 100Hz 5ms Full HD - 24MS500-B",
+  "preco": 569.9,
+  "desconto": 20,
+  "nota": 5.0,
+  "vendas": 310,
+  "link": "https://s.shopee.com.br/7pvfSHok2G",
+  "link_site": "https://s.shopee.com.br/5qAb4bwHqn",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820nh-mnqcqif5vthhab",
+  "destaque": true,
+  "criado": 1797543173
+ },
+ {
+  "id": "58207329054-1797543392",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Organizador de Porta-Malas em Feltro Bem resistente  Cor PRETO – Alta Qualidade",
+  "preco": 29.94,
+  "desconto": 63,
+  "nota": 4.8,
+  "vendas": 403,
+  "link": "https://s.shopee.com.br/2Vu96jkz0r",
+  "link_site": "https://s.shopee.com.br/50bU5KbOgO",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mrt19er7fpxid0",
+  "destaque": true,
+  "criado": 1797543393
  }
 ]
