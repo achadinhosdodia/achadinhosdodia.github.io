@@ -1,35 +1,5 @@
 [
  {
-  "id": "6179367704-1797289678",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Regata de Compressão e Correção Postural Masculina",
-  "preco": 33.64,
-  "desconto": 25,
-  "nota": 4.8,
-  "vendas": 2490,
-  "link": "https://s.shopee.com.br/9pgf9oo8Uw",
-  "link_site": "https://s.shopee.com.br/9pgf9oo8Uw",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msx2i94b3h1g0a",
-  "destaque": true,
-  "criado": 1797289678
- },
- {
-  "id": "23494371333-1797291125",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "1/2  PEÇAS Saboneteira de Parede Saboneteira de Banheiro Adesiva Com Ganchos Porta Esponja de Louça",
-  "preco": 18.99,
-  "desconto": 49,
-  "nota": 4.9,
-  "vendas": 822,
-  "link": "https://s.shopee.com.br/4fyZ1ysBWj",
-  "link_site": "https://s.shopee.com.br/6VQDDLq180",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mea7sr4tlt6r25",
-  "destaque": true,
-  "criado": 1797291126
- },
- {
   "id": "23098033941-1797291289",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mr4ijvfutaf876",
   "destaque": true,
   "criado": 1797534504
+ },
+ {
+  "id": "44813952729-1797541330",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Teclado Gamer USB Styger Membrana ABNT2 Preto Com Fio USB Plug And Play Para PC Notebook",
+  "preco": 33.96,
+  "desconto": 23,
+  "nota": 4.9,
+  "vendas": 412,
+  "link": "https://s.shopee.com.br/20xsTSSfTP",
+  "link_site": "https://s.shopee.com.br/50bU2yHBA7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mqm8hw9ruxhc83",
+  "destaque": true,
+  "criado": 1797541331
+ },
+ {
+  "id": "23092919840-1797541478",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Ventilador De Teto Fechado Com Luz , Conjunto De mini Lâmpada De 10,2 Polegadas  Branca 30W, Resfriamento",
+  "preco": 46.49,
+  "desconto": 77,
+  "nota": 4.8,
+  "vendas": 1528,
+  "link": "https://s.shopee.com.br/6q38EVewdt",
+  "link_site": "https://s.shopee.com.br/1BOlU60WAY",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt4td3e0dhz3b7",
+  "destaque": true,
+  "criado": 1797541479
  }
 ]
