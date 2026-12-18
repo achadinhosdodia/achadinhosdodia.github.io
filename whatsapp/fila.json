@@ -1,35 +1,5 @@
 [
  {
-  "id": "23897760374-1797340114",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit Rolo Rolinho Tira Pelos e Plumas de Roupa e Sofá Adesivo + 2 Refis 90 folhas descartáveis",
-  "preco": 17.9,
-  "desconto": 40,
-  "nota": 4.9,
-  "vendas": 305,
-  "link": "https://s.shopee.com.br/5fr77tA6mG",
-  "link_site": "https://s.shopee.com.br/5fr77tA6mG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mlim9nnh5hc7ee",
-  "destaque": true,
-  "criado": 1797340114
- },
- {
-  "id": "20099594034-1797341737",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Necessaire Bolsa masculino feminina de Viagem Organizador de Objetos de Higiene Pessoal Com Divisória 002",
-  "preco": 21.0,
-  "desconto": 13,
-  "nota": 4.9,
-  "vendas": 2737,
-  "link": "https://s.shopee.com.br/6VQE9HQcBV",
-  "link_site": "https://s.shopee.com.br/115HbAl4W4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5p0j7mgvukl6c",
-  "destaque": true,
-  "criado": 1797341738
- },
- {
   "id": "58207453154-1797348793",
   "nicho": "games",
   "titulo": "🎮 Achado Gamer",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpaxfm8wos1x97",
   "destaque": true,
   "criado": 1797546916
+ },
+ {
+  "id": "58220199479-1797595333",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Conjunto Moedores Elétricos de Sal e Pimenta Recarregáveis Usb com Display e Suporte",
+  "preco": 159.0,
+  "desconto": 33,
+  "nota": 5.0,
+  "vendas": 410,
+  "link": "https://s.shopee.com.br/AAJbCHB4Q9",
+  "link_site": "https://s.shopee.com.br/BWFHtnYIk",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mu536l0p93pc45",
+  "destaque": true,
+  "criado": 1797595334
+ },
+ {
+  "id": "53209636353-1797595549",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Capa de Volante Universal 38cm Várias Cores",
+  "preco": 14.9,
+  "desconto": 57,
+  "nota": 4.8,
+  "vendas": 524,
+  "link": "https://s.shopee.com.br/W95gkxp3v",
+  "link_site": "https://s.shopee.com.br/W95gkxp3v",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mwh6p1xy31fn6c",
+  "destaque": true,
+  "criado": 1797595549
  }
 ]
