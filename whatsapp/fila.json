@@ -1,35 +1,5 @@
 [
  {
-  "id": "58207453154-1797348793",
-  "nicho": "games",
-  "titulo": "🎮 Achado Gamer",
-  "nome": "Mouse Pad Gamer Traxen  32x27cm / 60x30cm / 70x35cm  Estampas Dragao Chines + Porta Copo",
-  "preco": 15.9,
-  "desconto": 53,
-  "nota": 4.9,
-  "vendas": 922,
-  "link": "https://s.shopee.com.br/9pggFTrSIR",
-  "link_site": "https://s.shopee.com.br/AKcwqOuIKm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mm6h2c22h69s60",
-  "destaque": true,
-  "criado": 1797348794
- },
- {
-  "id": "18898272718-1797349049",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "INOVA 2m Régua Filtro de Linha Filtro de linha com protetor contra curtos (DPS) 110/220V extensão de tomada",
-  "preco": 62.99,
-  "desconto": 57,
-  "nota": 5.0,
-  "vendas": 469,
-  "link": "https://s.shopee.com.br/9pggFm1maj",
-  "link_site": "https://s.shopee.com.br/8po93wAKhX",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdzvelyfxp1c09",
-  "destaque": true,
-  "criado": 1797349050
- },
- {
   "id": "19997628648-1797356322",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mwh6p1xy31fn6c",
   "destaque": true,
   "criado": 1797595549
+ },
+ {
+  "id": "40560689936-1797600757",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Chaveiro Criativo De Armazenamento De Cabelo Fofo Cachorro Pingente Transparente Para Animais De Estimação",
+  "preco": 9.74,
+  "desconto": 50,
+  "nota": 4.9,
+  "vendas": 2167,
+  "link": "https://s.shopee.com.br/2gDaMhThow",
+  "link_site": "https://s.shopee.com.br/3B9qxcW8IF",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mbf021ixfo4h0b",
+  "destaque": true,
+  "criado": 1797600758
+ },
+ {
+  "id": "23198395365-1797601001",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Tábua De Corte Antibacteriana À Prova De Mofo 35cm Com Suporte Em Pé Para Cozinha",
+  "preco": 14.9,
+  "desconto": 50,
+  "nota": 4.7,
+  "vendas": 3092,
+  "link": "https://s.shopee.com.br/9AR46vStJS",
+  "link_site": "https://s.shopee.com.br/4LLoM2ksYJ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mq3q9z62wz5s27",
+  "destaque": true,
+  "criado": 1797601002
  }
 ]
