@@ -1,35 +1,5 @@
 [
  {
-  "id": "23397753263-1797375819",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Festão Aramado Galhos Verde Cru Enfeite de Natal Rattan Decoração Natalina Ambientes Diversos - XL3227",
-  "preco": 29.99,
-  "desconto": 51,
-  "nota": 4.9,
-  "vendas": 3350,
-  "link": "https://s.shopee.com.br/2Vu60w5kh7",
-  "link_site": "https://s.shopee.com.br/2Vu60w5kh7",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvi-lzqk7nzoeh7u07",
-  "destaque": true,
-  "criado": 1797375819
- },
- {
-  "id": "58266565437-1797375940",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Extensão Elétrica Com Cabo 3 Tomadas Régua 3 USB 1 tipo-c",
-  "preco": 48.9,
-  "desconto": 33,
-  "nota": 4.9,
-  "vendas": 1456,
-  "link": "https://s.shopee.com.br/qls20mo54",
-  "link_site": "https://s.shopee.com.br/qls20mo54",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258d-ms3zkrzdkpoke5",
-  "destaque": true,
-  "criado": 1797375940
- },
- {
   "id": "22097758440-1797377799",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-muc4lp3wqwow48",
   "destaque": true,
   "criado": 1797613653
+ },
+ {
+  "id": "58254562072-1797620532",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Sandália Slide Plataforma Tratorada 2 Tiras Feminina",
+  "preco": 36.98,
+  "desconto": 59,
+  "nota": 4.7,
+  "vendas": 4690,
+  "link": "https://s.shopee.com.br/5frCIqaIRQ",
+  "link_site": "https://s.shopee.com.br/8KrxTkQcs4",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9tzv9hupz612",
+  "destaque": true,
+  "criado": 1797620532
+ },
+ {
+  "id": "58212781638-1797620717",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Escova para Vaso Sanitário Silicone 2 em 1 com Suporte Escova Sanitária Limpeza Profunda Sem Arranhar",
+  "preco": 14.88,
+  "desconto": 57,
+  "nota": 4.8,
+  "vendas": 653,
+  "link": "https://s.shopee.com.br/3qPY7gphlc",
+  "link_site": "https://s.shopee.com.br/8KrxTxcyPM",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mrbs9l7ldpmtf2",
+  "destaque": true,
+  "criado": 1797620718
  }
 ]
