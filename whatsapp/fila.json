@@ -1,20 +1,5 @@
 [
  {
-  "id": "58268014773-1797435574",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Pretinho para Pneu Automotivo Brilho Molhado Galão 5L Jholimp",
-  "preco": 30.0,
-  "desconto": 16,
-  "nota": 4.8,
-  "vendas": 344,
-  "link": "https://s.shopee.com.br/AKcyRj1QUg",
-  "link_site": "https://s.shopee.com.br/AKcyRj1QUg",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mt1ehf9074050d",
-  "destaque": true,
-  "criado": 1797435574
- },
- {
   "id": "23899265980-1797440587",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824i8-mf3ydhru95vw53",
   "destaque": true,
   "criado": 1797631693
+ },
+ {
+  "id": "58212612774-1797633149",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "kit ate 10 Calcinhas Canelada Poliamida Premium Importada Fio ou Conforto",
+  "preco": 24.99,
+  "desconto": 37,
+  "nota": 4.8,
+  "vendas": 4063,
+  "link": "https://s.shopee.com.br/AAJbtYekfR",
+  "link_site": "https://s.shopee.com.br/60U2vtyfZK",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gp-mpjotyf4hlor24",
+  "destaque": true,
+  "criado": 1797633150
  }
 ]
