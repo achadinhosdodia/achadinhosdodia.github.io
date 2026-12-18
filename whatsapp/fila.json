@@ -1,20 +1,5 @@
 [
  {
-  "id": "48117750142-1797427972",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Estilete Profissional Emborrachado com Trava 18mm +10 Laminas",
-  "preco": 15.37,
-  "desconto": 45,
-  "nota": 4.9,
-  "vendas": 465,
-  "link": "https://s.shopee.com.br/1gKzz69ovK",
-  "link_site": "https://s.shopee.com.br/8AYTj2pokO",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mszkwny4wq2v1c",
-  "destaque": true,
-  "criado": 1797427973
- },
- {
   "id": "52567527317-1797428177",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b3-mt98r95oyaysb5",
   "destaque": true,
   "criado": 1797628124
+ },
+ {
+  "id": "58268684559-1797629651",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Filtro De Linha Com Fusível Protetor Elétrico 3 e 4 Tomadas ou Extensão Comum de 2 metros",
+  "preco": 15.98,
+  "desconto": 50,
+  "nota": 4.7,
+  "vendas": 1227,
+  "link": "https://s.shopee.com.br/2qX164sapV",
+  "link_site": "https://s.shopee.com.br/20xu6Y0AHr",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mtedyoma3p4w80",
+  "destaque": true,
+  "criado": 1797629652
  }
 ]
