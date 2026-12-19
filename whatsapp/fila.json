@@ -1,35 +1,5 @@
 [
  {
-  "id": "22998122436-1797449671",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Suporte de Peito Para Celular e Gopro Peitoral Peito ajustável Câmera Esportivo Moto Bike-envio imediato",
-  "preco": 21.0,
-  "desconto": 74,
-  "nota": 4.9,
-  "vendas": 653,
-  "link": "https://s.shopee.com.br/8KruKBenn5",
-  "link_site": "https://s.shopee.com.br/9KkRW1avW4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4rkrjvap77l38",
-  "destaque": true,
-  "criado": 1797449672
- },
- {
-  "id": "23793973526-1797455289",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Lixeira Lixo Para Carro Couro Sintético Ecológico Porta Lixo Automotivo Universal Organizador Câmbio Console Veicular",
-  "preco": 18.79,
-  "desconto": 64,
-  "nota": 4.9,
-  "vendas": 478,
-  "link": "https://s.shopee.com.br/3qPV4LSgIM",
-  "link_site": "https://s.shopee.com.br/3qPV4LSgIM",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhs1299y0hycf",
-  "destaque": true,
-  "criado": 1797455289
- },
- {
   "id": "58208416159-1797455341",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/bdcf2552885983a6c2c707e61986b7e8",
   "destaque": true,
   "criado": 1797687452
+ },
+ {
+  "id": "22498946021-1797692512",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
+  "preco": 32.99,
+  "desconto": 43,
+  "nota": 4.6,
+  "vendas": 2492,
+  "link": "https://s.shopee.com.br/8VBP0RLhCi",
+  "link_site": "https://s.shopee.com.br/6q3B1NWIoe",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf41ipxjrwg70d",
+  "destaque": true,
+  "criado": 1797692513
+ },
+ {
+  "id": "19597455368-1797692866",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 3 Luminaria de emergencia 30 leds 2W Branco Frio",
+  "preco": 41.9,
+  "desconto": 68,
+  "nota": 4.8,
+  "vendas": 2702,
+  "link": "https://s.shopee.com.br/4fygRndJww",
+  "link_site": "https://s.shopee.com.br/4fygRndJww",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007",
+  "destaque": true,
+  "criado": 1797692866
  }
 ]
