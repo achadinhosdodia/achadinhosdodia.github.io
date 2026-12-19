@@ -1,35 +1,5 @@
 [
  {
-  "id": "58266337621-1797462332",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Chave De Impacto Sem Escovas 500Nm 48V Sem Fio 1/2 Pol Com 2 Baterias E Carregador Para Mecânica Automotiva",
-  "preco": 159.99,
-  "desconto": 55,
-  "nota": 4.8,
-  "vendas": 320,
-  "link": "https://s.shopee.com.br/8VBKkz2SbV",
-  "link_site": "https://s.shopee.com.br/8VBKkz2SbV",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msz92kbyyv46bf",
-  "destaque": true,
-  "criado": 1797462332
- },
- {
-  "id": "44368239281-1797508926",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Tapete Jacquard Decorativo Boho Clean Antiderrapante Moderno em Cores Neutras para Sala",
-  "preco": 54.45,
-  "desconto": 20,
-  "nota": 4.7,
-  "vendas": 1840,
-  "link": "https://s.shopee.com.br/907cDET9pQ",
-  "link_site": "https://s.shopee.com.br/AKczngSPb1",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meftat6irg1vef",
-  "destaque": true,
-  "criado": 1797508927
- },
- {
   "id": "23795161847-1797509043",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-msbkarcu8t8n06",
   "destaque": true,
   "criado": 1797701868
+ },
+ {
+  "id": "58260171365-1797706988",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Saia Midi Tule Trabalhada Luxo Com Cinto Exclusivo Elegante Premium Moda Evangélica Feminina",
+  "preco": 49.5,
+  "desconto": 38,
+  "nota": 4.9,
+  "vendas": 1131,
+  "link": "https://s.shopee.com.br/4LLqJLrjqY",
+  "link_site": "https://s.shopee.com.br/4LLqJLrjqY",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mnw4qlgjuwowc8",
+  "destaque": true,
+  "criado": 1797706988
+ },
+ {
+  "id": "48263545162-1797707178",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Escorredor De Louça Dobravel Suspenso Parede Compacto Pratos Copos Talheres Organizador Cozinha Resistente",
+  "preco": 39.9,
+  "desconto": 37,
+  "nota": 4.8,
+  "vendas": 1537,
+  "link": "https://s.shopee.com.br/qly98Ug6x",
+  "link_site": "https://s.shopee.com.br/qly98Ug6x",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mqciknpzn8xs61",
+  "destaque": true,
+  "criado": 1797707178
  }
 ]
