@@ -1,35 +1,5 @@
 [
  {
-  "id": "18799851249-1797521711",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Balança Digital Suspensa 200kg Alta Precisão Bode",
-  "preco": 48.6,
-  "desconto": 19,
-  "nota": 4.9,
-  "vendas": 798,
-  "link": "https://s.shopee.com.br/6fjhfZsR2E",
-  "link_site": "https://s.shopee.com.br/2qWz6XBQYq",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxu-mbr3hx9e9zz94b",
-  "destaque": true,
-  "criado": 1797521712
- },
- {
-  "id": "23597781171-1797526941",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Chinelo Papete Feminina De Dedo Asa Delta Flatform 34 Ao 40 Maitê Love Shoes",
-  "preco": 38.4,
-  "desconto": 36,
-  "nota": 4.7,
-  "vendas": 1012,
-  "link": "https://s.shopee.com.br/20xsCzIaXv",
-  "link_site": "https://s.shopee.com.br/8VBLwvyJNi",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0blejzwaxs1c1",
-  "destaque": true,
-  "criado": 1797526942
- },
- {
   "id": "21599562901-1797527114",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mu0tz9vz2kn4fe",
   "destaque": true,
   "criado": 1797721718
+ },
+ {
+  "id": "58254763741-1797723135",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Mini Processador Elétrico 700ml 300W 4 Lâminas para Carne Legumes Alho 110V/220V",
+  "preco": 59.59,
+  "desconto": 70,
+  "nota": 4.9,
+  "vendas": 1036,
+  "link": "https://s.shopee.com.br/40j0DDnecE",
+  "link_site": "https://s.shopee.com.br/LphqU1Gnn",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82590-mvzd0cakd0jk62",
+  "destaque": true,
+  "criado": 1797723136
+ },
+ {
+  "id": "49610876725-1797723254",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Rádio Caixa de Som Bluetooth Recarregável  Lanterna Retro Portátil FM AM USB SD Pilha",
+  "preco": 74.9,
+  "desconto": 47,
+  "nota": 4.9,
+  "vendas": 3138,
+  "link": "https://s.shopee.com.br/2qX2pDFKcM",
+  "link_site": "https://s.shopee.com.br/2VuCQbL03f",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mogu34styw3n6e",
+  "destaque": true,
+  "criado": 1797723255
  }
 ]
