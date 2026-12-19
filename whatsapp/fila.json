@@ -1,20 +1,5 @@
 [
  {
-  "id": "23899151785-1797462221",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Cortador de Legumes e Verduras Multifuncional 16 em 1 - Ralador Fatiador Picador de Cebola Batata",
-  "preco": 38.99,
-  "desconto": 29,
-  "nota": 4.8,
-  "vendas": 1007,
-  "link": "https://s.shopee.com.br/80F49w7jX9",
-  "link_site": "https://s.shopee.com.br/80F49w7jX9",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259h-mr7aa986baj07a",
-  "destaque": true,
-  "criado": 1797462221
- },
- {
   "id": "58266337621-1797462332",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134301-7reog-m8n34kd7jqmp7c",
   "destaque": true,
   "criado": 1797699692
+ },
+ {
+  "id": "58215548303-1797701868",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 4 Capas de Almofada Decorativa Linho 40x40 Zíper Rústica Toque Macio Sofá Sala Quarto Decoração",
+  "preco": 39.91,
+  "desconto": 43,
+  "nota": 4.9,
+  "vendas": 2989,
+  "link": "https://s.shopee.com.br/5VXnbdOPSK",
+  "link_site": "https://s.shopee.com.br/5VXnbdOPSK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-msbkarcu8t8n06",
+  "destaque": true,
+  "criado": 1797701868
  }
 ]
