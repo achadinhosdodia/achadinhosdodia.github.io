@@ -1,20 +1,5 @@
 [
  {
-  "id": "21599562901-1797527114",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Mini Bandeja de Cubos forma de Gelo Silicone Moldes de Cubos de Gelo 160cubos",
-  "preco": 12.99,
-  "desconto": 35,
-  "nota": 4.8,
-  "vendas": 454,
-  "link": "https://s.shopee.com.br/30qPP1W09c",
-  "link_site": "https://s.shopee.com.br/2gDZ0PbbKv",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3dr71yx2cl1d8",
-  "destaque": true,
-  "criado": 1797527115
- },
- {
   "id": "18399700896-1797534137",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mogu34styw3n6e",
   "destaque": true,
   "criado": 1797723255
+ },
+ {
+  "id": "22816294190-1797768129",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Mop Spray Com Reservatório Esfregão Vassoura Mágica",
+  "preco": 39.99,
+  "desconto": 43,
+  "nota": 4.8,
+  "vendas": 10394,
+  "link": "https://s.shopee.com.br/1gL6GQr6ft",
+  "link_site": "https://s.shopee.com.br/8poGnbQASl",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvez7i0di6te6d",
+  "destaque": true,
+  "criado": 1797768130
  }
 ]
