@@ -1,35 +1,5 @@
 [
  {
-  "id": "18399700896-1797534137",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Vestido Midi Com Manga Muscle e Bolso Lateral",
-  "preco": 39.99,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 2508,
-  "link": "https://s.shopee.com.br/W94YT2KGc",
-  "link_site": "https://s.shopee.com.br/60U16ZmCRQ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8c9wkzbybxt6e",
-  "destaque": true,
-  "criado": 1797534138
- },
- {
-  "id": "22893176413-1797534247",
-  "nicho": "games",
-  "titulo": "🎮 Achado Gamer",
-  "nome": "LED Fita 3528 SUPER ULTRA RGB 5M 12V 300 LEDS | Entrega De 16 Horas IP20 Pronto Com E Sem Solo",
-  "preco": 19.0,
-  "desconto": 64,
-  "nota": 4.8,
-  "vendas": 405,
-  "link": "https://s.shopee.com.br/AKd0GfAwRm",
-  "link_site": "https://s.shopee.com.br/AKd0GfAwRm",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra24-m4p0k4kn0q5wcf",
-  "destaque": true,
-  "criado": 1797534247
- },
- {
   "id": "23392848442-1797534375",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvez7i0di6te6d",
   "destaque": true,
   "criado": 1797768130
+ },
+ {
+  "id": "19898184340-1797771865",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "KIT 3 PULSEIRA PARA SMARTWATCH APPLE PRO ULTRA SPORT LISA 42MM 45MM 46MM 47MM 49MM 38MM 40MM 41MM",
+  "preco": 20.93,
+  "desconto": 30,
+  "nota": 4.9,
+  "vendas": 838,
+  "link": "https://s.shopee.com.br/4LLrVbkNpS",
+  "link_site": "https://s.shopee.com.br/20xwjJxWmg",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mw0tk4gmugaofb",
+  "destaque": true,
+  "criado": 1797771866
+ },
+ {
+  "id": "21797728567-1797772049",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Arara 4/5 Andares Multiuso c/ Sapateira, Cabideiro e Suporte p/ Roupas, Tênis e Closet Quarto",
+  "preco": 42.49,
+  "desconto": 76,
+  "nota": 4.8,
+  "vendas": 4562,
+  "link": "https://s.shopee.com.br/AUwUr9UiWL",
+  "link_site": "https://s.shopee.com.br/A00EGEWgod",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7req6-m8dk5gglfv7k20",
+  "destaque": true,
+  "criado": 1797772050
  }
 ]
