@@ -1,20 +1,5 @@
 [
  {
-  "id": "40560689936-1797600757",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Chaveiro Criativo De Armazenamento De Cabelo Fofo Cachorro Pingente Transparente Para Animais De Estimação",
-  "preco": 9.74,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 2167,
-  "link": "https://s.shopee.com.br/2gDaMhThow",
-  "link_site": "https://s.shopee.com.br/3B9qxcW8IF",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mbf021ixfo4h0b",
-  "destaque": true,
-  "criado": 1797600758
- },
- {
   "id": "23198395365-1797601001",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mt46w3i6n6rqc1",
   "destaque": true,
   "criado": 1797800884
+ },
+ {
+  "id": "58203401006-1797802486",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Minimalista mini calculadora estudante papelaria escritório especial alto nível de aparência calculadora",
+  "preco": 9.9,
+  "desconto": 40,
+  "nota": 4.8,
+  "vendas": 301,
+  "link": "https://s.shopee.com.br/1gL6tksERA",
+  "link_site": "https://s.shopee.com.br/1gL6tksERA",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mlr9in0dkxkwa2",
+  "destaque": true,
+  "criado": 1797802486
  }
 ]
