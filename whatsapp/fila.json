@@ -1,20 +1,5 @@
 [
  {
-  "id": "14509867266-1797545016",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Manta Para Sofá Cama Premium 4,00 M x 1,80 M / 3,00 M x 1,80 M / 2,40 x 1,80 / 2,25 X 1,60 / 2,10 X 1,90 Capa Protetora",
-  "preco": 28.87,
-  "desconto": 47,
-  "nota": 4.8,
-  "vendas": 3578,
-  "link": "https://s.shopee.com.br/4fydiZnTg8",
-  "link_site": "https://s.shopee.com.br/BWEMJ8s30",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mr95cguffymc88",
-  "destaque": true,
-  "criado": 1797545017
- },
- {
   "id": "10257797203-1797545217",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-7r98o-ltg6x16w6n6lf9",
   "destaque": true,
   "criado": 1797788066
+ },
+ {
+  "id": "23196618123-1797793546",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit Refil Mini Coador De Café Filtro de Pano Individual",
+  "preco": 13.9,
+  "desconto": 43,
+  "nota": 4.9,
+  "vendas": 829,
+  "link": "https://s.shopee.com.br/115PwIMQF8",
+  "link_site": "https://s.shopee.com.br/115PwIMQF8",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lkj01xm0ewg9ef",
+  "destaque": true,
+  "criado": 1797793546
  }
 ]
