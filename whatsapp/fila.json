@@ -1,35 +1,5 @@
 [
  {
-  "id": "22594153544-1797628099",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Pretinho Para Pneu Automotivo 500ml Gitanes Brilhante",
-  "preco": 13.48,
-  "desconto": 32,
-  "nota": 4.9,
-  "vendas": 437,
-  "link": "https://s.shopee.com.br/70Ma1xUMrr",
-  "link_site": "https://s.shopee.com.br/70Ma1xUMrr",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ravd-mb07fljslc9ddf",
-  "destaque": true,
-  "criado": 1797628099
- },
- {
-  "id": "58218032669-1797628124",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Camiseta Unissex Oversized Dr Doom Vingadores, Estampa Frente e Verso Super Herói, Confortável Streetwear",
-  "preco": 46.99,
-  "desconto": 32,
-  "nota": 4.8,
-  "vendas": 2904,
-  "link": "https://s.shopee.com.br/gSWULZw0c",
-  "link_site": "https://s.shopee.com.br/gSWULZw0c",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b3-mt98r95oyaysb5",
-  "destaque": true,
-  "criado": 1797628124
- },
- {
   "id": "58268684559-1797629651",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-muwk2181f11cc5",
   "destaque": true,
   "criado": 1797858514
+ },
+ {
+  "id": "22595171146-1797860174",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Kit Parafusadeira Furadeira Sem Fio 48 Peças À Bateria Carregador Usb Portátil Leve com Maleta",
+  "preco": 39.99,
+  "desconto": 37,
+  "nota": 4.8,
+  "vendas": 1006,
+  "link": "https://s.shopee.com.br/3qPcXlOWCN",
+  "link_site": "https://s.shopee.com.br/3qPcXlOWCN",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82596-ms3y9fkx7ev962",
+  "destaque": true,
+  "criado": 1797860174
+ },
+ {
+  "id": "54268383780-1797860227",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Conjunto na Alfaiataria Calça  Pantalona + Colete Social Escritório",
+  "preco": 61.99,
+  "desconto": 38,
+  "nota": 4.8,
+  "vendas": 5608,
+  "link": "https://s.shopee.com.br/5qAgvV64mr",
+  "link_site": "https://s.shopee.com.br/5qAgvV64mr",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258i-mtiqon35vn5ve2",
+  "destaque": true,
+  "criado": 1797860227
  }
 ]
