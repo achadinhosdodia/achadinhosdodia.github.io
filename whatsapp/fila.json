@@ -1,20 +1,5 @@
 [
  {
-  "id": "58209506968-1797613562",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 10 Toalhas Lavabo Manicure Pedicure - 100% algodão - Majo Home",
-  "preco": 33.99,
-  "desconto": 15,
-  "nota": 4.6,
-  "vendas": 2068,
-  "link": "https://s.shopee.com.br/4B2OO74JfL",
-  "link_site": "https://s.shopee.com.br/AAJbX8lwWW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mnfspytf53i8d2",
-  "destaque": true,
-  "criado": 1797613563
- },
- {
   "id": "58220132865-1797613652",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdp9xzjgpsc937",
   "destaque": true,
   "criado": 1797807958
+ },
+ {
+  "id": "58254736552-1797854634",
+  "nicho": "pet",
+  "titulo": "🐾 Achado Pet",
+  "nome": "Arranhador  Poste Gato Sisal Reforçado com Penas Divertidas Pet",
+  "preco": 34.5,
+  "desconto": 50,
+  "nota": 4.9,
+  "vendas": 1013,
+  "link": "https://s.shopee.com.br/907iauwLJB",
+  "link_site": "https://s.shopee.com.br/907iauwLJB",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mwr99zw4luyo9d",
+  "destaque": true,
+  "criado": 1797854634
  }
 ]
