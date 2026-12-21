@@ -1,35 +1,5 @@
 [
  {
-  "id": "58251517799-1797683517",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "200Pcs Escova Interdental Oral Care Toothpick Floss Limpeza Dentária Higiene Descartável Com Cabeça Dupla",
-  "preco": 11.57,
-  "desconto": 40,
-  "nota": 4.6,
-  "vendas": 5584,
-  "link": "https://s.shopee.com.br/7fcHqc5KtV",
-  "link_site": "https://s.shopee.com.br/40izTsNh4L",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhvjaoslxj43c0",
-  "destaque": true,
-  "criado": 1797683518
- },
- {
-  "id": "22997486611-1797683694",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Rádio Portátil De Bolso AM FM A Bateria Recarregavel e Pilha com Entrada de Fone GT-21R",
-  "preco": 31.99,
-  "desconto": 26,
-  "nota": 4.9,
-  "vendas": 323,
-  "link": "https://s.shopee.com.br/W97Je12Ny",
-  "link_site": "https://s.shopee.com.br/W97Je12Ny",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mae9bx409bzt21",
-  "destaque": true,
-  "criado": 1797683694
- },
- {
   "id": "58216634361-1797683811",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
   "destaque": true,
   "criado": 1797881546
+ },
+ {
+  "id": "23697904032-1797888750",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Mangueira de Jardim Trançada Reforçada Flexível Antidobra 5 a 50 Metros Quintal Carro Calçada",
+  "preco": 21.56,
+  "desconto": 61,
+  "nota": 4.7,
+  "vendas": 2093,
+  "link": "https://s.shopee.com.br/7KzVEu5w7a",
+  "link_site": "https://s.shopee.com.br/4qIAGJFSDO",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh80m7imxb0k62",
+  "destaque": true,
+  "criado": 1797888751
+ },
+ {
+  "id": "58201695672-1797888810",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Short Jeans Feminino Premium Cós Alto 100% Algodão Casual Levanta Bumbum",
+  "preco": 56.9,
+  "desconto": 43,
+  "nota": 4.9,
+  "vendas": 1329,
+  "link": "https://s.shopee.com.br/6AnXqpUgvJ",
+  "link_site": "https://s.shopee.com.br/8AYcEVN4s1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1t9ojgba4i6a",
+  "destaque": true,
+  "criado": 1797888811
  }
 ]
