@@ -1,20 +1,5 @@
 [
  {
-  "id": "58212612774-1797633149",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "kit ate 10 Calcinhas Canelada Poliamida Premium Importada Fio ou Conforto",
-  "preco": 24.99,
-  "desconto": 37,
-  "nota": 4.8,
-  "vendas": 4063,
-  "link": "https://s.shopee.com.br/AAJbtYekfR",
-  "link_site": "https://s.shopee.com.br/60U2vtyfZK",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gp-mpjotyf4hlor24",
-  "destaque": true,
-  "criado": 1797633150
- },
- {
   "id": "23998574384-1797634940",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82588-mv1ts8iph8ue47",
   "destaque": true,
   "criado": 1797867173
+ },
+ {
+  "id": "53509946041-1797879712",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Biquíni Regulagem Calcinha Fio Duplo Marquinha Cortininha Feminino Bojo Removível",
+  "preco": 38.9,
+  "desconto": 68,
+  "nota": 4.8,
+  "vendas": 2910,
+  "link": "https://s.shopee.com.br/1LiHvXA74L",
+  "link_site": "https://s.shopee.com.br/5VXqtBujTJ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mnuseh8bbta954",
+  "destaque": true,
+  "criado": 1797879713
  }
 ]
