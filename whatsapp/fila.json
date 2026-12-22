@@ -1,20 +1,5 @@
 [
  {
-  "id": "23698779418-1797716212",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Lixeira com Sensor Automático Abre Fácil em Toque Cesto Lixo Casa 16 Litros",
-  "preco": 69.99,
-  "desconto": 65,
-  "nota": 4.9,
-  "vendas": 6001,
-  "link": "https://s.shopee.com.br/7VIsFjEkdD",
-  "link_site": "https://s.shopee.com.br/6q3BSVHDjy",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mvlulrjxzb432a",
-  "destaque": true,
-  "criado": 1797716213
- },
- {
   "id": "23297463869-1797717899",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mnso0k3eibcw6e",
   "destaque": true,
   "criado": 1797946441
+ },
+ {
+  "id": "22694714481-1797951778",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Óculos de Sol Unissex com Nariz Removível Plaan Tariss Proteção UV Verão Moda",
+  "preco": 32.76,
+  "desconto": 59,
+  "nota": 4.8,
+  "vendas": 1103,
+  "link": "https://s.shopee.com.br/6VQPPVsrqz",
+  "link_site": "https://s.shopee.com.br/2BHQFY91N7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1nykvl337m22",
+  "destaque": true,
+  "criado": 1797951779
  }
 ]
