@@ -1,20 +1,5 @@
 [
  {
-  "id": "54918210567-1797694365",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 2 Top sem costura feminino Sutia sem bojo com regulagem e fecho",
-  "preco": 20.0,
-  "desconto": 57,
-  "nota": 4.6,
-  "vendas": 612,
-  "link": "https://s.shopee.com.br/1CquwMfC6",
-  "link_site": "https://s.shopee.com.br/1CquwQeOr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mte5p6nf1ptte3",
-  "destaque": true,
-  "criado": 1797694366
- },
- {
   "id": "43961599584-1797699691",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkcxfmfwmozk9c",
   "destaque": true,
   "criado": 1797894361
+ },
+ {
+  "id": "48902429562-1797940920",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Cabide de Veludo Antiderrapante Slim com Gancho Giratório Resistente",
+  "preco": 68.68,
+  "desconto": 54,
+  "nota": 5.0,
+  "vendas": 489,
+  "link": "https://s.shopee.com.br/6AnYoTJfTr",
+  "link_site": "https://s.shopee.com.br/1qeZeVeUlf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mvwnsihfrhfkbb",
+  "destaque": true,
+  "criado": 1797940921
  }
 ]
