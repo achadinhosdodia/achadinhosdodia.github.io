@@ -1,20 +1,5 @@
 [
  {
-  "id": "58255945749-1797721623",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Vestido Feminino Longo Com Decote Abertura Nos Seios Moda Feminina Dia A Dia Verao Liso Luxo",
-  "preco": 32.48,
-  "desconto": 72,
-  "nota": 4.9,
-  "vendas": 3282,
-  "link": "https://s.shopee.com.br/4LLqa6PGi2",
-  "link_site": "https://s.shopee.com.br/50bXNKRbwS",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262s-ml7uhihyr6kg46",
-  "destaque": true,
-  "criado": 1797721624
- },
- {
   "id": "47268883565-1797721717",
   "nicho": "premium",
   "titulo": "💎 Oferta Premium",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mtgq4ih88dtu7e",
   "destaque": true,
   "criado": 1797973603
+ },
+ {
+  "id": "23293683043-1797975251",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit Com 02/03/04 Bermuda Masculina Tactel Lisa Básica Esportiva",
+  "preco": 24.9,
+  "desconto": 69,
+  "nota": 4.6,
+  "vendas": 1725,
+  "link": "https://s.shopee.com.br/A00I0oJNjT",
+  "link_site": "https://s.shopee.com.br/7fcNEWX940",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5syqp3pty2a1f",
+  "destaque": true,
+  "criado": 1797975252
  }
 ]
