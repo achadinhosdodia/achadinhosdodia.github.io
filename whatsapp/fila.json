@@ -1,35 +1,5 @@
 [
  {
-  "id": "23297612465-1797715962",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Cantoneira Autocolante Protetor De Coluna Quina De Estacionamento Garagem Proteção Carro",
-  "preco": 19.92,
-  "desconto": 20,
-  "nota": 4.7,
-  "vendas": 519,
-  "link": "https://s.shopee.com.br/7Ag1qpW5fd",
-  "link_site": "https://s.shopee.com.br/1qeVV1uNhF",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mpi9mrycyewy42",
-  "destaque": true,
-  "criado": 1797715963
- },
- {
-  "id": "23595176060-1797716020",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Blusa Feminina Elegante Fivela Dourada Ombro a Ombro Blogueira Ciganinha Drapeada Casual Manga Curta",
-  "preco": 25.13,
-  "desconto": 52,
-  "nota": 4.8,
-  "vendas": 965,
-  "link": "https://s.shopee.com.br/7fcIRobRJE",
-  "link_site": "https://s.shopee.com.br/2Lam6104ez",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mt49g1693f2dfe",
-  "destaque": true,
-  "criado": 1797716021
- },
- {
   "id": "23698779418-1797716212",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m506begtyzd11c",
   "destaque": true,
   "criado": 1797944704
+ },
+ {
+  "id": "58262519261-1797946330",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Bolsa Térmica 2 Andares Grande Capacidade Marmita E Bebidas Geladas",
+  "preco": 27.59,
+  "desconto": 53,
+  "nota": 4.9,
+  "vendas": 2975,
+  "link": "https://s.shopee.com.br/2LaqLcSfR6",
+  "link_site": "https://s.shopee.com.br/7fcMhQCQ1x",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpifc4uj6fpd70",
+  "destaque": true,
+  "criado": 1797946331
+ },
+ {
+  "id": "22097548678-1797946440",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Aromatizante Odorizador Cheirinho De Carro Gel 55g Orbi Quimica",
+  "preco": 14.9,
+  "desconto": 26,
+  "nota": 4.7,
+  "vendas": 700,
+  "link": "https://s.shopee.com.br/4VfKvj8Wch",
+  "link_site": "https://s.shopee.com.br/40j4KoEgrK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mnso0k3eibcw6e",
+  "destaque": true,
+  "criado": 1797946441
  }
 ]
