@@ -1,35 +1,5 @@
 [
  {
-  "id": "58254181613-1797718034",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit C/ 04 Acessórios Cosplay Audrey Hepburn Acessórios de Festa Anos 50/60 Retrô Com Óculos Lenço Colar Brinco",
-  "preco": 34.9,
-  "desconto": 46,
-  "nota": 4.8,
-  "vendas": 685,
-  "link": "https://s.shopee.com.br/3qPZv4gBSr",
-  "link_site": "https://s.shopee.com.br/3qPZv4gBSr",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-msjwn95r3k7e26",
-  "destaque": true,
-  "criado": 1797718034
- },
- {
-  "id": "19465361662-1797721566",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Lanterna de Cabeça Led COB Caminhada Pesca Ciclismo High Power-101 TOP",
-  "preco": 12.9,
-  "desconto": 28,
-  "nota": 4.8,
-  "vendas": 1310,
-  "link": "https://s.shopee.com.br/1W1fCpXGpv",
-  "link_site": "https://s.shopee.com.br/7Ag1xFC6u9",
-  "imagem": "https://cf.shopee.com.br/file/05a9caffd6ef007b3ba3ef571f95ec13",
-  "destaque": true,
-  "criado": 1797721566
- },
- {
   "id": "58255945749-1797721623",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtt3qn1tlbsz6d",
   "destaque": true,
   "criado": 1797968091
+ },
+ {
+  "id": "43133655210-1797973465",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "ROMANTIC CROWN Copo Térmico Inox 1200ml com Bico Flip e Alça Garrafa Térmica para Viagem e Carro",
+  "preco": 49.99,
+  "desconto": 50,
+  "nota": 5.0,
+  "vendas": 1745,
+  "link": "https://s.shopee.com.br/8Ks3zhfpYZ",
+  "link_site": "https://s.shopee.com.br/6L6zc1sKBx",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-msz051f1n4lg47",
+  "destaque": true,
+  "criado": 1797973466
+ },
+ {
+  "id": "58268811620-1797973602",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Bomba de Encher Pneu Portátil Digital Calibrador Compressor Carro Moto Bike Bola Piscina Inflável - Oferta",
+  "preco": 59.99,
+  "desconto": 60,
+  "nota": 4.9,
+  "vendas": 1256,
+  "link": "https://s.shopee.com.br/4LLvEVihS2",
+  "link_site": "https://s.shopee.com.br/BWMGqyYub",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mtgq4ih88dtu7e",
+  "destaque": true,
+  "criado": 1797973603
  }
 ]
