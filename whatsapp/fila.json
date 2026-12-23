@@ -1,35 +1,5 @@
 [
  {
-  "id": "20199319431-1797800826",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kit 18 Peças Jogo de Chave Allen Torx Estrela em L Torque T10 até T50 Ferramentas Manuais Completo Curta",
-  "preco": 27.9,
-  "desconto": 44,
-  "nota": 4.8,
-  "vendas": 588,
-  "link": "https://s.shopee.com.br/1LiGTF5Yac",
-  "link_site": "https://s.shopee.com.br/9AR7ndc51I",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdvxis6ilwxu6b",
-  "destaque": true,
-  "criado": 1797800826
- },
- {
-  "id": "57754966850-1797800883",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Moletom Masculino Slim Gola Alta com Zíper Premium Casual Inverno",
-  "preco": 68.9,
-  "desconto": 31,
-  "nota": 4.9,
-  "vendas": 1433,
-  "link": "https://s.shopee.com.br/70MdDira1C",
-  "link_site": "https://s.shopee.com.br/4VfIF80gXK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mt46w3i6n6rqc1",
-  "destaque": true,
-  "criado": 1797800884
- },
- {
   "id": "58203401006-1797802486",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mtnxtahb632860",
   "destaque": true,
   "criado": 1798040243
+ },
+ {
+  "id": "58211261367-1798045317",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "KIT 8 PEÇAS MÃO FRANCESA INVERTIDA Reforçada Com Bucha Parafusos Suporte Cantoneira - Allmetal",
+  "preco": 36.1,
+  "desconto": 48,
+  "nota": 4.9,
+  "vendas": 395,
+  "link": "https://s.shopee.com.br/W9DzY0fkx",
+  "link_site": "https://s.shopee.com.br/60UAXek8O8",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mpk4ddy9zu2p83",
+  "destaque": true,
+  "criado": 1798045318
+ },
+ {
+  "id": "23392973710-1798045625",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Protetor Impermeável para Colchão SUPER SILENCIOSO 100% Impermeável Tecido Jacquard Premium Tamanhos",
+  "preco": 58.97,
+  "desconto": 58,
+  "nota": 4.9,
+  "vendas": 16917,
+  "link": "https://s.shopee.com.br/AAJjVfGVIx",
+  "link_site": "https://s.shopee.com.br/AAJjVfGVIx",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-luid8vxkfyqca0",
+  "destaque": true,
+  "criado": 1798045625
  }
 ]
