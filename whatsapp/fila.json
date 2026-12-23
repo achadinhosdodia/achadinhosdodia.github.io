@@ -1,35 +1,5 @@
 [
  {
-  "id": "58264358785-1797858514",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Porta Papel Higiênico com Prateleira de Vidro Temperado 6 mm 15x10 cm Cromado Banheiro Suporte de Parede Ashley Metais",
-  "preco": 14.9,
-  "desconto": 32,
-  "nota": 4.8,
-  "vendas": 1557,
-  "link": "https://s.shopee.com.br/1CtwopZzf",
-  "link_site": "https://s.shopee.com.br/1CtwopZzf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-muwk2181f11cc5",
-  "destaque": true,
-  "criado": 1797858514
- },
- {
-  "id": "22595171146-1797860174",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Kit Parafusadeira Furadeira Sem Fio 48 Peças À Bateria Carregador Usb Portátil Leve com Maleta",
-  "preco": 39.99,
-  "desconto": 37,
-  "nota": 4.8,
-  "vendas": 1006,
-  "link": "https://s.shopee.com.br/3qPcXlOWCN",
-  "link_site": "https://s.shopee.com.br/3qPcXlOWCN",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82596-ms3y9fkx7ev962",
-  "destaque": true,
-  "criado": 1797860174
- },
- {
   "id": "54268383780-1797860227",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwtr1it4g7402c",
   "destaque": true,
   "criado": 1798065410
+ },
+ {
+  "id": "22298435880-1798066960",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "50/30/20CM Luzes Recarregáveis com Sensor de Movimento para Baixo do Armário Luz Noturna USB Sem Fio",
+  "preco": 17.96,
+  "desconto": 32,
+  "nota": 4.8,
+  "vendas": 746,
+  "link": "https://s.shopee.com.br/6Anb8jViUk",
+  "link_site": "https://s.shopee.com.br/1qebylqxMN",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mvv41i3pxpfl56",
+  "destaque": true,
+  "criado": 1798066961
+ },
+ {
+  "id": "23198538792-1798067122",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Chave Inglesa Boca Ajustável 6  10 12  Polegadas Emborrachada",
+  "preco": 16.99,
+  "desconto": 56,
+  "nota": 4.9,
+  "vendas": 356,
+  "link": "https://s.shopee.com.br/5Av3x54lAH",
+  "link_site": "https://s.shopee.com.br/1W1laLN32w",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rat1-ma4d6ztllv3z96",
+  "destaque": true,
+  "criado": 1798067123
  }
 ]
