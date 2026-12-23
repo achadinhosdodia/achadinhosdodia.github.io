@@ -1,35 +1,5 @@
 [
  {
-  "id": "58268087574-1797804500",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Chemise Saida de Praia Manga Longa Com Bolso Lisa Alongada Macia Leve Moda Verão Coleção Gisele",
-  "preco": 58.0,
-  "desconto": 42,
-  "nota": 4.8,
-  "vendas": 1073,
-  "link": "https://s.shopee.com.br/5qAftiSadI",
-  "link_site": "https://s.shopee.com.br/5qAftiSadI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mt3y71903f9g87",
-  "destaque": true,
-  "criado": 1797804500
- },
- {
-  "id": "23999357527-1797807768",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 3 Lâmpadas LED Empalux 30W E27 6500K Branco Frio Econômica – Iluminação Potente e Duradoura",
-  "preco": 24.99,
-  "desconto": 50,
-  "nota": 4.7,
-  "vendas": 9403,
-  "link": "https://s.shopee.com.br/6L6wYNPMez",
-  "link_site": "https://s.shopee.com.br/A00Ev7G9It",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82607-mlqpl5qdkiki89",
-  "destaque": true,
-  "criado": 1797807769
- },
- {
   "id": "10681646569-1797807886",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mw1g02d6hyps81",
   "destaque": true,
   "criado": 1798052768
+ },
+ {
+  "id": "58211222281-1798054320",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Interruptor Inteligente 1/2 Botão Com Tomada WiFi Smart Automação APROX",
+  "preco": 75.99,
+  "desconto": 53,
+  "nota": 4.9,
+  "vendas": 385,
+  "link": "https://s.shopee.com.br/4fyn7VdP3W",
+  "link_site": "https://s.shopee.com.br/115Uklvgzl",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qz-mok0jjm8z11c0a",
+  "destaque": true,
+  "criado": 1798054321
+ },
+ {
+  "id": "22297687819-1798054377",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Vonixx Tok Final Cera Líquida Carnaúba Proteção Automotiva 500ml",
+  "preco": 27.99,
+  "desconto": 28,
+  "nota": 4.9,
+  "vendas": 2410,
+  "link": "https://s.shopee.com.br/115Ukpu4q9",
+  "link_site": "https://s.shopee.com.br/W9E9uvdXU",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-muumvdb4qj9c55",
+  "destaque": true,
+  "criado": 1798054377
  }
 ]
