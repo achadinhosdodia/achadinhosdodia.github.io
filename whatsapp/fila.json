@@ -1,35 +1,5 @@
 [
  {
-  "id": "58254736552-1797854634",
-  "nicho": "pet",
-  "titulo": "🐾 Achado Pet",
-  "nome": "Arranhador  Poste Gato Sisal Reforçado com Penas Divertidas Pet",
-  "preco": 34.5,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 1013,
-  "link": "https://s.shopee.com.br/907iauwLJB",
-  "link_site": "https://s.shopee.com.br/907iauwLJB",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mwr99zw4luyo9d",
-  "destaque": true,
-  "criado": 1797854634
- },
- {
-  "id": "22394060550-1797856422",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Electro Nest Multifuncional Cortador Elétrico De Legumes Sem Fio 4 Em 1 Bateria Grande Aço Inoxidável FE07",
-  "preco": 53.99,
-  "desconto": 55,
-  "nota": 4.7,
-  "vendas": 448,
-  "link": "https://s.shopee.com.br/20xyI6K5Ou",
-  "link_site": "https://s.shopee.com.br/2qX5HdLS0r",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-madwzc91fmk992",
-  "destaque": true,
-  "criado": 1797856423
- },
- {
   "id": "58214366282-1797856480",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2uvcj60th5f4c",
   "destaque": true,
   "criado": 1798060053
+ },
+ {
+  "id": "20999580796-1798061493",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
+  "preco": 39.88,
+  "desconto": 70,
+  "nota": 4.9,
+  "vendas": 3657,
+  "link": "https://s.shopee.com.br/80FFDqRxZY",
+  "link_site": "https://s.shopee.com.br/5Av3qdgfEb",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
+  "destaque": true,
+  "criado": 1798061494
+ },
+ {
+  "id": "52852132925-1798061737",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Fones De Ouvido De Condução Óssea Lenovo S106 E Fone Natação À Prova D'água IPX8 Com 32 Gb De Memória Bluetooth 6.0 plus",
+  "preco": 142.9,
+  "desconto": 58,
+  "nota": 4.9,
+  "vendas": 718,
+  "link": "https://s.shopee.com.br/AUwaCibUaw",
+  "link_site": "https://s.shopee.com.br/2VuIg1ApQf",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhk6dmrj4e8568",
+  "destaque": true,
+  "criado": 1798061738
  }
 ]
