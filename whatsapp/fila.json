@@ -1,20 +1,5 @@
 [
  {
-  "id": "23196618123-1797793546",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit Refil Mini Coador De Café Filtro de Pano Individual",
-  "preco": 13.9,
-  "desconto": 43,
-  "nota": 4.9,
-  "vendas": 829,
-  "link": "https://s.shopee.com.br/115PwIMQF8",
-  "link_site": "https://s.shopee.com.br/115PwIMQF8",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lkj01xm0ewg9ef",
-  "destaque": true,
-  "criado": 1797793546
- },
- {
   "id": "23793899847-1797795440",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-ms5mxz8lcyrp5d",
   "destaque": true,
   "criado": 1798031212
+ },
+ {
+  "id": "48867461785-1798038178",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Carregador Portátil Para Celular iPhone Android 10000 mAh com 4 Cabos Integrados Power Bank 22.5W Turbo Rápido",
+  "preco": 59.9,
+  "desconto": 39,
+  "nota": 4.9,
+  "vendas": 554,
+  "link": "https://s.shopee.com.br/80FEn9s46x",
+  "link_site": "https://s.shopee.com.br/80FEn9s46x",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mt195y1gb5dw46",
+  "destaque": true,
+  "criado": 1798038178
  }
 ]
