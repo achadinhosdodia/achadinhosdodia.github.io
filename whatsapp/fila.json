@@ -1,20 +1,5 @@
 [
  {
-  "id": "58203401006-1797802486",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Minimalista mini calculadora estudante papelaria escritório especial alto nível de aparência calculadora",
-  "preco": 9.9,
-  "desconto": 40,
-  "nota": 4.8,
-  "vendas": 301,
-  "link": "https://s.shopee.com.br/1gL6tksERA",
-  "link_site": "https://s.shopee.com.br/1gL6tksERA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mlr9in0dkxkwa2",
-  "destaque": true,
-  "criado": 1797802486
- },
- {
   "id": "23993941270-1797804254",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-luid8vxkfyqca0",
   "destaque": true,
   "criado": 1798045625
+ },
+ {
+  "id": "58217778931-1798047277",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Blusa Transpassada Feminina Plus Size com Ajuste Malha Fria do G1 ao G3 do 46 ao 56",
+  "preco": 34.99,
+  "desconto": 42,
+  "nota": 4.8,
+  "vendas": 3881,
+  "link": "https://s.shopee.com.br/8Ks5MBbom6",
+  "link_site": "https://s.shopee.com.br/AKd9jrZ5K6",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mudltdr28zk213",
+  "destaque": true,
+  "criado": 1798047278
  }
 ]
