@@ -1,35 +1,5 @@
 [
  {
-  "id": "58265349938-1797856577",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Papete Feminina Melzinha Duas Fivelas Solado Alto Tratorado Casual Confortável Moda Verão",
-  "preco": 39.99,
-  "desconto": 33,
-  "nota": 4.6,
-  "vendas": 5055,
-  "link": "https://s.shopee.com.br/50bZrn8HJR",
-  "link_site": "https://s.shopee.com.br/9KkZ1ks7qq",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82587-mrbm8jriy13bea",
-  "destaque": true,
-  "criado": 1797856578
- },
- {
-  "id": "48364510073-1797858294",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "10 Fitas Isolante 19mm x 10 Metros Preta Vonder Anti Chamas Isolar Fios e Cabos Elétricos Resistente",
-  "preco": 31.9,
-  "desconto": 20,
-  "nota": 5.0,
-  "vendas": 313,
-  "link": "https://s.shopee.com.br/6q3E57nYhj",
-  "link_site": "https://s.shopee.com.br/6q3E57nYhj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mqxll2kh5t6saa",
-  "destaque": true,
-  "criado": 1797858294
- },
- {
   "id": "58264358785-1797858514",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-msf4mu1o9q1124",
   "destaque": true,
   "criado": 1798063478
+ },
+ {
+  "id": "58207582345-1798065322",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "MousePad Couro Costurado Liso Antiderrapante Impermeável",
+  "preco": 12.89,
+  "desconto": 13,
+  "nota": 4.9,
+  "vendas": 1716,
+  "link": "https://s.shopee.com.br/7Ag8IhDaG9",
+  "link_site": "https://s.shopee.com.br/1CxlWjKq9",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lw-mo1fghzqpk3sea",
+  "destaque": true,
+  "criado": 1798065323
+ },
+ {
+  "id": "52713648721-1798065409",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit 2 Joelheiras E Tornozeleira E Cotoveleira De Compressão Tensor Alívio De Dor No Joelho",
+  "preco": 12.98,
+  "desconto": 74,
+  "nota": 4.9,
+  "vendas": 557,
+  "link": "https://s.shopee.com.br/LpoAEslxA",
+  "link_site": "https://s.shopee.com.br/5VXuJjZAl4",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwtr1it4g7402c",
+  "destaque": true,
+  "criado": 1798065410
  }
 ]
