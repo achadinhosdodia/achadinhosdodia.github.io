@@ -1,35 +1,5 @@
 [
  {
-  "id": "54268383780-1797860227",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Conjunto na Alfaiataria Calça  Pantalona + Colete Social Escritório",
-  "preco": 61.99,
-  "desconto": 38,
-  "nota": 4.8,
-  "vendas": 5608,
-  "link": "https://s.shopee.com.br/5qAgvV64mr",
-  "link_site": "https://s.shopee.com.br/5qAgvV64mr",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258i-mtiqon35vn5ve2",
-  "destaque": true,
-  "criado": 1797860227
- },
- {
-  "id": "58217471115-1797865295",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Balança Corporal 180kg Transparente Quadrada Digital De Vidro Temperado Premium + Pilhas inclusas",
-  "preco": 29.99,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 749,
-  "link": "https://s.shopee.com.br/6fjo0ph1EC",
-  "link_site": "https://s.shopee.com.br/3B9vqOyOnX",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-msnnmqzj6cjqf0",
-  "destaque": true,
-  "criado": 1797865296
- },
- {
   "id": "58261869368-1797865354",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rat1-ma4d6ztllv3z96",
   "destaque": true,
   "criado": 1798067123
+ },
+ {
+  "id": "58265932966-1798068767",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Extensão Tomadas com USB e TypeC Universal Bivolt 110v-250v 2500W Power 2m Filtro De Linha Segurança",
+  "preco": 35.99,
+  "desconto": 28,
+  "nota": 4.9,
+  "vendas": 2075,
+  "link": "https://s.shopee.com.br/8poMLhefOz",
+  "link_site": "https://s.shopee.com.br/8poMLhefQ0",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259b-mrr1kqsoy8lhf5",
+  "destaque": true,
+  "criado": 1798068768
+ },
+ {
+  "id": "18411756357-1798068790",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Moletom Canguru Algodão Unissex Blusa de Frio Flanelado Masculina Feminina com Capuz Bolso Frontal",
+  "preco": 49.9,
+  "desconto": 17,
+  "nota": 4.8,
+  "vendas": 456,
+  "link": "https://s.shopee.com.br/115V1KhLor",
+  "link_site": "https://s.shopee.com.br/1LiLPwkTtF",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mrd7l776pczp24",
+  "destaque": true,
+  "criado": 1798068791
  }
 ]
