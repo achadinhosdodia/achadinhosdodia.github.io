@@ -1,35 +1,5 @@
 [
  {
-  "id": "22097548678-1797946440",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Aromatizante Odorizador Cheirinho De Carro Gel 55g Orbi Quimica",
-  "preco": 14.9,
-  "desconto": 26,
-  "nota": 4.7,
-  "vendas": 700,
-  "link": "https://s.shopee.com.br/4VfKvj8Wch",
-  "link_site": "https://s.shopee.com.br/40j4KoEgrK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mnso0k3eibcw6e",
-  "destaque": true,
-  "criado": 1797946441
- },
- {
-  "id": "22694714481-1797951778",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Óculos de Sol Unissex com Nariz Removível Plaan Tariss Proteção UV Verão Moda",
-  "preco": 32.76,
-  "desconto": 59,
-  "nota": 4.8,
-  "vendas": 1103,
-  "link": "https://s.shopee.com.br/6VQPPVsrqz",
-  "link_site": "https://s.shopee.com.br/2BHQFY91N7",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1nykvl337m22",
-  "destaque": true,
-  "criado": 1797951779
- },
- {
   "id": "22792681352-1797960878",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lr4r8hefyhic51",
   "destaque": true,
   "criado": 1798151846
+ },
+ {
+  "id": "22594192134-1798153368",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
+  "preco": 23.9,
+  "desconto": 44,
+  "nota": 4.8,
+  "vendas": 1806,
+  "link": "https://s.shopee.com.br/80FGv0FyMA",
+  "link_site": "https://s.shopee.com.br/70MjjAKGED",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mmusfovnohz62e",
+  "destaque": true,
+  "criado": 1798153369
+ },
+ {
+  "id": "22597463507-1798153475",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Kit 2 Cabos De IPhone Turbo Lightning Usb 1 Metro",
+  "preco": 21.9,
+  "desconto": 37,
+  "nota": 4.8,
+  "vendas": 950,
+  "link": "https://s.shopee.com.br/60UCXRuRDS",
+  "link_site": "https://s.shopee.com.br/2VuKN1CA4O",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mrqb7khmpouf93",
+  "destaque": true,
+  "criado": 1798153476
  }
 ]
