@@ -1,35 +1,5 @@
 [
  {
-  "id": "58261869368-1797865354",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Martelo Rompedor Eletrico De Concreto 2200w 110v/220v Dobevi",
-  "preco": 420.0,
-  "desconto": 58,
-  "nota": 4.9,
-  "vendas": 438,
-  "link": "https://s.shopee.com.br/50ba1pz5J4",
-  "link_site": "https://s.shopee.com.br/9KkZBniaWS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-ms27uugjafid75",
-  "destaque": true,
-  "criado": 1797865354
- },
- {
-  "id": "23493156114-1797865438",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 2 Pares Tênis Sapatilha Masculino Casual Aquatico de Trilha Resistente Impermeável Solado Costurado Macio + Carteira",
-  "preco": 123.08,
-  "desconto": 60,
-  "nota": 4.6,
-  "vendas": 2065,
-  "link": "https://s.shopee.com.br/115RGaBouG",
-  "link_site": "https://s.shopee.com.br/5Av0EEzwdb",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly2nennn89kmfd",
-  "destaque": true,
-  "criado": 1797865439
- },
- {
   "id": "23294529237-1797867172",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mrd7l776pczp24",
   "destaque": true,
   "criado": 1798068791
+ },
+ {
+  "id": "23694425028-1798115578",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Prateleira Sapateira 9 Andares De Metal E Plastico Organizador Multiuso Prata Para Sapatos Calçados a",
+  "preco": 39.99,
+  "desconto": 60,
+  "nota": 4.9,
+  "vendas": 8745,
+  "link": "https://s.shopee.com.br/gSfUGrkN3",
+  "link_site": "https://s.shopee.com.br/gSfUGrkN3",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvo-mcb1mf1khcohec",
+  "destaque": true,
+  "criado": 1798115578
+ },
+ {
+  "id": "22894682170-1798115685",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Ring Light Anel de Luz LED 10 Polegadas com Tripé 2,1m Suporte Celular Iluminador TikTok YouTube",
+  "preco": 49.99,
+  "desconto": 37,
+  "nota": 4.8,
+  "vendas": 720,
+  "link": "https://s.shopee.com.br/4LLxr8EyAk",
+  "link_site": "https://s.shopee.com.br/4LLxr8EyAk",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-moy38cnzq0hv41",
+  "destaque": true,
+  "criado": 1798115685
  }
 ]
