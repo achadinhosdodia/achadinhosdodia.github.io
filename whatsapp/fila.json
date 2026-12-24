@@ -1,20 +1,5 @@
 [
  {
-  "id": "23697904032-1797888750",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Mangueira de Jardim Trançada Reforçada Flexível Antidobra 5 a 50 Metros Quintal Carro Calçada",
-  "preco": 21.56,
-  "desconto": 61,
-  "nota": 4.7,
-  "vendas": 2093,
-  "link": "https://s.shopee.com.br/7KzVEu5w7a",
-  "link_site": "https://s.shopee.com.br/4qIAGJFSDO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh80m7imxb0k62",
-  "destaque": true,
-  "criado": 1797888751
- },
- {
   "id": "58201695672-1797888810",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mpj4vrn8nm6965",
   "destaque": true,
   "criado": 1798119254
+ },
+ {
+  "id": "22493271607-1798124530",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Campainha Residencial Sem Fio Longo Alcance 200m Prova Dágua 38 Toques",
+  "preco": 38.9,
+  "desconto": 44,
+  "nota": 4.7,
+  "vendas": 633,
+  "link": "https://s.shopee.com.br/9fNUN3j2Xq",
+  "link_site": "https://s.shopee.com.br/7Ag9OSsQ7G",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhmszy0uk1s6c4",
+  "destaque": true,
+  "criado": 1798124531
  }
 ]
