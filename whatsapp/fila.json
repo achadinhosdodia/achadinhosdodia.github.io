@@ -1,35 +1,5 @@
 [
  {
-  "id": "58201065486-1797894360",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Chinela Anatomica Sandalia Feminina Para Esporão Gravidas Conforto Dores no Pé Inchaco Fascite Slide",
-  "preco": 42.57,
-  "desconto": 57,
-  "nota": 4.8,
-  "vendas": 1599,
-  "link": "https://s.shopee.com.br/4B2TZVSOeS",
-  "link_site": "https://s.shopee.com.br/1qeYnDbHOp",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkcxfmfwmozk9c",
-  "destaque": true,
-  "criado": 1797894361
- },
- {
-  "id": "48902429562-1797940920",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Cabide de Veludo Antiderrapante Slim com Gancho Giratório Resistente",
-  "preco": 68.68,
-  "desconto": 54,
-  "nota": 5.0,
-  "vendas": 489,
-  "link": "https://s.shopee.com.br/6AnYoTJfTr",
-  "link_site": "https://s.shopee.com.br/1qeZeVeUlf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mvwnsihfrhfkbb",
-  "destaque": true,
-  "criado": 1797940921
- },
- {
   "id": "23494447056-1797942893",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6uhvgr4n4o72b",
   "destaque": true,
   "criado": 1798131865
+ },
+ {
+  "id": "21998511520-1798138930",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Moleton Ziper Estilosa Aberto Jaqueta Blusa De Frio Feminino Masculino Canguru Capuz Bolso Inverno",
+  "preco": 69.97,
+  "desconto": 41,
+  "nota": 4.9,
+  "vendas": 808,
+  "link": "https://s.shopee.com.br/3g6HUVtHiV",
+  "link_site": "https://s.shopee.com.br/30qahI0MKO",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mo5lcldsdptu05",
+  "destaque": true,
+  "criado": 1798138931
+ },
+ {
+  "id": "16301375335-1798139148",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 4 Panos Mágico de Chão Grande Super Absorvente de Microfibra para Limpeza Geral 50x60cm",
+  "preco": 22.99,
+  "desconto": 38,
+  "nota": 4.7,
+  "vendas": 2914,
+  "link": "https://s.shopee.com.br/30qahXKDY5",
+  "link_site": "https://s.shopee.com.br/30qahXKDY5",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82606-ml18eaile8le9c",
+  "destaque": true,
+  "criado": 1798139148
  }
 ]
