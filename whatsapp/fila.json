@@ -1,20 +1,5 @@
 [
  {
-  "id": "23494447056-1797942893",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kit 20/50/100 Unidades De Abraçadeiras Com Travamento Automático Fivela Universal Nylon Multifuncional",
-  "preco": 9.99,
-  "desconto": 75,
-  "nota": 4.9,
-  "vendas": 5635,
-  "link": "https://s.shopee.com.br/AUwY0h3OzY",
-  "link_site": "https://s.shopee.com.br/7VIwRBEp5G",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zua-ml51wioe80slda",
-  "destaque": true,
-  "criado": 1797942893
- },
- {
   "id": "23393787289-1797942918",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82606-ml18eaile8le9c",
   "destaque": true,
   "criado": 1798139148
+ },
+ {
+  "id": "58219197388-1798140955",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Cartão De Memória 128 Gb Para Câmeras Wi-fi Drones Micro Sd",
+  "preco": 26.99,
+  "desconto": 70,
+  "nota": 4.6,
+  "vendas": 6155,
+  "link": "https://s.shopee.com.br/1gLD99dvZB",
+  "link_site": "https://s.shopee.com.br/1gLD99dvZB",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mtogc68x5a80b2",
+  "destaque": true,
+  "criado": 1798140955
  }
 ]
