@@ -1,35 +1,5 @@
 [
  {
-  "id": "23294529237-1797867172",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Bola 10cm 12cm 15cm Decoração Natal Arvore Colorida Luxo Sofisticada Guirlanda Casa Escritorio",
-  "preco": 22.8,
-  "desconto": 55,
-  "nota": 4.8,
-  "vendas": 790,
-  "link": "https://s.shopee.com.br/8fUsQepjPN",
-  "link_site": "https://s.shopee.com.br/40j2s57uSL",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82588-mv1ts8iph8ue47",
-  "destaque": true,
-  "criado": 1797867173
- },
- {
-  "id": "53509946041-1797879712",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Biquíni Regulagem Calcinha Fio Duplo Marquinha Cortininha Feminino Bojo Removível",
-  "preco": 38.9,
-  "desconto": 68,
-  "nota": 4.8,
-  "vendas": 2910,
-  "link": "https://s.shopee.com.br/1LiHvXA74L",
-  "link_site": "https://s.shopee.com.br/5VXqtBujTJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mnuseh8bbta954",
-  "destaque": true,
-  "criado": 1797879713
- },
- {
   "id": "20998201587-1797881545",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-moy38cnzq0hv41",
   "destaque": true,
   "criado": 1798115685
+ },
+ {
+  "id": "20041875451-1798117435",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Relógio Masculino Digital Áqua A Prova D´agua Clássico Militar",
+  "preco": 23.99,
+  "desconto": 45,
+  "nota": 4.8,
+  "vendas": 1581,
+  "link": "https://s.shopee.com.br/A00KdY4UWn",
+  "link_site": "https://s.shopee.com.br/A00KdY4UWn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lk2m1r9w1ns30c",
+  "destaque": true,
+  "criado": 1798117435
+ },
+ {
+  "id": "58265589910-1798117520",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Saia Feminino Curta Plissada Com Faixa na Lateral Suplex Moda Gringa Franzida Estilosa",
+  "preco": 27.9,
+  "desconto": 60,
+  "nota": 4.8,
+  "vendas": 3148,
+  "link": "https://s.shopee.com.br/4qIEU9QcMl",
+  "link_site": "https://s.shopee.com.br/4qIEU9QcMl",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mri34q710d8lb4",
+  "destaque": true,
+  "criado": 1798117520
  }
 ]
