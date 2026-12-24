@@ -1,35 +1,5 @@
 [
  {
-  "id": "58201695672-1797888810",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Short Jeans Feminino Premium Cós Alto 100% Algodão Casual Levanta Bumbum",
-  "preco": 56.9,
-  "desconto": 43,
-  "nota": 4.9,
-  "vendas": 1329,
-  "link": "https://s.shopee.com.br/6AnXqpUgvJ",
-  "link_site": "https://s.shopee.com.br/8AYcEVN4s1",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1t9ojgba4i6a",
-  "destaque": true,
-  "criado": 1797888811
- },
- {
-  "id": "15169173389-1797892318",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "kit 4 unidades blusa canelado camiseta feminina casual dia a dia  cores variadas",
-  "preco": 41.99,
-  "desconto": 48,
-  "nota": 4.7,
-  "vendas": 2693,
-  "link": "https://s.shopee.com.br/5VXr7cOhHx",
-  "link_site": "https://s.shopee.com.br/4fyk85WkZ0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-moh0d3m0pypx07",
-  "destaque": true,
-  "criado": 1797892319
- },
- {
   "id": "23499409416-1797892512",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhmszy0uk1s6c4",
   "destaque": true,
   "criado": 1798124531
+ },
+ {
+  "id": "50463342939-1798126394",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Manta Decorativa Para Sofá 4,00x1,80 Algodão Macio Grande Premium",
+  "preco": 54.99,
+  "desconto": 28,
+  "nota": 4.7,
+  "vendas": 1875,
+  "link": "https://s.shopee.com.br/5Av52vH6lF",
+  "link_site": "https://s.shopee.com.br/1qed4nTSJ2",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mq7plqy46sxv91",
+  "destaque": true,
+  "criado": 1798126395
+ },
+ {
+  "id": "17192537739-1798126549",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit Cueca Samba Canção Masculino Pijama Masculino de Dormir Liganete Lisa Estampada Short de Dormir",
+  "preco": 32.98,
+  "desconto": 53,
+  "nota": 4.7,
+  "vendas": 4533,
+  "link": "https://s.shopee.com.br/20y3HHONRT",
+  "link_site": "https://s.shopee.com.br/907nc92THW",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnj7zuiw3uzt3b",
+  "destaque": true,
+  "criado": 1798126550
  }
 ]
