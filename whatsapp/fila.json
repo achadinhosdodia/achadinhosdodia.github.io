@@ -1,35 +1,5 @@
 [
  {
-  "id": "20297763054-1797944704",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Chinelo Masculino Havanias Da Bandeirinha Chinela Masculina Feminino Branca Preta Sandalia De Dedo",
-  "preco": 14.9,
-  "desconto": 70,
-  "nota": 4.6,
-  "vendas": 2558,
-  "link": "https://s.shopee.com.br/2gDgiMyiFb",
-  "link_site": "https://s.shopee.com.br/2gDgiMyiFb",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m506begtyzd11c",
-  "destaque": true,
-  "criado": 1797944704
- },
- {
-  "id": "58262519261-1797946330",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Bolsa Térmica 2 Andares Grande Capacidade Marmita E Bebidas Geladas",
-  "preco": 27.59,
-  "desconto": 53,
-  "nota": 4.9,
-  "vendas": 2975,
-  "link": "https://s.shopee.com.br/2LaqLcSfR6",
-  "link_site": "https://s.shopee.com.br/7fcMhQCQ1x",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpifc4uj6fpd70",
-  "destaque": true,
-  "criado": 1797946331
- },
- {
   "id": "22097548678-1797946440",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msoekwmvr9ja64",
   "destaque": true,
   "criado": 1798148243
+ },
+ {
+  "id": "22093433759-1798151744",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Pisca Pisca 100 LEDs Branco Quente 8 Funções 10Mts Decoração Natal",
+  "preco": 24.9,
+  "desconto": 38,
+  "nota": 4.9,
+  "vendas": 2379,
+  "link": "https://s.shopee.com.br/BWPYkMCB6",
+  "link_site": "https://s.shopee.com.br/BWPYkMCB6",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxm-m1661eh4u5sj62",
+  "destaque": true,
+  "criado": 1798151744
+ },
+ {
+  "id": "23297318230-1798151846",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Suporte Coelhinho para Celular Tablet Kawaii Fofo Cute",
+  "preco": 14.39,
+  "desconto": 20,
+  "nota": 4.9,
+  "vendas": 1930,
+  "link": "https://s.shopee.com.br/6VQT6VCvP9",
+  "link_site": "https://s.shopee.com.br/6VQT6VCvP9",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lr4r8hefyhic51",
+  "destaque": true,
+  "criado": 1798151846
  }
 ]
