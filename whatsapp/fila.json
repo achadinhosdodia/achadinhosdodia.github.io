@@ -1,35 +1,5 @@
 [
  {
-  "id": "58260981061-1797968091",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Relógio Termo Higrômetro Digital Medidor De Temperatura Umidade Ar Termômetro De Ambiente com pilhas Exbom",
-  "preco": 19.99,
-  "desconto": 57,
-  "nota": 4.9,
-  "vendas": 630,
-  "link": "https://s.shopee.com.br/1BOtMNh2bn",
-  "link_site": "https://s.shopee.com.br/1BOtMNh2bn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtt3qn1tlbsz6d",
-  "destaque": true,
-  "criado": 1797968091
- },
- {
-  "id": "43133655210-1797973465",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "ROMANTIC CROWN Copo Térmico Inox 1200ml com Bico Flip e Alça Garrafa Térmica para Viagem e Carro",
-  "preco": 49.99,
-  "desconto": 50,
-  "nota": 5.0,
-  "vendas": 1745,
-  "link": "https://s.shopee.com.br/8Ks3zhfpYZ",
-  "link_site": "https://s.shopee.com.br/6L6zc1sKBx",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-msz051f1n4lg47",
-  "destaque": true,
-  "criado": 1797973466
- },
- {
   "id": "58268811620-1797973602",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mso293v68but02",
   "destaque": true,
   "criado": 1798200254
+ },
+ {
+  "id": "20196919245-1798202073",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Chama Umidificador De Ar Difusor De Aroma Aromaterapia 200 Ml USB Ultrasonic Óleo Essencial Quarto Fragrância",
+  "preco": 28.99,
+  "desconto": 71,
+  "nota": 4.7,
+  "vendas": 1169,
+  "link": "https://s.shopee.com.br/BWQUM0TMU",
+  "link_site": "https://s.shopee.com.br/8fUybyU2rn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcwq0a3e0y696c",
+  "destaque": true,
+  "criado": 1798202074
+ },
+ {
+  "id": "58215219114-1798202132",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Saida de  Praia Plus Size Feminina Em Trico Vazado Decote em V Manga Curta Moda Verao Premiun",
+  "preco": 28.0,
+  "desconto": 53,
+  "nota": 4.9,
+  "vendas": 2479,
+  "link": "https://s.shopee.com.br/5VXwqDnQE0",
+  "link_site": "https://s.shopee.com.br/6AnddRpDMI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mr8w8q9eumme48",
+  "destaque": true,
+  "criado": 1798202133
  }
 ]
