@@ -1,35 +1,5 @@
 [
  {
-  "id": "22792681352-1797960878",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Espremedor De Alho Fácil E Prático Amassador Triturador Inox manual",
-  "preco": 10.75,
-  "desconto": 11,
-  "nota": 4.7,
-  "vendas": 502,
-  "link": "https://s.shopee.com.br/9Kkax8Kml7",
-  "link_site": "https://s.shopee.com.br/9Kkax8Kml7",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkr-lpd3kibviqhx14",
-  "destaque": true,
-  "criado": 1797960878
- },
- {
-  "id": "23493259886-1797967985",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Cortina Blackout Blecaute PVC Com Tecido Voil Xadrez 1 Parte 1,40larg x 1,80alt",
-  "preco": 24.14,
-  "desconto": 76,
-  "nota": 4.7,
-  "vendas": 1346,
-  "link": "https://s.shopee.com.br/8fUuI2iBlu",
-  "link_site": "https://s.shopee.com.br/8fUuI2iBlu",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mrpsb2tu3sasfa",
-  "destaque": true,
-  "criado": 1797967985
- },
- {
   "id": "58260981061-1797968091",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mrqb7khmpouf93",
   "destaque": true,
   "criado": 1798153476
+ },
+ {
+  "id": "22999441560-1798200126",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Lâmpada de Emergência Led 50W 6h Ligada Após falta de Energia - 110-220V",
+  "preco": 27.65,
+  "desconto": 52,
+  "nota": 4.9,
+  "vendas": 2529,
+  "link": "https://s.shopee.com.br/gSh32oFWd",
+  "link_site": "https://s.shopee.com.br/7fcRNuNG2h",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mnem3qspe0oy9e",
+  "destaque": true,
+  "criado": 1798200127
+ },
+ {
+  "id": "23394230207-1798200253",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Cadeado Premium Reforçado Stam Zamac Latonado 20mm a 50mm + 25mm Segredo Original",
+  "preco": 19.89,
+  "desconto": 60,
+  "nota": 4.9,
+  "vendas": 647,
+  "link": "https://s.shopee.com.br/907oyVEtEG",
+  "link_site": "https://s.shopee.com.br/4fypoXZmnX",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mso293v68but02",
+  "destaque": true,
+  "criado": 1798200254
  }
 ]
