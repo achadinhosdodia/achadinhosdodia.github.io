@@ -1,35 +1,5 @@
 [
  {
-  "id": "19197670512-1798031030",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Vestido para casamento convidada civil Feminino Longo Elegante de Festa Formatura Madrinha plus size",
-  "preco": 32.99,
-  "desconto": 63,
-  "nota": 4.8,
-  "vendas": 3110,
-  "link": "https://s.shopee.com.br/7VIy43jFi5",
-  "link_site": "https://s.shopee.com.br/5Av3Hls8Sv",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu4zgqvo0mlcae",
-  "destaque": true,
-  "criado": 1798031031
- },
- {
-  "id": "22998326555-1798031211",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Organizador de Cintos Gravata Relógios Perfumes 34 x10 x 8 Com 6 Divisórias em Acrílico Para Gavetas e Armário",
-  "preco": 37.9,
-  "desconto": 54,
-  "nota": 4.9,
-  "vendas": 1896,
-  "link": "https://s.shopee.com.br/AUwZdmO70Z",
-  "link_site": "https://s.shopee.com.br/115UKK2GTD",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-ms5mxz8lcyrp5d",
-  "destaque": true,
-  "criado": 1798031212
- },
- {
   "id": "48867461785-1798038178",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gt-mpx1rnpyhhc2a4",
   "destaque": true,
   "criado": 1798225327
+ },
+ {
+  "id": "27195502837-1798227127",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Óculos Oval Armação Transparente Vintage Leopardo Feminino Luxo Moda Proteção UV400",
+  "preco": 21.99,
+  "desconto": 51,
+  "nota": 4.9,
+  "vendas": 588,
+  "link": "https://s.shopee.com.br/8Ks8g2Pqki",
+  "link_site": "https://s.shopee.com.br/9V464BL44s",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mske2w623dadd1",
+  "destaque": true,
+  "criado": 1798227128
+ },
+ {
+  "id": "18475048407-1798227282",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 2 Varal Portátil Apartamento Retrátil Janela e Parede",
+  "preco": 49.99,
+  "desconto": 50,
+  "nota": 4.8,
+  "vendas": 834,
+  "link": "https://s.shopee.com.br/AUwdGCD9r1",
+  "link_site": "https://s.shopee.com.br/5qAnhcZSct",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mszzgignwjyced",
+  "destaque": true,
+  "criado": 1798227283
  }
 ]
