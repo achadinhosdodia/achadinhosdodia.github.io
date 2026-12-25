@@ -1,20 +1,5 @@
 [
  {
-  "id": "23092969675-1798027295",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "【OFERTA RELÂMPAGO】Afiador de Facas 3 Estágios | Material Aprimorado, Afiação Simples e Rápida para Cozinha e Tesouras",
-  "preco": 11.29,
-  "desconto": 51,
-  "nota": 4.8,
-  "vendas": 1728,
-  "link": "https://s.shopee.com.br/1qebFN6HIp",
-  "link_site": "https://s.shopee.com.br/5qAk0iqyw0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-must2ymg1pmr57",
-  "destaque": true,
-  "criado": 1798027296
- },
- {
   "id": "23799325376-1798027410",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mr7mhe84wnph4f",
   "destaque": true,
   "criado": 1798211241
+ },
+ {
+  "id": "22993817264-1798218179",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Bolsa Feminina Baú Transversal Média com Lenço Alça Tiracolo Estruturada e Espaçosa",
+  "preco": 55.99,
+  "desconto": 53,
+  "nota": 4.9,
+  "vendas": 1999,
+  "link": "https://s.shopee.com.br/7KzbJxV7MC",
+  "link_site": "https://s.shopee.com.br/1W1oNEqqL8",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825av-mrgkchcezqpu43",
+  "destaque": true,
+  "criado": 1798218180
  }
 ]
