@@ -1,20 +1,5 @@
 [
  {
-  "id": "48867461785-1798038178",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Carregador Portátil Para Celular iPhone Android 10000 mAh com 4 Cabos Integrados Power Bank 22.5W Turbo Rápido",
-  "preco": 59.9,
-  "desconto": 39,
-  "nota": 4.9,
-  "vendas": 554,
-  "link": "https://s.shopee.com.br/80FEn9s46x",
-  "link_site": "https://s.shopee.com.br/80FEn9s46x",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mt195y1gb5dw46",
-  "destaque": true,
-  "criado": 1798038178
- },
- {
   "id": "22998814700-1798040079",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mszzgignwjyced",
   "destaque": true,
   "criado": 1798227283
+ },
+ {
+  "id": "22994695041-1798232728",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Guirlanda Natalina Festão Porta Natal Verde Nevada Decorada Enfeite Natal Papai Noel Guirlanda Natal",
+  "preco": 59.9,
+  "desconto": 70,
+  "nota": 4.8,
+  "vendas": 303,
+  "link": "https://s.shopee.com.br/3BA2cwujzc",
+  "link_site": "https://s.shopee.com.br/3BA2cwujzc",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mr21vo6eza4m2f",
+  "destaque": true,
+  "criado": 1798232728
  }
 ]
