@@ -1,20 +1,5 @@
 [
  {
-  "id": "18897974199-1798031008",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Pretinho para pneus não sai com água DURA ATÉ 45 DIAS PROEX",
-  "preco": 24.9,
-  "desconto": 14,
-  "nota": 4.8,
-  "vendas": 343,
-  "link": "https://s.shopee.com.br/W9DjAfRCw",
-  "link_site": "https://s.shopee.com.br/4VfMUWQD79",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7wampe86z8xd9",
-  "destaque": true,
-  "criado": 1798031009
- },
- {
   "id": "19197670512-1798031030",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zw2-miqt5xjqmqyq44",
   "destaque": true,
   "criado": 1798220192
+ },
+ {
+  "id": "58263246103-1798225326",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit 5/10 Calcinhas Femininas de Algodão – Modelagem Biquíni, Suave e Confortável",
+  "preco": 26.9,
+  "desconto": 46,
+  "nota": 4.8,
+  "vendas": 2846,
+  "link": "https://s.shopee.com.br/9ARFdVUSDZ",
+  "link_site": "https://s.shopee.com.br/9KkfpoTotb",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gt-mpx1rnpyhhc2a4",
+  "destaque": true,
+  "criado": 1798225327
  }
 ]
