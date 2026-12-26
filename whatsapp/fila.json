@@ -1,35 +1,5 @@
 [
  {
-  "id": "58265492143-1798052768",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Cesto Lixeira Resistente Gigante Litros + Alça Reforçada Preto",
-  "preco": 48.0,
-  "desconto": 30,
-  "nota": 4.6,
-  "vendas": 1281,
-  "link": "https://s.shopee.com.br/A00JRX5vPS",
-  "link_site": "https://s.shopee.com.br/A00JRX5vPS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mw1g02d6hyps81",
-  "destaque": true,
-  "criado": 1798052768
- },
- {
-  "id": "58211222281-1798054320",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Interruptor Inteligente 1/2 Botão Com Tomada WiFi Smart Automação APROX",
-  "preco": 75.99,
-  "desconto": 53,
-  "nota": 4.9,
-  "vendas": 385,
-  "link": "https://s.shopee.com.br/4fyn7VdP3W",
-  "link_site": "https://s.shopee.com.br/115Uklvgzl",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qz-mok0jjm8z11c0a",
-  "destaque": true,
-  "criado": 1798054321
- },
- {
   "id": "22297687819-1798054377",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-mwmzj58o9hch1d",
   "destaque": true,
   "criado": 1798288313
+ },
+ {
+  "id": "58202587844-1798290317",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Short Preto Lycra Ume Jeans Marmorizado Manchado Levanta Bumbum com Pinças Short Curto Cintura Alta",
+  "preco": 42.99,
+  "desconto": 46,
+  "nota": 4.9,
+  "vendas": 2506,
+  "link": "https://s.shopee.com.br/6VQVezXrwt",
+  "link_site": "https://s.shopee.com.br/6VQVezXrwt",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-miximmvgfrb6b6",
+  "destaque": true,
+  "criado": 1798290317
+ },
+ {
+  "id": "19098014933-1798290514",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Forma Trufa BWB 3 Partes com Silicone – Bombom Gourmet 20g 30g 45g 60g | Acabamento Profissional | Desmolde Fácil",
+  "preco": 23.85,
+  "desconto": 14,
+  "nota": 4.9,
+  "vendas": 505,
+  "link": "https://s.shopee.com.br/9V47EjHH1u",
+  "link_site": "https://s.shopee.com.br/9V47EjHH1u",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mozzmhf016o6af",
+  "destaque": true,
+  "criado": 1798290514
  }
 ]
