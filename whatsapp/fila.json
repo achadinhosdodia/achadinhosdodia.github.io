@@ -1,20 +1,5 @@
 [
  {
-  "id": "22297687819-1798054377",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Vonixx Tok Final Cera Líquida Carnaúba Proteção Automotiva 500ml",
-  "preco": 27.99,
-  "desconto": 28,
-  "nota": 4.9,
-  "vendas": 2410,
-  "link": "https://s.shopee.com.br/115Ukpu4q9",
-  "link_site": "https://s.shopee.com.br/W9E9uvdXU",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-muumvdb4qj9c55",
-  "destaque": true,
-  "criado": 1798054377
- },
- {
   "id": "58251720053-1798059834",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mozzmhf016o6af",
   "destaque": true,
   "criado": 1798290514
+ },
+ {
+  "id": "22394374274-1798291938",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "PNEU PRETINHO 5L VONIXX / VINTEX",
+  "preco": 54.42,
+  "desconto": 10,
+  "nota": 4.9,
+  "vendas": 573,
+  "link": "https://s.shopee.com.br/6q3M5SdM4w",
+  "link_site": "https://s.shopee.com.br/W9IXp5nQP",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j9-me4ngjfanrb51b",
+  "destaque": true,
+  "criado": 1798291939
  }
 ]
