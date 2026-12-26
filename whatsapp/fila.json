@@ -1,35 +1,5 @@
 [
  {
-  "id": "18411756357-1798068790",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Moletom Canguru Algodão Unissex Blusa de Frio Flanelado Masculina Feminina com Capuz Bolso Frontal",
-  "preco": 49.9,
-  "desconto": 17,
-  "nota": 4.8,
-  "vendas": 456,
-  "link": "https://s.shopee.com.br/115V1KhLor",
-  "link_site": "https://s.shopee.com.br/1LiLPwkTtF",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mrd7l776pczp24",
-  "destaque": true,
-  "criado": 1798068791
- },
- {
-  "id": "23694425028-1798115578",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Prateleira Sapateira 9 Andares De Metal E Plastico Organizador Multiuso Prata Para Sapatos Calçados a",
-  "preco": 39.99,
-  "desconto": 60,
-  "nota": 4.9,
-  "vendas": 8745,
-  "link": "https://s.shopee.com.br/gSfUGrkN3",
-  "link_site": "https://s.shopee.com.br/gSfUGrkN3",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvo-mcb1mf1khcohec",
-  "destaque": true,
-  "criado": 1798115578
- },
- {
   "id": "22894682170-1798115685",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lodl5scpzzjdf7",
   "destaque": true,
   "criado": 1798312052
+ },
+ {
+  "id": "22193252571-1798319228",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Adaptador Tomada 1 a 4un Universal Padrão Internacional e USB 150 Países Viagem Bivolt",
+  "preco": 15.99,
+  "desconto": 40,
+  "nota": 4.9,
+  "vendas": 2158,
+  "link": "https://s.shopee.com.br/1gLGRCSzy5",
+  "link_site": "https://s.shopee.com.br/1gLGRCSzy5",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mojrfye7oykm66",
+  "destaque": true,
+  "criado": 1798319228
+ },
+ {
+  "id": "58219031208-1798319298",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Biquíni Verão Feminino Com Aro Calcinha Cavada Conjunto Praia Piscina Marquinha",
+  "preco": 55.99,
+  "desconto": 63,
+  "nota": 4.7,
+  "vendas": 3324,
+  "link": "https://s.shopee.com.br/1D2SDbecs",
+  "link_site": "https://s.shopee.com.br/1D2SDbecs",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mtjzfxdy7pq92f",
+  "destaque": true,
+  "criado": 1798319298
  }
 ]
