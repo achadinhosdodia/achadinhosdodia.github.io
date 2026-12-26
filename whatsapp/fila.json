@@ -1,20 +1,5 @@
 [
  {
-  "id": "58265589910-1798117520",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Saia Feminino Curta Plissada Com Faixa na Lateral Suplex Moda Gringa Franzida Estilosa",
-  "preco": 27.9,
-  "desconto": 60,
-  "nota": 4.8,
-  "vendas": 3148,
-  "link": "https://s.shopee.com.br/4qIEU9QcMl",
-  "link_site": "https://s.shopee.com.br/4qIEU9QcMl",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mri34q710d8lb4",
-  "destaque": true,
-  "criado": 1798117520
- },
- {
   "id": "58212580189-1798119254",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mwlm75z3gc1vea",
   "destaque": true,
   "criado": 1798322825
+ },
+ {
+  "id": "43572936024-1798328078",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Ventilador de Teto Com Lâmpada LED Portátil Bivolt Silencioso 6 Hélices com Controle Remoto",
+  "preco": 47.97,
+  "desconto": 59,
+  "nota": 4.8,
+  "vendas": 642,
+  "link": "https://s.shopee.com.br/6AnfxbDN6S",
+  "link_site": "https://s.shopee.com.br/6AnfxbDN6S",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwb5ih1ps74175",
+  "destaque": true,
+  "criado": 1798328078
  }
 ]
