@@ -1,20 +1,5 @@
 [
  {
-  "id": "20999580796-1798061493",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
-  "preco": 39.88,
-  "desconto": 70,
-  "nota": 4.9,
-  "vendas": 3657,
-  "link": "https://s.shopee.com.br/80FFDqRxZY",
-  "link_site": "https://s.shopee.com.br/5Av3qdgfEb",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
-  "destaque": true,
-  "criado": 1798061494
- },
- {
   "id": "52852132925-1798061737",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-li3p8dqyzbzz7b",
   "destaque": true,
   "criado": 1798297494
+ },
+ {
+  "id": "58219554613-1798299215",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Ventosa de Silicone para Celular com Adesivo Dupla Face – Suporte para Vídeos e Espelhos – 1, 2, 4 ou 10 Peças",
+  "preco": 10.99,
+  "desconto": 63,
+  "nota": 4.9,
+  "vendas": 568,
+  "link": "https://s.shopee.com.br/4B2b2tGitR",
+  "link_site": "https://s.shopee.com.br/20y6SuOu33",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-mtt02n1gllhf97",
+  "destaque": true,
+  "criado": 1798299216
  }
 ]
