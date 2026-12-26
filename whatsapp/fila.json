@@ -1,20 +1,5 @@
 [
  {
-  "id": "47702868379-1798052520",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Mochila Feminina De Grande Capacidade À Prova D’água – Couro PU Minimalista Antifurto Para Viagem/Trabalho/Escola",
-  "preco": 50.99,
-  "desconto": 36,
-  "nota": 4.8,
-  "vendas": 1298,
-  "link": "https://s.shopee.com.br/9ARCRici7q",
-  "link_site": "https://s.shopee.com.br/8fUvqnj0u8",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpub0o7hiq19f",
-  "destaque": true,
-  "criado": 1798052521
- },
- {
   "id": "58265492143-1798052768",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134301-7ra3a-mbnjkf01ybmtcd",
   "destaque": true,
   "criado": 1798239964
+ },
+ {
+  "id": "58251133312-1798288312",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Porta Talheres Escorredor Organizador Aço Inox Vazado Pia Cozinha Portatil Suporte Talheres",
+  "preco": 20.99,
+  "desconto": 40,
+  "nota": 4.9,
+  "vendas": 2814,
+  "link": "https://s.shopee.com.br/2VuMrLaPAm",
+  "link_site": "https://s.shopee.com.br/9V47CD9kyU",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-mwmzj58o9hch1d",
+  "destaque": true,
+  "criado": 1798288313
  }
 ]
