@@ -1,35 +1,5 @@
 [
  {
-  "id": "21998511520-1798138930",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Moleton Ziper Estilosa Aberto Jaqueta Blusa De Frio Feminino Masculino Canguru Capuz Bolso Inverno",
-  "preco": 69.97,
-  "desconto": 41,
-  "nota": 4.9,
-  "vendas": 808,
-  "link": "https://s.shopee.com.br/3g6HUVtHiV",
-  "link_site": "https://s.shopee.com.br/30qahI0MKO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mo5lcldsdptu05",
-  "destaque": true,
-  "criado": 1798138931
- },
- {
-  "id": "16301375335-1798139148",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 4 Panos Mágico de Chão Grande Super Absorvente de Microfibra para Limpeza Geral 50x60cm",
-  "preco": 22.99,
-  "desconto": 38,
-  "nota": 4.7,
-  "vendas": 2914,
-  "link": "https://s.shopee.com.br/30qahXKDY5",
-  "link_site": "https://s.shopee.com.br/30qahXKDY5",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82606-ml18eaile8le9c",
-  "destaque": true,
-  "criado": 1798139148
- },
- {
   "id": "58219197388-1798140955",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mofij96a7toj94",
   "destaque": true,
   "criado": 1798390973
+ },
+ {
+  "id": "18099658757-1798392948",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King de 02 e 03 Pçs  Cores Promoção",
+  "preco": 32.89,
+  "desconto": 41,
+  "nota": 4.9,
+  "vendas": 5215,
+  "link": "https://s.shopee.com.br/8VBbw8RiV2",
+  "link_site": "https://s.shopee.com.br/8VBbw8RiV2",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfxujjur9nus5e",
+  "destaque": true,
+  "criado": 1798392948
+ },
+ {
+  "id": "41368657771-1798393060",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Astgn X Basike Caixa de Som Bluetooth Estéreo  80W Potente IPX6 TWS RGB",
+  "preco": 372.99,
+  "desconto": 63,
+  "nota": 4.9,
+  "vendas": 722,
+  "link": "https://s.shopee.com.br/6q3NxCUpVW",
+  "link_site": "https://s.shopee.com.br/6q3NxCUpVW",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejq3arh54ow9f",
+  "destaque": true,
+  "criado": 1798393060
  }
 ]
