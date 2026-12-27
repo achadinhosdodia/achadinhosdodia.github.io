@@ -1,35 +1,5 @@
 [
  {
-  "id": "58219197388-1798140955",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Cartão De Memória 128 Gb Para Câmeras Wi-fi Drones Micro Sd",
-  "preco": 26.99,
-  "desconto": 70,
-  "nota": 4.6,
-  "vendas": 6155,
-  "link": "https://s.shopee.com.br/1gLD99dvZB",
-  "link_site": "https://s.shopee.com.br/1gLD99dvZB",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mtogc68x5a80b2",
-  "destaque": true,
-  "criado": 1798140955
- },
- {
-  "id": "58252559566-1798148073",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit Pares Brinco Falso de Pressão Sem Furo Magnético Zircônia",
-  "preco": 10.69,
-  "desconto": 39,
-  "nota": 4.6,
-  "vendas": 1513,
-  "link": "https://s.shopee.com.br/3VmrSfeHKD",
-  "link_site": "https://s.shopee.com.br/3VmrSfeHKD",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zwt-miw56tr4w6bncb",
-  "destaque": true,
-  "criado": 1798148073
- },
- {
   "id": "18698095196-1798148243",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejq3arh54ow9f",
   "destaque": true,
   "criado": 1798393060
+ },
+ {
+  "id": "18799265098-1798398380",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 3/4/6 Luminárias Lâmpada Led Recarregável Sensor De Presença",
+  "preco": 38.88,
+  "desconto": 16,
+  "nota": 4.8,
+  "vendas": 1373,
+  "link": "https://s.shopee.com.br/LpuJLHcRD",
+  "link_site": "https://s.shopee.com.br/LpuJLHcRD",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvui4v4a1qbacc",
+  "destaque": true,
+  "criado": 1798398380
+ },
+ {
+  "id": "23899857960-1798398479",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Tomada Elétrica Inteligente Filtro de Linha Proteção ZOV 4 Tomada Tipo-J 3 USB Proteção contra Picos",
+  "preco": 29.88,
+  "desconto": 63,
+  "nota": 4.8,
+  "vendas": 344,
+  "link": "https://s.shopee.com.br/4B2csVDXDW",
+  "link_site": "https://s.shopee.com.br/4B2csVDXDW",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mv65ud6p5t6o67",
+  "destaque": true,
+  "criado": 1798398479
  }
 ]
