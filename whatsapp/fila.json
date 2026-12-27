@@ -1,20 +1,5 @@
 [
  {
-  "id": "18698095196-1798148243",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Caixa Organizadora para Roupas e Objetos Íntimos | Prática e Espaçosa | Organização de Calças e Acessórios",
-  "preco": 16.1,
-  "desconto": 54,
-  "nota": 4.9,
-  "vendas": 1189,
-  "link": "https://s.shopee.com.br/70MjdIUlk0",
-  "link_site": "https://s.shopee.com.br/70MjdIUlk0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msoekwmvr9ja64",
-  "destaque": true,
-  "criado": 1798148243
- },
- {
   "id": "22093433759-1798151744",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mv65ud6p5t6o67",
   "destaque": true,
   "criado": 1798398479
+ },
+ {
+  "id": "23898670446-1798399931",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "KIT 3 Blusas Feminina Manga Longa Cacharrel Confortável Básico Gola Alta",
+  "preco": 46.9,
+  "desconto": 69,
+  "nota": 4.7,
+  "vendas": 1439,
+  "link": "https://s.shopee.com.br/5qAqtEDyts",
+  "link_site": "https://s.shopee.com.br/6AnhHqH6wI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfes7idiiy9wa2",
+  "destaque": true,
+  "criado": 1798399932
  }
 ]
