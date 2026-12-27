@@ -1,20 +1,5 @@
 [
  {
-  "id": "22893747649-1798131864",
-  "nicho": "premium",
-  "titulo": "💎 Oferta Premium",
-  "nome": "Controle Sem Fio Microsoft Xbox Wireless Series X|s Cor Carbon Black Preto",
-  "preco": 409.9,
-  "desconto": 18,
-  "nota": 4.9,
-  "vendas": 359,
-  "link": "https://s.shopee.com.br/7Ag9WrK1Kq",
-  "link_site": "https://s.shopee.com.br/7VIzvTIowF",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6uhvgr4n4o72b",
-  "destaque": true,
-  "criado": 1798131865
- },
- {
   "id": "21998511520-1798138930",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mn4vphl3k6bk36",
   "destaque": true,
   "criado": 1798385503
+ },
+ {
+  "id": "23898833010-1798390972",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Vestido Feminino Muscle Tee plus size Elegante Casual  fenda lateral e Bolso",
+  "preco": 44.7,
+  "desconto": 50,
+  "nota": 4.7,
+  "vendas": 3558,
+  "link": "https://s.shopee.com.br/50bjjRW0hn",
+  "link_site": "https://s.shopee.com.br/gSkZTqUhR",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mofij96a7toj94",
+  "destaque": true,
+  "criado": 1798390973
  }
 ]
