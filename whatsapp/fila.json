@@ -1,20 +1,5 @@
 [
  {
-  "id": "22493271607-1798124530",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Campainha Residencial Sem Fio Longo Alcance 200m Prova Dágua 38 Toques",
-  "preco": 38.9,
-  "desconto": 44,
-  "nota": 4.7,
-  "vendas": 633,
-  "link": "https://s.shopee.com.br/9fNUN3j2Xq",
-  "link_site": "https://s.shopee.com.br/7Ag9OSsQ7G",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhmszy0uk1s6c4",
-  "destaque": true,
-  "criado": 1798124531
- },
- {
   "id": "50463342939-1798126394",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me6g3307hszm20",
   "destaque": true,
   "criado": 1798373077
+ },
+ {
+  "id": "22992916408-1798374902",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Lixeira Inox 5 Litros Cesto Com Pedal E Balde Removível",
+  "preco": 49.69,
+  "desconto": 30,
+  "nota": 4.8,
+  "vendas": 4421,
+  "link": "https://s.shopee.com.br/1gLHSvGtsO",
+  "link_site": "https://s.shopee.com.br/1gLHSvGtsO",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mo8d3xtxxj44bc",
+  "destaque": true,
+  "criado": 1798374902
  }
 ]
