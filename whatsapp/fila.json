@@ -1,20 +1,5 @@
 [
  {
-  "id": "58267812982-1798131768",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "CAPSTORE Boné Dadhat Ajustável Feminino Masculino Regulagem Frase Praia A Vida Presta Dia a Dia",
-  "preco": 34.9,
-  "desconto": 30,
-  "nota": 5.0,
-  "vendas": 1092,
-  "link": "https://s.shopee.com.br/3LTQxhkAm3",
-  "link_site": "https://s.shopee.com.br/1LiMa1rvNW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mswywlhnr5l2c8",
-  "destaque": true,
-  "criado": 1798131769
- },
- {
   "id": "22893747649-1798131864",
   "nicho": "premium",
   "titulo": "💎 Oferta Premium",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztz-mkkg5v5y1qtc26",
   "destaque": true,
   "criado": 1798378573
+ },
+ {
+  "id": "22493253887-1798385502",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Chinelo Slide Masculino Energy Miz Nuvem Antiderrapante Estiloso Leve Macio e Confortável",
+  "preco": 55.92,
+  "desconto": 20,
+  "nota": 4.8,
+  "vendas": 1720,
+  "link": "https://s.shopee.com.br/40jCRLPQfH",
+  "link_site": "https://s.shopee.com.br/4LM2pxSURN",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mn4vphl3k6bk36",
+  "destaque": true,
+  "criado": 1798385503
  }
 ]
