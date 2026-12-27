@@ -1,20 +1,5 @@
 [
  {
-  "id": "23394230207-1798200253",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Cadeado Premium Reforçado Stam Zamac Latonado 20mm a 50mm + 25mm Segredo Original",
-  "preco": 19.89,
-  "desconto": 60,
-  "nota": 4.9,
-  "vendas": 647,
-  "link": "https://s.shopee.com.br/907oyVEtEG",
-  "link_site": "https://s.shopee.com.br/4fypoXZmnX",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mso293v68but02",
-  "destaque": true,
-  "criado": 1798200254
- },
- {
   "id": "20196919245-1798202073",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mo2y0ex7gah042",
   "destaque": true,
   "criado": 1798409230
+ },
+ {
+  "id": "23494151973-1798410975",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Shampoo Automotivo Lava Auto Limpeza Pesada Detmol Sandet 5l",
+  "preco": 107.0,
+  "desconto": 18,
+  "nota": 4.9,
+  "vendas": 796,
+  "link": "https://s.shopee.com.br/9V49Sbdcv8",
+  "link_site": "https://s.shopee.com.br/9V49Sbdcv8",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-maydmrl8k5ix65",
+  "destaque": true,
+  "criado": 1798410975
  }
 ]
