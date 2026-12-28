@@ -1,20 +1,5 @@
 [
  {
-  "id": "23899538850-1798238240",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Suporte Celular Moto LM Race Aço Reforçado Fixação Retrovisor Universal Preto",
-  "preco": 19.77,
-  "desconto": 67,
-  "nota": 4.8,
-  "vendas": 492,
-  "link": "https://s.shopee.com.br/70MlIJ2amy",
-  "link_site": "https://s.shopee.com.br/60UE6T6T67",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j0-mptm6iej4utpcb",
-  "destaque": true,
-  "criado": 1798238241
- },
- {
   "id": "58267410450-1798239883",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824it-mpsh6c5dg0lre5",
   "destaque": true,
   "criado": 1798495696
+ },
+ {
+  "id": "8703880670-1798497293",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 10pçs Toalhas de Salão de Beleza 45x62cm 100%Algodão Coleção Trip Clean",
+  "preco": 55.25,
+  "desconto": 49,
+  "nota": 4.6,
+  "vendas": 962,
+  "link": "https://s.shopee.com.br/2gDquqXFGz",
+  "link_site": "https://s.shopee.com.br/2qXH79Wbx3",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf18tz3g28lh4b",
+  "destaque": true,
+  "criado": 1798497294
  }
 ]
