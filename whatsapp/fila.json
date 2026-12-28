@@ -1,35 +1,5 @@
 [
  {
-  "id": "58212200078-1798205664",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Carregador Pilha Recarregável AA AAA Bateria 9V Inova Auto Stop Bivolt Original Rapido",
-  "preco": 37.9,
-  "desconto": 17,
-  "nota": 4.9,
-  "vendas": 364,
-  "link": "https://s.shopee.com.br/50bgJLSzbD",
-  "link_site": "https://s.shopee.com.br/1D0M9qQTw",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mu3xil4dhibn09",
-  "destaque": true,
-  "criado": 1798205665
- },
- {
-  "id": "19104491895-1798210911",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Mantenha A Organização Dos Fios Do Seu Escritório Com O Organizador De Cabos",
-  "preco": 7.37,
-  "desconto": 10,
-  "nota": 4.9,
-  "vendas": 749,
-  "link": "https://s.shopee.com.br/6L73znnIAc",
-  "link_site": "https://s.shopee.com.br/50bgPLsqkG",
-  "imagem": "https://cf.shopee.com.br/file/f300381984af2b2e85b29d18998d5556",
-  "destaque": true,
-  "criado": 1798210912
- },
- {
   "id": "45556027179-1798210951",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f7ture5cdtfe",
   "destaque": true,
   "criado": 1798459391
+ },
+ {
+  "id": "23197664974-1798461325",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Aspirador de Pó Portátil Sem Fio USB 60W com 2 Bicos para Frestas Carro e Teclado",
+  "preco": 75.99,
+  "desconto": 30,
+  "nota": 4.8,
+  "vendas": 512,
+  "link": "https://s.shopee.com.br/2Lazr45C88",
+  "link_site": "https://s.shopee.com.br/2Lazr45C88",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mu9swi0t0w7654",
+  "destaque": true,
+  "criado": 1798461325
+ },
+ {
+  "id": "21299595782-1798461400",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Conjunto Blusa Regata e Short Saia com Cinto Plus Size Conjuntinho Feminino",
+  "preco": 58.9,
+  "desconto": 51,
+  "nota": 4.8,
+  "vendas": 4429,
+  "link": "https://s.shopee.com.br/5VY1cyD7LR",
+  "link_site": "https://s.shopee.com.br/5VY1cyD7LR",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m60j4ru5w9dx90",
+  "destaque": true,
+  "criado": 1798461400
  }
 ]
