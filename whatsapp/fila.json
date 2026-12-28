@@ -1,35 +1,5 @@
 [
  {
-  "id": "23797448272-1798220191",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 05 Espátulas Slim -  Bastão Mista Unha Inox ROSA Com Silicone Cutelaria Manicure",
-  "preco": 19.9,
-  "desconto": 17,
-  "nota": 4.9,
-  "vendas": 652,
-  "link": "https://s.shopee.com.br/9V45wF4Z4D",
-  "link_site": "https://s.shopee.com.br/4fyqBMRMeA",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zw2-miqt5xjqmqyq44",
-  "destaque": true,
-  "criado": 1798220192
- },
- {
-  "id": "58263246103-1798225326",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 5/10 Calcinhas Femininas de Algodão – Modelagem Biquíni, Suave e Confortável",
-  "preco": 26.9,
-  "desconto": 46,
-  "nota": 4.8,
-  "vendas": 2846,
-  "link": "https://s.shopee.com.br/9ARFdVUSDZ",
-  "link_site": "https://s.shopee.com.br/9KkfpoTotb",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gt-mpx1rnpyhhc2a4",
-  "destaque": true,
-  "criado": 1798225327
- },
- {
   "id": "27195502837-1798227127",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-merdxnyjao7650",
   "destaque": true,
   "criado": 1798479187
+ },
+ {
+  "id": "23094518938-1798486328",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Porta Retrato Vertical & Horizontal - FORMANDOS escolar  - 2026 MDF Kit lembranças decorativa - Decoração / Sala Escolar",
+  "preco": 36.47,
+  "desconto": 24,
+  "nota": 4.9,
+  "vendas": 586,
+  "link": "https://s.shopee.com.br/40jEIkLGGu",
+  "link_site": "https://s.shopee.com.br/60UIgQIBWa",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrj2b6wlwkcn8f",
+  "destaque": true,
+  "criado": 1798486329
+ },
+ {
+  "id": "47466034352-1798486532",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Camiseta Boxy Oversized Masculina heavyweight Malhão Suedine Malhão Prime 240 de gramatura",
+  "preco": 41.93,
+  "desconto": 30,
+  "nota": 4.9,
+  "vendas": 885,
+  "link": "https://s.shopee.com.br/8VBdfFXoJ7",
+  "link_site": "https://s.shopee.com.br/3LTXVkvoIw",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mrvpyi7r8bnof7",
+  "destaque": true,
+  "criado": 1798486533
  }
 ]
