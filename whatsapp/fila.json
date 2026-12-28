@@ -1,35 +1,5 @@
 [
  {
-  "id": "23197553887-1798237916",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 1/2/4/6 pares de meias/meias soquete térmica grossa flanelada fleece inverno frio intenso",
-  "preco": 11.99,
-  "desconto": 61,
-  "nota": 4.8,
-  "vendas": 931,
-  "link": "https://s.shopee.com.br/4fyqVeG1SP",
-  "link_site": "https://s.shopee.com.br/3BA2itMDMl",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5x-lwnodzr741gm82",
-  "destaque": true,
-  "criado": 1798237917
- },
- {
-  "id": "23397894904-1798238115",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit 4 Capas de Almofada Natalinas 43x43 Estampadas Xadrez – Decoração de Natal",
-  "preco": 38.9,
-  "desconto": 35,
-  "nota": 4.6,
-  "vendas": 2212,
-  "link": "https://s.shopee.com.br/60UE6KEVJZ",
-  "link_site": "https://s.shopee.com.br/AAJn3z36r5",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mtfc0w6ol6gwd8",
-  "destaque": true,
-  "criado": 1798238116
- },
- {
   "id": "23899538850-1798238240",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mduk7nd2y1vk02",
   "destaque": true,
   "criado": 1798493630
+ },
+ {
+  "id": "58263067526-1798495636",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Kit Reparo de Pneus Sem Câmara Conserto 11 Peças com Brocas Aplicadores e Filetes de Borracha",
+  "preco": 30.88,
+  "desconto": 67,
+  "nota": 5.0,
+  "vendas": 1646,
+  "link": "https://s.shopee.com.br/4fyvGckYUz",
+  "link_site": "https://s.shopee.com.br/4fyvGckYUz",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mptqcdmztmv59d",
+  "destaque": true,
+  "criado": 1798495636
+ },
+ {
+  "id": "58212993425-1798495696",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit 3 pares Brinco Trio Argola BANHADA PRATA OURO 18K com Zircônia PRA feminina Cravejada/Modelo aleatório",
+  "preco": 13.99,
+  "desconto": 53,
+  "nota": 4.9,
+  "vendas": 1232,
+  "link": "https://s.shopee.com.br/3VmxsY4you",
+  "link_site": "https://s.shopee.com.br/3VmxsY4you",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824it-mpsh6c5dg0lre5",
+  "destaque": true,
+  "criado": 1798495696
  }
 ]
