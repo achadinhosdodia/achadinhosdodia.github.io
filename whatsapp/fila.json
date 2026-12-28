@@ -1,35 +1,5 @@
 [
  {
-  "id": "49065036904-1798211241",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Pastilhas de Cânfora Bendita Cânfora Pote 30 Unidades Elimina Odores Armários Sapateiras Gavetas",
-  "preco": 28.89,
-  "desconto": 42,
-  "nota": 4.9,
-  "vendas": 1199,
-  "link": "https://s.shopee.com.br/8VBYa9wdHg",
-  "link_site": "https://s.shopee.com.br/8VBYa9wdHg",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mr7mhe84wnph4f",
-  "destaque": true,
-  "criado": 1798211241
- },
- {
-  "id": "22993817264-1798218179",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Bolsa Feminina Baú Transversal Média com Lenço Alça Tiracolo Estruturada e Espaçosa",
-  "preco": 55.99,
-  "desconto": 53,
-  "nota": 4.9,
-  "vendas": 1999,
-  "link": "https://s.shopee.com.br/7KzbJxV7MC",
-  "link_site": "https://s.shopee.com.br/1W1oNEqqL8",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825av-mrgkchcezqpu43",
-  "destaque": true,
-  "criado": 1798218180
- },
- {
   "id": "22198789326-1798219978",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcbj0hdid3ajec",
   "destaque": true,
   "criado": 1798472035
+ },
+ {
+  "id": "23993832715-1798477546",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Bacia Retrátil e Tábua de Corte Muito Útil Fácil de Guardar",
+  "preco": 19.98,
+  "desconto": 68,
+  "nota": 4.8,
+  "vendas": 482,
+  "link": "https://s.shopee.com.br/4LM4XJ7o2i",
+  "link_site": "https://s.shopee.com.br/5LEbj97uxe",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6b-m7jpeck8jl3qac",
+  "destaque": true,
+  "criado": 1798477547
+ },
+ {
+  "id": "46667420780-1798477721",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Powerbank Novo 12000mAh ou 26000mAh Grande Capacidade com Visor LED, 4 Cabos Integrados e Corpo Brilhante Portátil",
+  "preco": 65.99,
+  "desconto": 34,
+  "nota": 4.9,
+  "vendas": 2871,
+  "link": "https://s.shopee.com.br/5AvBX2Q7F9",
+  "link_site": "https://s.shopee.com.br/5AvBX2Q7F9",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-msqe41x5yo78d8",
+  "destaque": true,
+  "criado": 1798477721
  }
 ]
