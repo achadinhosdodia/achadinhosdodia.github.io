@@ -1,20 +1,5 @@
 [
  {
-  "id": "58205483450-1798211008",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Camisa Vesco Linho Solta Feminina  LISA Oversized Moda Inverno Viscolinho Manga Comprida Blogueirinha Look Trab",
-  "preco": 53.94,
-  "desconto": 40,
-  "nota": 4.8,
-  "vendas": 2436,
-  "link": "https://s.shopee.com.br/7VJ1O3by1A",
-  "link_site": "https://s.shopee.com.br/3qPj1JpaDS",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262z-mkwym3xmek8w8a",
-  "destaque": true,
-  "criado": 1798211009
- },
- {
   "id": "49065036904-1798211241",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4v-m7abqt56avkoa2",
   "destaque": true,
   "criado": 1798470124
+ },
+ {
+  "id": "22299321807-1798472035",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit com 24 Meias Vários Modelos Econômico Algodão",
+  "preco": 39.62,
+  "desconto": 23,
+  "nota": 4.8,
+  "vendas": 4283,
+  "link": "https://s.shopee.com.br/70MpbtoGrX",
+  "link_site": "https://s.shopee.com.br/70MpbtoGrX",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcbj0hdid3ajec",
+  "destaque": true,
+  "criado": 1798472035
  }
 ]
