@@ -1,20 +1,5 @@
 [
  {
-  "id": "45556027179-1798210951",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kit com Estilete De Precisão Bisturi Para Corte 5 Laminas + 6 Pinças Artesanato Arte Profissional",
-  "preco": 11.9,
-  "desconto": 48,
-  "nota": 4.9,
-  "vendas": 770,
-  "link": "https://s.shopee.com.br/2LavEUoafe",
-  "link_site": "https://s.shopee.com.br/1LiO2erus3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mki7qax03v28a0",
-  "destaque": true,
-  "criado": 1798210951
- },
- {
   "id": "58205483450-1798211008",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m60j4ru5w9dx90",
   "destaque": true,
   "criado": 1798461400
+ },
+ {
+  "id": "25892795589-1798470123",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Portátil Mini Luzes Da Noite USB Plug Lâmpada De Carregamento Energia Móvel LED Livro Luz Redonda Leitura Lâmpadas Prote",
+  "preco": 12.69,
+  "desconto": 70,
+  "nota": 4.8,
+  "vendas": 1239,
+  "link": "https://s.shopee.com.br/AUwhk938pV",
+  "link_site": "https://s.shopee.com.br/60UINsKgYl",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4v-m7abqt56avkoa2",
+  "destaque": true,
+  "criado": 1798470124
  }
 ]
