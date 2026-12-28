@@ -1,20 +1,5 @@
 [
  {
-  "id": "22695038756-1798204134",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "LD 473ML Copo Térmico Inox Com Tampa Abridor E Caixa De Som Com Bluetooth Led",
-  "preco": 38.99,
-  "desconto": 51,
-  "nota": 4.8,
-  "vendas": 549,
-  "link": "https://s.shopee.com.br/8Ks8FicKjU",
-  "link_site": "https://s.shopee.com.br/8Ks8FicKjU",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mq99oegsmuj16c",
-  "destaque": true,
-  "criado": 1798204134
- },
- {
   "id": "58212200078-1798205664",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg3ofhyber5x92",
   "destaque": true,
   "criado": 1798412742
+ },
+ {
+  "id": "22898395702-1798459391",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Luminaria Meia Lua Estetica Mesa 3 Tons Ajustavel Salao Beleza Limpeza De Pele",
+  "preco": 287.99,
+  "desconto": 57,
+  "nota": 4.9,
+  "vendas": 809,
+  "link": "https://s.shopee.com.br/1qejDvs2hv",
+  "link_site": "https://s.shopee.com.br/1qejDvs2hv",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f7ture5cdtfe",
+  "destaque": true,
+  "criado": 1798459391
  }
 ]
