@@ -1,35 +1,5 @@
 [
  {
-  "id": "22193252571-1798319228",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Adaptador Tomada 1 a 4un Universal Padrão Internacional e USB 150 Países Viagem Bivolt",
-  "preco": 15.99,
-  "desconto": 40,
-  "nota": 4.9,
-  "vendas": 2158,
-  "link": "https://s.shopee.com.br/1gLGRCSzy5",
-  "link_site": "https://s.shopee.com.br/1gLGRCSzy5",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mojrfye7oykm66",
-  "destaque": true,
-  "criado": 1798319228
- },
- {
-  "id": "58219031208-1798319298",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Biquíni Verão Feminino Com Aro Calcinha Cavada Conjunto Praia Piscina Marquinha",
-  "preco": 55.99,
-  "desconto": 63,
-  "nota": 4.7,
-  "vendas": 3324,
-  "link": "https://s.shopee.com.br/1D2SDbecs",
-  "link_site": "https://s.shopee.com.br/1D2SDbecs",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mtjzfxdy7pq92f",
-  "destaque": true,
-  "criado": 1798319298
- },
- {
   "id": "22099219425-1798322613",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82596-muhotptymsjn5a",
   "destaque": true,
   "criado": 1798581792
+ },
+ {
+  "id": "25696602958-1798583504",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Blusa Ombro a Ombro Luiza Feminina Suplex Romantique Forro Duplo Ciganinha Justa Básica Manga Curta",
+  "preco": 38.9,
+  "desconto": 35,
+  "nota": 4.6,
+  "vendas": 448,
+  "link": "https://s.shopee.com.br/2VuSJDM6rJ",
+  "link_site": "https://s.shopee.com.br/1BP4ilVW2M",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lp-mxaeqo12ct1c7b",
+  "destaque": true,
+  "criado": 1798583505
+ },
+ {
+  "id": "23294250520-1798583797",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Conjunto Capa Chuva Moto Emborrachada Impermeável Com Gola Flex Motoboy Entregador Motoqueiro",
+  "preco": 94.5,
+  "desconto": 15,
+  "nota": 4.9,
+  "vendas": 437,
+  "link": "https://s.shopee.com.br/8poVrBkyiT",
+  "link_site": "https://s.shopee.com.br/4qIN5q4GIf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-ms5wre9qbmdj79",
+  "destaque": true,
+  "criado": 1798583798
  }
 ]
