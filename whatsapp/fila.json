@@ -1,35 +1,5 @@
 [
  {
-  "id": "58202587844-1798290317",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Short Preto Lycra Ume Jeans Marmorizado Manchado Levanta Bumbum com Pinças Short Curto Cintura Alta",
-  "preco": 42.99,
-  "desconto": 46,
-  "nota": 4.9,
-  "vendas": 2506,
-  "link": "https://s.shopee.com.br/6VQVezXrwt",
-  "link_site": "https://s.shopee.com.br/6VQVezXrwt",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-miximmvgfrb6b6",
-  "destaque": true,
-  "criado": 1798290317
- },
- {
-  "id": "19098014933-1798290514",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Forma Trufa BWB 3 Partes com Silicone – Bombom Gourmet 20g 30g 45g 60g | Acabamento Profissional | Desmolde Fácil",
-  "preco": 23.85,
-  "desconto": 14,
-  "nota": 4.9,
-  "vendas": 505,
-  "link": "https://s.shopee.com.br/9V47EjHH1u",
-  "link_site": "https://s.shopee.com.br/9V47EjHH1u",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mozzmhf016o6af",
-  "destaque": true,
-  "criado": 1798290514
- },
- {
   "id": "22394374274-1798291938",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mt987mq4hv5v4a",
   "destaque": true,
   "criado": 1798545784
+ },
+ {
+  "id": "50411737898-1798547636",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Carregador 120w Turbo Xiaomi Redmi Android Original Fonte Rápida Com Cabo Tipo C Para Lightning",
+  "preco": 32.1,
+  "desconto": 36,
+  "nota": 4.6,
+  "vendas": 4017,
+  "link": "https://s.shopee.com.br/60UJoapYrb",
+  "link_site": "https://s.shopee.com.br/qmDf6DhLc",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qj-mp47vy6kf18h33",
+  "destaque": true,
+  "criado": 1798547637
+ },
+ {
+  "id": "23992783058-1798547785",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit 2 camisa polo masculina camiseta premium piquet poliester",
+  "preco": 54.49,
+  "desconto": 39,
+  "nota": 4.7,
+  "vendas": 3974,
+  "link": "https://s.shopee.com.br/6VQaPgIsu0",
+  "link_site": "https://s.shopee.com.br/6VQaPgIsu0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lq5op3mkxlb334",
+  "destaque": true,
+  "criado": 1798547785
  }
 ]
