@@ -1,20 +1,5 @@
 [
  {
-  "id": "58219554613-1798299215",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Ventosa de Silicone para Celular com Adesivo Dupla Face – Suporte para Vídeos e Espelhos – 1, 2, 4 ou 10 Peças",
-  "preco": 10.99,
-  "desconto": 63,
-  "nota": 4.9,
-  "vendas": 568,
-  "link": "https://s.shopee.com.br/4B2b2tGitR",
-  "link_site": "https://s.shopee.com.br/20y6SuOu33",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-mtt02n1gllhf97",
-  "destaque": true,
-  "criado": 1798299216
- },
- {
   "id": "22495005405-1798304529",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825av-msvri1mxrk7b59",
   "destaque": true,
   "criado": 1798558488
+ },
+ {
+  "id": "19799550776-1798563770",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Saida de Praia Com Babado Moda Praia Verão Promoção Saida de Praia Pareo",
+  "preco": 14.99,
+  "desconto": 25,
+  "nota": 4.7,
+  "vendas": 373,
+  "link": "https://s.shopee.com.br/3qPpX4szxX",
+  "link_site": "https://s.shopee.com.br/5AvD7WsJz4",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ren7-m21mc33bs2npa7",
+  "destaque": true,
+  "criado": 1798563771
  }
 ]
