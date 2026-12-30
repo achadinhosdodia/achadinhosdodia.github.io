@@ -1,35 +1,5 @@
 [
  {
-  "id": "22992916408-1798374902",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Lixeira Inox 5 Litros Cesto Com Pedal E Balde Removível",
-  "preco": 49.69,
-  "desconto": 30,
-  "nota": 4.8,
-  "vendas": 4421,
-  "link": "https://s.shopee.com.br/1gLHSvGtsO",
-  "link_site": "https://s.shopee.com.br/1gLHSvGtsO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mo8d3xtxxj44bc",
-  "destaque": true,
-  "criado": 1798374902
- },
- {
-  "id": "51859852823-1798378313",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Adaptador Articulado Benjamin Pino Tomada 180° USB Tipo C Bivolt Dobrável",
-  "preco": 17.57,
-  "desconto": 40,
-  "nota": 4.9,
-  "vendas": 1033,
-  "link": "https://s.shopee.com.br/8KsBT53HEr",
-  "link_site": "https://s.shopee.com.br/1W1rKWTI6x",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mnrchfj6p4aq83",
-  "destaque": true,
-  "criado": 1798378314
- },
- {
   "id": "23794265213-1798378413",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823rp-mozvf3kbmzgubf",
   "destaque": true,
   "criado": 1798632092
+ },
+ {
+  "id": "17663898950-1798633981",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Câmera de segurança Wi-fi Smart Inteligente 360 lampada Yoosee Icsee 8177 - Bivolt",
+  "preco": 59.99,
+  "desconto": 39,
+  "nota": 4.8,
+  "vendas": 332,
+  "link": "https://s.shopee.com.br/4LM7QMFhIo",
+  "link_site": "https://s.shopee.com.br/BWYShZTgI",
+  "imagem": "https://cf.shopee.com.br/file/7a4c6b1ccf5b3d0906eb78d808a88efc",
+  "destaque": true,
+  "criado": 1798633982
+ },
+ {
+  "id": "22498849804-1798634092",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Kit 10- 30 Protetor Cantoneira Quina Móveis  - L/T/Bola - PVC Semi-Transparente Alto",
+  "preco": 14.16,
+  "desconto": 30,
+  "nota": 4.9,
+  "vendas": 321,
+  "link": "https://s.shopee.com.br/9ARNBMXzwT",
+  "link_site": "https://s.shopee.com.br/9ARNBMXzwT",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mwtf726jmyo1b2",
+  "destaque": true,
+  "criado": 1798634092
  }
 ]
