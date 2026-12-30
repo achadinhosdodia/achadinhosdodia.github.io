@@ -1,20 +1,5 @@
 [
  {
-  "id": "22698868214-1798373077",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Mouse Sem Fio Gamer Portátil 2.4G 1600 DPI Wiresless Alta Precisão Ergonômico Escritório Notebook PC",
-  "preco": 29.99,
-  "desconto": 40,
-  "nota": 4.8,
-  "vendas": 369,
-  "link": "https://s.shopee.com.br/gSkEzp5HW",
-  "link_site": "https://s.shopee.com.br/gSkEzp5HW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me6g3307hszm20",
-  "destaque": true,
-  "criado": 1798373077
- },
- {
   "id": "22992916408-1798374902",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mslrcnewye4kcc",
   "destaque": true,
   "criado": 1798585615
+ },
+ {
+  "id": "58261845586-1798632091",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit Refil Mop Spray Universal Pano Microfibra Lavável Esfregão Rodo Compatível Flash Limp",
+  "preco": 12.9,
+  "desconto": 57,
+  "nota": 4.9,
+  "vendas": 674,
+  "link": "https://s.shopee.com.br/1qemPbM4u5",
+  "link_site": "https://s.shopee.com.br/3qPqnHEObU",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823rp-mozvf3kbmzgubf",
+  "destaque": true,
+  "criado": 1798632092
  }
 ]
