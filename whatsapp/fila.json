@@ -1,35 +1,5 @@
 [
  {
-  "id": "23794265213-1798378413",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Kit 2 Colar feminino elegante de dupla camada com pingente de letra A-Z e corrente de osso de cobra",
-  "preco": 14.99,
-  "desconto": 75,
-  "nota": 4.8,
-  "vendas": 871,
-  "link": "https://s.shopee.com.br/5frQIIJOtH",
-  "link_site": "https://s.shopee.com.br/1W1rKdZbfx",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxa-mcs9uvcuz6t8c2",
-  "destaque": true,
-  "criado": 1798378414
- },
- {
-  "id": "58255026298-1798378572",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "4 pçs Kit Prato com Talher Silicone Introdução Alimentar Bebê",
-  "preco": 29.49,
-  "desconto": 57,
-  "nota": 5.0,
-  "vendas": 765,
-  "link": "https://s.shopee.com.br/5Av9hYcrKu",
-  "link_site": "https://s.shopee.com.br/3qPm76iPti",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztz-mkkg5v5y1qtc26",
-  "destaque": true,
-  "criado": 1798378573
- },
- {
   "id": "22493253887-1798385502",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mwtf726jmyo1b2",
   "destaque": true,
   "criado": 1798634092
+ },
+ {
+  "id": "23399193375-1798637512",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
+  "preco": 39.8,
+  "desconto": 73,
+  "nota": 4.7,
+  "vendas": 2614,
+  "link": "https://s.shopee.com.br/2BHcuQ1kVl",
+  "link_site": "https://s.shopee.com.br/40jH5mulnQ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397",
+  "destaque": true,
+  "criado": 1798637513
+ },
+ {
+  "id": "58211536223-1798637836",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Watersy Garrafa Térmica 17oz/510ml a Vácuo Inox 18/8 Antivazamento Portátil para Café Chá Água",
+  "preco": 22.99,
+  "desconto": 74,
+  "nota": 4.9,
+  "vendas": 2074,
+  "link": "https://s.shopee.com.br/115fWdwlLb",
+  "link_site": "https://s.shopee.com.br/115fWdwlLb",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvfqhm987uv480",
+  "destaque": true,
+  "criado": 1798637836
  }
 ]
