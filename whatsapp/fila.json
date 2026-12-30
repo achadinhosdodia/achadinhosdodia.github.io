@@ -1,35 +1,5 @@
 [
  {
-  "id": "22099485684-1798409229",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Saia Midi Feminino Evase Gode Couro Fake Moda Evangelica Cintura Alta Moderno",
-  "preco": 40.0,
-  "desconto": 60,
-  "nota": 4.9,
-  "vendas": 4552,
-  "link": "https://s.shopee.com.br/2gDpI3IX41",
-  "link_site": "https://s.shopee.com.br/A00Q1WqcBl",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mo2y0ex7gah042",
-  "destaque": true,
-  "criado": 1798409230
- },
- {
-  "id": "23494151973-1798410975",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Shampoo Automotivo Lava Auto Limpeza Pesada Detmol Sandet 5l",
-  "preco": 107.0,
-  "desconto": 18,
-  "nota": 4.9,
-  "vendas": 796,
-  "link": "https://s.shopee.com.br/9V49Sbdcv8",
-  "link_site": "https://s.shopee.com.br/9V49Sbdcv8",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-maydmrl8k5ix65",
-  "destaque": true,
-  "criado": 1798410975
- },
- {
   "id": "23394192585-1798412561",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-moqybfj4ym0zb3",
   "destaque": true,
   "criado": 1798666579
+ },
+ {
+  "id": "27975990756-1798668401",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Kit 2 Balanças Digital Cozinha e Bioimpedância Para Dieta e Nutrição Fitness",
+  "preco": 42.9,
+  "desconto": 46,
+  "nota": 4.9,
+  "vendas": 1558,
+  "link": "https://s.shopee.com.br/qmFtJwurE",
+  "link_site": "https://s.shopee.com.br/qmFtJwurE",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-822xv-mi3eod0m641vb1",
+  "destaque": true,
+  "criado": 1798668401
+ },
+ {
+  "id": "58262746825-1798668480",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Guarda-Chuva Automático Anti-Vento com Lanterna Proteção UV Blackout Compacto para Bolsa e Mochila",
+  "preco": 32.0,
+  "desconto": 63,
+  "nota": 4.9,
+  "vendas": 488,
+  "link": "https://s.shopee.com.br/6L7CRWDYW7",
+  "link_site": "https://s.shopee.com.br/6L7CRWDYW7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mqo88pve6q6bd7",
+  "destaque": true,
+  "criado": 1798668480
  }
 ]
