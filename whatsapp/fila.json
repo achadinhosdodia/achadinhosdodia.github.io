@@ -1,35 +1,5 @@
 [
  {
-  "id": "23999661569-1798409016",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Kit Dosador Creatina 3g 4g 5g 6g Com Nivelador Colher Medidora Precisão Scoop Suplemento Fitness",
-  "preco": 12.37,
-  "desconto": 75,
-  "nota": 4.9,
-  "vendas": 321,
-  "link": "https://s.shopee.com.br/60UHFvumgY",
-  "link_site": "https://s.shopee.com.br/50bk45yWS9",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mt1906u3x24k1c",
-  "destaque": true,
-  "criado": 1798409017
- },
- {
-  "id": "18697093674-1798409125",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Relógio Digital Estilo Vintage Eletrônico Luminoso Simples Unissex borracha",
-  "preco": 14.99,
-  "desconto": 50,
-  "nota": 4.7,
-  "vendas": 2717,
-  "link": "https://s.shopee.com.br/2VuP5crbpN",
-  "link_site": "https://s.shopee.com.br/50bk4DmYmD",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvft-liamzojik1kace",
-  "destaque": true,
-  "criado": 1798409126
- },
- {
   "id": "22099485684-1798409229",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mnowkr27c54w02",
   "destaque": true,
   "criado": 1798659278
+ },
+ {
+  "id": "23194291017-1798666399",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Vestido Canelado Midi com Fenda Lateral Algodão e Elastano Casual e Estiloso para o Verão Moda Feminina",
+  "preco": 54.94,
+  "desconto": 45,
+  "nota": 4.8,
+  "vendas": 2007,
+  "link": "https://s.shopee.com.br/5AvF0zgVzy",
+  "link_site": "https://s.shopee.com.br/50boogh9Mz",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mq2a2dr4mbk0d5",
+  "destaque": true,
+  "criado": 1798666400
+ },
+ {
+  "id": "58260972270-1798666579",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit Pano De Prato Atoalhado 100% Algodão Copa/Prato Cozinha",
+  "preco": 39.9,
+  "desconto": 50,
+  "nota": 4.8,
+  "vendas": 1380,
+  "link": "https://s.shopee.com.br/1gLMqlfihO",
+  "link_site": "https://s.shopee.com.br/8AYqaiGyWo",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-moqybfj4ym0zb3",
+  "destaque": true,
+  "criado": 1798666579
  }
 ]
