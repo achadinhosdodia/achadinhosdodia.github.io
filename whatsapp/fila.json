@@ -1,20 +1,5 @@
 [
  {
-  "id": "23899857960-1798398479",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Tomada Elétrica Inteligente Filtro de Linha Proteção ZOV 4 Tomada Tipo-J 3 USB Proteção contra Picos",
-  "preco": 29.88,
-  "desconto": 63,
-  "nota": 4.8,
-  "vendas": 344,
-  "link": "https://s.shopee.com.br/4B2csVDXDW",
-  "link_site": "https://s.shopee.com.br/4B2csVDXDW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mv65ud6p5t6o67",
-  "destaque": true,
-  "criado": 1798398479
- },
- {
   "id": "23898670446-1798399931",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw0-m1clvkpoqjo881",
   "destaque": true,
   "criado": 1798651963
+ },
+ {
+  "id": "4272152411-1798657569",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Colmeia Organizadora de gavetas kit 2/3/4/6/ ou 10 unidades Premium Tamanhos P,M,G,GG - Organizalux",
+  "preco": 6.59,
+  "desconto": 78,
+  "nota": 4.9,
+  "vendas": 400,
+  "link": "https://s.shopee.com.br/30qkGu8vFZ",
+  "link_site": "https://s.shopee.com.br/30qkGu8vFZ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-msiol9coafbae0",
+  "destaque": true,
+  "criado": 1798657569
  }
 ]
