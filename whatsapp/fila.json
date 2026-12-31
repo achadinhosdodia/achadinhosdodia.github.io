@@ -1,20 +1,5 @@
 [
  {
-  "id": "23094518938-1798486328",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Porta Retrato Vertical & Horizontal - FORMANDOS escolar  - 2026 MDF Kit lembranças decorativa - Decoração / Sala Escolar",
-  "preco": 36.47,
-  "desconto": 24,
-  "nota": 4.9,
-  "vendas": 586,
-  "link": "https://s.shopee.com.br/40jEIkLGGu",
-  "link_site": "https://s.shopee.com.br/60UIgQIBWa",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrj2b6wlwkcn8f",
-  "destaque": true,
-  "criado": 1798486329
- },
- {
   "id": "47466034352-1798486532",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mlurvjb0uy2s16",
   "destaque": true,
   "criado": 1798724011
+ },
+ {
+  "id": "58251902957-1798731176",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Chinelo Slide Mzn Enersy Unissex Conforto Premium | Estilo Leveza e Maciez no Dia a Dia",
+  "preco": 52.95,
+  "desconto": 47,
+  "nota": 4.8,
+  "vendas": 2557,
+  "link": "https://s.shopee.com.br/4B2j1ISWhb",
+  "link_site": "https://s.shopee.com.br/4B2j1ISWhb",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mp3nwwewcj5yd8",
+  "destaque": true,
+  "criado": 1798731176
  }
 ]
