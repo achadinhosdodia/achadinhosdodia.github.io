@@ -1,20 +1,5 @@
 [
  {
-  "id": "23994933674-1798492101",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Canivete dobrável de aço inoxidável para chaveiro Caça Pesca  promoção Resiste",
-  "preco": 13.9,
-  "desconto": 54,
-  "nota": 4.9,
-  "vendas": 2459,
-  "link": "https://s.shopee.com.br/qmCdX8cvA",
-  "link_site": "https://s.shopee.com.br/qmCdX8cvA",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-mtxv7ho7670m45",
-  "destaque": true,
-  "criado": 1798492101
- },
- {
   "id": "23998674205-1798493629",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-muiybrrxx0xz60",
   "destaque": true,
   "criado": 1798738488
+ },
+ {
+  "id": "49614859003-1798743730",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Regata Feminina Blusinha Decote Suplex Básica Lisa Verão Blogueira Tendência Dia a Dia Casual",
+  "preco": 27.45,
+  "desconto": 45,
+  "nota": 4.9,
+  "vendas": 1776,
+  "link": "https://s.shopee.com.br/4LM9RySkfy",
+  "link_site": "https://s.shopee.com.br/W9Qsvgrdx",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mr3aivjeyk1x36",
+  "destaque": true,
+  "criado": 1798743731
  }
 ]
