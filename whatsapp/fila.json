@@ -1,35 +1,5 @@
 [
  {
-  "id": "47466034352-1798486532",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Camiseta Boxy Oversized Masculina heavyweight Malhão Suedine Malhão Prime 240 de gramatura",
-  "preco": 41.93,
-  "desconto": 30,
-  "nota": 4.9,
-  "vendas": 885,
-  "link": "https://s.shopee.com.br/8VBdfFXoJ7",
-  "link_site": "https://s.shopee.com.br/3LTXVkvoIw",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mrvpyi7r8bnof7",
-  "destaque": true,
-  "criado": 1798486533
- },
- {
-  "id": "58252060868-1798491939",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Escorredor De Louça Duplo Para Cozinha Organizador De Pia Plástico Resistente Prático Porta Talheres",
-  "preco": 27.9,
-  "desconto": 20,
-  "nota": 4.8,
-  "vendas": 2183,
-  "link": "https://s.shopee.com.br/AUwi976zSf",
-  "link_site": "https://s.shopee.com.br/AUwi976zSf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mpcdwai2yk1yf7",
-  "destaque": true,
-  "criado": 1798491939
- },
- {
   "id": "23994933674-1798492101",
   "nicho": "ferramentas",
   "titulo": "🔧 Achado Ferramentas & Carro",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mp3nwwewcj5yd8",
   "destaque": true,
   "criado": 1798731176
+ },
+ {
+  "id": "19597106871-1798738374",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Kit 6 Cesto Em Silicone Antiaderente Air Fryer Reutilizável Protetor Microondas Panela Forno Cesta",
+  "preco": 14.48,
+  "desconto": 27,
+  "nota": 4.6,
+  "vendas": 900,
+  "link": "https://s.shopee.com.br/Lq0aUYcbT",
+  "link_site": "https://s.shopee.com.br/907yuQ5cBt",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwy-mdlax9ql7hvu3d",
+  "destaque": true,
+  "criado": 1798738375
+ },
+ {
+  "id": "55269533719-1798738487",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Cartão de memória Mini SD 8/16/32/64/128/256/512/1TB",
+  "preco": 16.88,
+  "desconto": 50,
+  "nota": 4.6,
+  "vendas": 1077,
+  "link": "https://s.shopee.com.br/2BHelzSjzc",
+  "link_site": "https://s.shopee.com.br/8fV8Vw8Sqn",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-muiybrrxx0xz60",
+  "destaque": true,
+  "criado": 1798738488
  }
 ]
