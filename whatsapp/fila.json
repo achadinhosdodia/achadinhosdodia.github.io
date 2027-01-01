@@ -1,20 +1,5 @@
 [
  {
-  "id": "23194688362-1798585454",
-  "nicho": "eletronicos",
-  "titulo": "🎧 Achado Eletrônico",
-  "nome": "Suporte Celular Moto – Específico Ciclismo, Anti-Vibração Impermeável",
-  "preco": 19.9,
-  "desconto": 40,
-  "nota": 4.7,
-  "vendas": 1503,
-  "link": "https://s.shopee.com.br/6q3RVPXSi1",
-  "link_site": "https://s.shopee.com.br/9ARMHhORSJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh2zssezwphh12",
-  "destaque": true,
-  "criado": 1798585455
- },
- {
   "id": "58217595646-1798585615",
   "nicho": "moda",
   "titulo": "👗 Achado de Moda",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-ml8q7249p62v1f",
   "destaque": true,
   "criado": 1798823093
+ },
+ {
+  "id": "23395180275-1798830174",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Moletom Gola Redonda Careca Sueter Flanelado Básico Liso Feminino Masculino Unissex Fire Blue",
+  "preco": 44.9,
+  "desconto": 36,
+  "nota": 4.9,
+  "vendas": 539,
+  "link": "https://s.shopee.com.br/qmIsTs1Ou",
+  "link_site": "https://s.shopee.com.br/qmIsTs1Ou",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msycgynoe4ud6b",
+  "destaque": true,
+  "criado": 1798830174
  }
 ]
