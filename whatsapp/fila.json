@@ -1,20 +1,5 @@
 [
  {
-  "id": "14773957175-1798572930",
-  "nicho": "ferramentas",
-  "titulo": "🔧 Achado Ferramentas & Carro",
-  "nome": "Kit Completo de Mangueira de Jardim Trançada Cristal com Suporte, Esguicho, União e Fixação",
-  "preco": 34.98,
-  "desconto": 55,
-  "nota": 4.7,
-  "vendas": 744,
-  "link": "https://s.shopee.com.br/W9NjR2hkP",
-  "link_site": "https://s.shopee.com.br/W9NjR2hkP",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-mvnbadqbpfyf78",
-  "destaque": true,
-  "criado": 1798572930
- },
- {
   "id": "22398871259-1798579911",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8hpl5yislwxf7",
   "destaque": true,
   "criado": 1798808883
+ },
+ {
+  "id": "4887787214-1798810422",
+  "nicho": "eletronicos",
+  "titulo": "🎧 Achado Eletrônico",
+  "nome": "Controle Tv Samsung Smart 4k Led Universal",
+  "preco": 14.39,
+  "desconto": 52,
+  "nota": 4.9,
+  "vendas": 1820,
+  "link": "https://s.shopee.com.br/AUwo1dl8J1",
+  "link_site": "https://s.shopee.com.br/A00XQinAsc",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mwu9rguyrlkz55",
+  "destaque": true,
+  "criado": 1798810423
  }
 ]
