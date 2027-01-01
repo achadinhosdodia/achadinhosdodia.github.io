@@ -1,35 +1,5 @@
 [
  {
-  "id": "29063977937-1798651962",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Fita De Natal Decoração De Árvore Malha Tule Rolo Tecido Pingente Feliz Para Casa",
-  "preco": 12.29,
-  "desconto": 60,
-  "nota": 4.7,
-  "vendas": 1962,
-  "link": "https://s.shopee.com.br/1D8ayVSId",
-  "link_site": "https://s.shopee.com.br/7fcZj46Fvm",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw0-m1clvkpoqjo881",
-  "destaque": true,
-  "criado": 1798651963
- },
- {
-  "id": "4272152411-1798657569",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Colmeia Organizadora de gavetas kit 2/3/4/6/ ou 10 unidades Premium Tamanhos P,M,G,GG - Organizalux",
-  "preco": 6.59,
-  "desconto": 78,
-  "nota": 4.9,
-  "vendas": 400,
-  "link": "https://s.shopee.com.br/30qkGu8vFZ",
-  "link_site": "https://s.shopee.com.br/30qkGu8vFZ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-msiol9coafbae0",
-  "destaque": true,
-  "criado": 1798657569
- },
- {
   "id": "58219781728-1798659167",
   "nicho": "eletronicos",
   "titulo": "🎧 Achado Eletrônico",
@@ -898,5 +868,35 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mm0kig52fj0g1d",
   "destaque": true,
   "criado": 1798842723
+ },
+ {
+  "id": "23893643533-1798844563",
+  "nicho": "casa",
+  "titulo": "🏠 Achado pra Casa",
+  "nome": "Pote Porta Frios Com Tampa E Divisória Presunto Queijo Resistente Organizador Para Geladeira Hermético Acrílico Duplo",
+  "preco": 19.9,
+  "desconto": 42,
+  "nota": 4.9,
+  "vendas": 428,
+  "link": "https://s.shopee.com.br/8KsK4jeDwR",
+  "link_site": "https://s.shopee.com.br/80FTg7f52P",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mp44wzx7d1j927",
+  "destaque": true,
+  "criado": 1798844564
+ },
+ {
+  "id": "58215144047-1798844760",
+  "nicho": "ferramentas",
+  "titulo": "🔧 Achado Ferramentas & Carro",
+  "nome": "Esguicho/Adaptador para Mangueira em Latão - Perfeito para Jardinagem",
+  "preco": 10.0,
+  "desconto": 50,
+  "nota": 4.8,
+  "vendas": 329,
+  "link": "https://s.shopee.com.br/9ARR4UVSrf",
+  "link_site": "https://s.shopee.com.br/9ARR4UVSrf",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259k-mr7klqshescgdd",
+  "destaque": true,
+  "criado": 1798844760
  }
 ]
