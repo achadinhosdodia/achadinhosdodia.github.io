@@ -1,20 +1,5 @@
 [
  {
-  "id": "22593964805-1798650245",
-  "nicho": "moda",
-  "titulo": "👗 Achado de Moda",
-  "nome": "Camisa Social Tecnológica Slim Fit Anti-Transpirante Ante Odor E Não Amassa - Não é Poliéster",
-  "preco": 69.95,
-  "desconto": 50,
-  "nota": 4.8,
-  "vendas": 4095,
-  "link": "https://s.shopee.com.br/2gDtjuQAw3",
-  "link_site": "https://s.shopee.com.br/2gDtjuQAw3",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgb-m9d995lpwowl15",
-  "destaque": true,
-  "criado": 1798650245
- },
- {
   "id": "29063977937-1798651962",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mraj9pzzt69z00",
   "destaque": true,
   "criado": 1798841171
+ },
+ {
+  "id": "22494929000-1798842722",
+  "nicho": "games",
+  "titulo": "🎮 Achado Gamer",
+  "nome": "Fone de Ouvido Tipo C com Microfone | Cabo Reforçado | Som Alta Qualidade | Controle de Volume | Android USB-C",
+  "preco": 20.21,
+  "desconto": 57,
+  "nota": 4.8,
+  "vendas": 505,
+  "link": "https://s.shopee.com.br/30qngpGJcs",
+  "link_site": "https://s.shopee.com.br/AKdOQIsnVP",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mm0kig52fj0g1d",
+  "destaque": true,
+  "criado": 1798842723
  }
 ]
