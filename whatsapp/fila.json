@@ -1,20 +1,5 @@
 [
  {
-  "id": "58218830759-1798669932",
-  "nicho": "casa",
-  "titulo": "🏠 Achado pra Casa",
-  "nome": "Bolsa Térmica Marmita Lancheira Com Alça Ajustável",
-  "preco": 19.99,
-  "desconto": 50,
-  "nota": 4.9,
-  "vendas": 761,
-  "link": "https://s.shopee.com.br/AAJv2E5cEo",
-  "link_site": "https://s.shopee.com.br/7fca3dF8JZ",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259t-mth14kyutonb67",
-  "destaque": true,
-  "criado": 1798669932
- },
- {
   "id": "53108597653-1798671753",
   "nicho": "casa",
   "titulo": "🏠 Achado pra Casa",
@@ -898,5 +883,20 @@
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvitynafr1mrce",
   "destaque": true,
   "criado": 1798895231
+ },
+ {
+  "id": "22895058213-1798902227",
+  "nicho": "moda",
+  "titulo": "👗 Achado de Moda",
+  "nome": "Kit Body Splash Feminino Arabe 60ml Shakan Coroa Amber Sereia Rubi Ametysta Presente Bolsa Ambarados",
+  "preco": 15.89,
+  "desconto": 77,
+  "nota": 4.6,
+  "vendas": 2219,
+  "link": "https://s.shopee.com.br/5AvJMunHzH",
+  "link_site": "https://s.shopee.com.br/7VJE9CiKB8",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mwransakomiob7",
+  "destaque": true,
+  "criado": 1798902228
  }
 ]
